@@ -1,0 +1,18 @@
+{
+  "rule": 2,
+  "expect": "normalized name",
+  "why": "\"Fixture wall-press\" collides with \"Fixture wall press\" once punctuation and case are folded",
+  "patch": [
+    {
+      "file": "leg.v2.json",
+      "path": [
+        "entries",
+        0,
+        "translations",
+        "en",
+        "name"
+      ],
+      "value": "FIXTURE Wall-Press"
+    }
+  ]
+}

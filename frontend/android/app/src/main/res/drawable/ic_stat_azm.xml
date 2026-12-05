@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SR6b: the reminder notification's small icon. Android draws only the
+     alpha channel in the status bar, so this is the brand monogram (the Z
+     and the slash that cuts it, assets/brand/monogram.png) in solid white on
+     transparent. The slash is separated from the Z by a transparent gap: the
+     Z is drawn twice, clipped above and below the gap. Referenced by
+     AndroidInitializationSettings and by the manifest meta-data that keeps
+     it through resource shrinking. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:name="above_gap">
+        <clip-path android:pathData="M0,0 H24 V16.9 L0,9.07 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M5,3 H19 V5.6 L9.6,17.4 H19 V21 H5 V18.4 L14.4,6.6 H5 Z" />
+    </group>
+    <group android:name="below_gap">
+        <clip-path android:pathData="M0,12.87 L24,20.7 V24 H0 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M5,3 H19 V5.6 L9.6,17.4 H19 V21 H5 V18.4 L14.4,6.6 H5 Z" />
+    </group>
+    <path
+        android:name="slash"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5.6,11.6 L19.5,16.13 V18.53 L5.6,14 Z" />
+</vector>

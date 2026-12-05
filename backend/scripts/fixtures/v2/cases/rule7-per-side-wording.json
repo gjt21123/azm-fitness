@@ -1,0 +1,16 @@
+{
+  "rule": 7,
+  "expect": "names the side",
+  "why": "a one-sided entry whose last step does not say per side",
+  "patch": [
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        0,
+        "per_side"
+      ],
+      "value": true
+    }
+  ]
+}

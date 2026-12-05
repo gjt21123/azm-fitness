@@ -1,0 +1,20 @@
+<!-- AZM confirmation email (contracts/backend/auth-email.v1.md, type `signup`). Bilingual: Arabic first, then English.
+     `{{ .ConfirmationURL }}` is the GoTrue-hosted verify link that redirects to the allow-listed app deep link;
+     the raw OTP code is never rendered (D-001: no OTP). -->
+<html>
+  <body style="font-family: Arial, Helvetica, sans-serif; color: #1a1a1a; line-height: 1.6;">
+    <div dir="rtl" lang="ar" style="text-align: right;">
+      <h2>مرحباً بك في عزم</h2>
+      <p>اضغط على الرابط التالي لتأكيد بريدك الإلكتروني وإكمال إنشاء حسابك:</p>
+      <p><a href="{{ .ConfirmationURL }}">تأكيد البريد الإلكتروني</a></p>
+      <p>الرابط صالح لمدة ساعة واحدة ويُستخدم مرة واحدة فقط. إن لم تكن أنت من أنشأ هذا الحساب فتجاهل هذه الرسالة.</p>
+    </div>
+    <hr style="border: none; border-top: 1px solid #dddddd; margin: 24px 0;" />
+    <div dir="ltr" lang="en" style="text-align: left;">
+      <h2>Welcome to AZM</h2>
+      <p>Follow the link below to confirm your email address and finish creating your account:</p>
+      <p><a href="{{ .ConfirmationURL }}">Confirm email address</a></p>
+      <p>The link is valid for one hour and can be used once. If you did not create this account, ignore this message.</p>
+    </div>
+  </body>
+</html>

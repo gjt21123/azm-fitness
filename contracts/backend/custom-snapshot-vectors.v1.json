@@ -1,0 +1,298 @@
+{
+  "fixture": "custom-snapshot-vectors",
+  "version": "1.0.0",
+  "contract": "rpc-workout-runtime.v1.md 1.4.0 (start_custom_workout step 11)",
+  "rule": "One straight block (sort_order 1, rounds 1, no rest between rounds); one session_exercises row per item in payload order; sort_order = index + 1; workout_item_id and substitution_reason null; prescribed_exercise_release_id = exercise_release_id = the item release; prescription = snapshot_version 1 with origin custom, item.target_min = target_value, target_max null, sets 1, rest_seconds = the start rest_seconds, tempo null.",
+  "release_rule": "Each item names an exercise by slug; the client and the pgTAP test resolve it to the exercise current published release (the release id the device sends as exercise_release_id).",
+  "consumers": [
+    "backend/supabase/tests/database/2200_custom_workouts.sql T-245 (embedded verbatim; backend/supabase/tests/check-vectors.mjs proves the copy equal)",
+    "frontend WorkoutPlan.fromCustom unit test (CW1b)"
+  ],
+  "cases": [
+    {
+      "name": "mixed reps and seconds",
+      "rest_seconds": 20,
+      "items": [
+        {
+          "exercise": "jumping-jack",
+          "target_kind": "duration",
+          "target_value": 30
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "target_kind": "reps",
+          "target_value": 12
+        },
+        {
+          "exercise": "plank",
+          "target_kind": "duration",
+          "target_value": 20
+        },
+        {
+          "exercise": "push-up",
+          "target_kind": "reps",
+          "target_value": 8
+        }
+      ],
+      "expected": [
+        {
+          "sort_order": 1,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 1,
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            }
+          }
+        },
+        {
+          "sort_order": 2,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 2,
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            }
+          }
+        },
+        {
+          "sort_order": 3,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 3,
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            }
+          }
+        },
+        {
+          "sort_order": 4,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 4,
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "one item, no rest",
+      "rest_seconds": 0,
+      "items": [
+        {
+          "exercise": "glute-bridge",
+          "target_kind": "reps",
+          "target_value": 15
+        }
+      ],
+      "expected": [
+        {
+          "sort_order": 1,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 1,
+              "target_kind": "reps",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "the same exercise twice at the limits",
+      "rest_seconds": 180,
+      "items": [
+        {
+          "exercise": "plank",
+          "target_kind": "duration",
+          "target_value": 5
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "target_kind": "reps",
+          "target_value": 1
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "target_kind": "reps",
+          "target_value": 100
+        },
+        {
+          "exercise": "plank",
+          "target_kind": "duration",
+          "target_value": 600
+        }
+      ],
+      "expected": [
+        {
+          "sort_order": 1,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 1,
+              "target_kind": "duration",
+              "target_min": 5,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 180,
+              "tempo": null
+            }
+          }
+        },
+        {
+          "sort_order": 2,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 2,
+              "target_kind": "reps",
+              "target_min": 1,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 180,
+              "tempo": null
+            }
+          }
+        },
+        {
+          "sort_order": 3,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 3,
+              "target_kind": "reps",
+              "target_min": 100,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 180,
+              "tempo": null
+            }
+          }
+        },
+        {
+          "sort_order": 4,
+          "workout_item_id": null,
+          "substitution_reason": null,
+          "prescription": {
+            "snapshot_version": 1,
+            "origin": "custom",
+            "block": {
+              "sort_order": 1,
+              "kind": "straight",
+              "rounds": 1,
+              "rest_between_rounds_seconds": 0
+            },
+            "item": {
+              "sort_order": 4,
+              "target_kind": "duration",
+              "target_min": 600,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 180,
+              "tempo": null
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

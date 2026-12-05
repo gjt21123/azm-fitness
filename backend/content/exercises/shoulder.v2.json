@@ -1,0 +1,4487 @@
+{
+  "format": 2,
+  "shard": "shoulder",
+  "row": "CNT4e",
+  "id_block": {
+    "from": 5001,
+    "to": 5999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "CNT4e (RFC-0009 §B.1, §D.1): 46 new shoulder and neck exercises, ex-5001 ... ex-5046: 7 warm-ups (3 for the neck), 10 stretches including a breathing drill (3 for the neck), 29 training moves; 20 beginner, 16 intermediate and 10 advanced; 37 equipment-free. AZM wrote every name, step, cue, breathing cue, mistake and alias; nothing is copied from the design reference or any other app. AI-drafted; unapproved until the coach (and the physiotherapist where flagged) sign (§E).",
+  "notes": [
+    "Includes the CONTENT_PLAN_V2 §3.2 slugs pike-push-up, arm-circles and neck-tilts (§B.1: the shoulder row includes neck mobility). Other rows must not author these slugs.",
+    "Neck mobility and stretches (neck-tilts, neck-turns, chin-tuck, neck-side-stretch, neck-diagonal-stretch, chin-to-chest-stretch) carry the neck muscle code and are flagged for the physiotherapist (RFC-0009 §E).",
+    "The three handstand entries (wall-walk, wall-handstand-hold, wall-handstand-shoulder-tap) are inversions; their review note asks the physiotherapist and coach who should avoid them. No entry is high impact.",
+    "Household fixtures only (wall, sofa, towel, water bottles, a pillow); equipment codes used: dumbbells, resistance_band, mat (optional)."
+  ],
+  "entries": [
+    {
+      "slug": "arm-circles",
+      "media_key": "ex-5001",
+      "exercise_id": "60000000-0000-4000-8000-000000005001",
+      "release_id": "61000000-0000-4000-8000-000000005001",
+      "media_asset_id": "62000000-0000-4000-8000-000000005001",
+      "area": "shoulder",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "shoulder-rolls"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دوائر الذراعين",
+          "summary": "إحماء يحرّك مفصل الكتف في دوائر تكبر تدريجياً قبل تمارين الجزء العلوي.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والذراعان ممدودتان إلى الجانبين بمستوى الكتفين.",
+            "رسم دوائر صغيرة بالذراعين إلى الأمام ثم تكبيرها شيئاً فشيئاً.",
+            "عكس الاتجاه في منتصف الوقت ورسم الدوائر إلى الخلف."
+          ],
+          "coaching_cues": [
+            "الكتفان بعيدتان عن الأذنين",
+            "الحركة من الكتف والمرفقان ممدودان دون قفل"
+          ],
+          "breathing_cue": "تنفّس بشكل طبيعي ودون حبس النفس.",
+          "common_mistakes": [
+            "رفع الكتفين نحو الأذنين.",
+            "البدء بدوائر كبيرة وسريعة."
+          ],
+          "search_aliases": [
+            "آرم سيركل",
+            "تدوير الذراعين"
+          ]
+        },
+        "en": {
+          "name": "Arm circles",
+          "summary": "A warm-up that moves the shoulder joint in circles that grow little by little before upper-body work.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the arms straight out to the sides at shoulder height.",
+            "Draw small forward circles with the arms, then make them gradually bigger.",
+            "Switch direction halfway through the time and circle backward."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders away from the ears",
+            "Move from the shoulder with soft, straight elbows"
+          ],
+          "breathing_cue": "Breathe normally and never hold the breath.",
+          "common_mistakes": [
+            "Hunching the shoulders up toward the ears.",
+            "Starting with big, fast circles."
+          ],
+          "search_aliases": [
+            "arm rotations",
+            "shoulder circles"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "neck-tilts",
+      "media_key": "ex-5002",
+      "exercise_id": "60000000-0000-4000-8000-000000005002",
+      "release_id": "61000000-0000-4000-8000-000000005002",
+      "media_asset_id": "62000000-0000-4000-8000-000000005002",
+      "area": "shoulder",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "neck",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "neck-turns"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck entry: the physiotherapist checks the range and the pace"
+      },
+      "translations": {
+        "ar": {
+          "name": "إمالة الرقبة",
+          "summary": "إحماء لطيف يميل الرأس نحو كل كتف لتليين جانبي الرقبة.",
+          "instruction_steps": [
+            "الجلوس أو الوقوف بظهر مستقيم والكتفان مرتخيتان.",
+            "إمالة الرأس ببطء لتقترب الأذن من الكتف دون رفع الكتف.",
+            "العودة إلى المنتصف ثم الإمالة نحو الجهة الأخرى؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الحركة بطيئة وفي مدى مريح",
+            "النظر إلى الأمام طوال الحركة"
+          ],
+          "breathing_cue": "زفير مع الإمالة، وشهيق مع العودة إلى المنتصف.",
+          "common_mistakes": [
+            "رفع الكتف نحو الأذن.",
+            "شدّ الرأس باليد."
+          ],
+          "search_aliases": [
+            "ميلان الرقبة",
+            "تمرين الرقبة الجانبي"
+          ]
+        },
+        "en": {
+          "name": "Neck tilts",
+          "summary": "A gentle warm-up that tips the head toward each shoulder to loosen the sides of the neck.",
+          "instruction_steps": [
+            "Sit or stand tall with relaxed shoulders.",
+            "Tip the head slowly so the ear moves toward the shoulder without lifting that shoulder.",
+            "Return to the middle and tip to the other side; the count is per side."
+          ],
+          "coaching_cues": [
+            "Move slowly and stay in a comfortable range",
+            "Keep the eyes facing forward"
+          ],
+          "breathing_cue": "Breathe out as you tip and in as you come back to the middle.",
+          "common_mistakes": [
+            "Lifting the shoulder up to the ear.",
+            "Pulling the head with the hand."
+          ],
+          "search_aliases": [
+            "side neck tilt",
+            "neck side bend"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "neck-turns",
+      "media_key": "ex-5003",
+      "exercise_id": "60000000-0000-4000-8000-000000005003",
+      "release_id": "61000000-0000-4000-8000-000000005003",
+      "media_asset_id": "62000000-0000-4000-8000-000000005003",
+      "area": "shoulder",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "neck",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "neck-tilts"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck entry: the physiotherapist checks the range and the pace"
+      },
+      "translations": {
+        "ar": {
+          "name": "التفات الرقبة",
+          "summary": "إحماء يدير الرأس ببطء من جهة إلى أخرى لتحسين حركة الرقبة.",
+          "instruction_steps": [
+            "الجلوس أو الوقوف بظهر مستقيم والذقن موازية للأرض.",
+            "إدارة الرأس ببطء للنظر فوق أحد الكتفين حتى أول إحساس بالشد.",
+            "العودة عبر المنتصف والالتفات نحو الكتف الآخر بالإيقاع نفسه."
+          ],
+          "coaching_cues": [
+            "الذقن تبقى على مستوى واحد",
+            "الكتفان ثابتتان ومرتخيتان"
+          ],
+          "breathing_cue": "تنفّس بهدوء وانتظام مع كل التفاتة.",
+          "common_mistakes": [
+            "إدارة الكتفين مع الرأس.",
+            "الالتفات بسرعة أو بارتداد."
+          ],
+          "search_aliases": [
+            "لف الرقبة",
+            "تدوير الرأس"
+          ]
+        },
+        "en": {
+          "name": "Neck turns",
+          "summary": "A warm-up that turns the head slowly from side to side to ease neck rotation.",
+          "instruction_steps": [
+            "Sit or stand tall with the chin level with the floor.",
+            "Turn the head slowly to look over one shoulder until the first feeling of stretch.",
+            "Come back through the middle and turn toward the other shoulder at the same pace."
+          ],
+          "coaching_cues": [
+            "Keep the chin level",
+            "Keep the shoulders still and relaxed"
+          ],
+          "breathing_cue": "Breathe calmly and evenly with each turn.",
+          "common_mistakes": [
+            "Turning the shoulders with the head.",
+            "Turning fast or bouncing at the end."
+          ],
+          "search_aliases": [
+            "neck rotations",
+            "head turns"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chin-tuck",
+      "media_key": "ex-5004",
+      "exercise_id": "60000000-0000-4000-8000-000000005004",
+      "release_id": "61000000-0000-4000-8000-000000005004",
+      "media_asset_id": "62000000-0000-4000-8000-000000005004",
+      "area": "shoulder",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "neck",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "neck-turns"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck entry: the physiotherapist checks the range and the pace"
+      },
+      "translations": {
+        "ar": {
+          "name": "سحب الذقن للخلف",
+          "summary": "إحماء يعيد الرأس فوق الكتفين ويوقظ العضلات العميقة في مقدمة الرقبة.",
+          "instruction_steps": [
+            "الجلوس أو الوقوف بظهر مستقيم والنظر إلى الأمام.",
+            "سحب الذقن إلى الخلف أفقياً كأنه يصنع ذقناً مزدوجة، دون إمالة الرأس.",
+            "التوقف لحظة ثم إرخاء الرأس إلى وضعه الطبيعي."
+          ],
+          "coaching_cues": [
+            "الحركة أفقية لا إلى الأسفل",
+            "الرأس يبقى على مستوى واحد"
+          ],
+          "breathing_cue": "زفير مع سحب الذقن، وشهيق مع الإرخاء.",
+          "common_mistakes": [
+            "خفض الذقن نحو الصدر بدل سحبها للخلف.",
+            "دفع الرأس بقوة حتى الألم."
+          ],
+          "search_aliases": [
+            "تشن تك",
+            "سحب الذقن"
+          ]
+        },
+        "en": {
+          "name": "Chin tuck",
+          "summary": "A warm-up that brings the head back over the shoulders and wakes up the deep muscles at the front of the neck.",
+          "instruction_steps": [
+            "Sit or stand tall looking straight ahead.",
+            "Glide the chin straight back as if making a double chin, without tilting the head.",
+            "Pause for a moment, then let the head ease back to its natural place."
+          ],
+          "coaching_cues": [
+            "Move straight back, not down",
+            "Keep the head level"
+          ],
+          "breathing_cue": "Breathe out as the chin glides back and in as you release.",
+          "common_mistakes": [
+            "Dropping the chin to the chest instead of gliding it back.",
+            "Pushing hard into pain."
+          ],
+          "search_aliases": [
+            "chin tucks",
+            "neck retraction"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "shoulder-rolls",
+      "media_key": "ex-5005",
+      "exercise_id": "60000000-0000-4000-8000-000000005005",
+      "release_id": "61000000-0000-4000-8000-000000005005",
+      "media_asset_id": "62000000-0000-4000-8000-000000005005",
+      "area": "shoulder",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "arm-circles"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "تدوير الكتفين",
+          "summary": "إحماء يرفع الكتفين ويديرهما إلى الخلف ليرخي أعلى الظهر وما حول الرقبة.",
+          "instruction_steps": [
+            "الوقوف أو الجلوس والذراعان مرتخيتان بجانب الجسم.",
+            "رفع الكتفين نحو الأذنين ثم إدارتهما إلى الخلف والأسفل في دائرة واسعة.",
+            "تكرار الدوائر بهدوء ثم عكس الاتجاه إلى الأمام في آخر الوقت."
+          ],
+          "coaching_cues": [
+            "دوائر كبيرة وبطيئة",
+            "الذراعان مرتخيتان طوال الحركة"
+          ],
+          "breathing_cue": "شهيق مع رفع الكتفين، وزفير مع إنزالهما.",
+          "common_mistakes": [
+            "تحريك الرأس مع الكتفين.",
+            "دوائر صغيرة وسريعة."
+          ],
+          "search_aliases": [
+            "شولدر رول",
+            "لف الأكتاف"
+          ]
+        },
+        "en": {
+          "name": "Shoulder rolls",
+          "summary": "A warm-up that lifts the shoulders and rolls them back to loosen the upper back and the area around the neck.",
+          "instruction_steps": [
+            "Stand or sit with the arms relaxed by your sides.",
+            "Lift the shoulders toward the ears, then roll them back and down in a wide circle.",
+            "Repeat the circles calmly, then roll forward for the last part of the time."
+          ],
+          "coaching_cues": [
+            "Make the circles big and slow",
+            "Keep the arms loose the whole time"
+          ],
+          "breathing_cue": "Breathe in as the shoulders lift and out as they drop.",
+          "common_mistakes": [
+            "Moving the head with the shoulders.",
+            "Making small, fast circles."
+          ],
+          "search_aliases": [
+            "shoulder roll",
+            "shoulder rotations"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cross-body-arm-swing",
+      "media_key": "ex-5006",
+      "exercise_id": "60000000-0000-4000-8000-000000005006",
+      "release_id": "61000000-0000-4000-8000-000000005006",
+      "media_asset_id": "62000000-0000-4000-8000-000000005006",
+      "area": "shoulder",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "arm-circles"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "أرجحة الذراعين أمام الصدر",
+          "summary": "إحماء يفتح الذراعين ثم يضمّهما أمام الصدر بأرجحة مريحة لتحضير الكتفين والصدر.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين والذراعان ممدودتان إلى الجانبين.",
+            "أرجحة الذراعين لتتقاطعا أمام الصدر كأنهما تعانقان الجسم.",
+            "فتحهما مجدداً إلى الجانبين وتبديل الذراع العليا في كل تقاطع."
+          ],
+          "coaching_cues": [
+            "الأرجحة مريحة لا عنيفة",
+            "الصدر مفتوح عند فتح الذراعين"
+          ],
+          "breathing_cue": "زفير مع ضمّ الذراعين، وشهيق مع فتحهما.",
+          "common_mistakes": [
+            "أرجحة الذراعين بقوة حتى نهاية المدى.",
+            "تقويس أسفل الظهر عند الفتح."
+          ],
+          "search_aliases": [
+            "حضن الذراعين",
+            "أرجحة الصدر"
+          ]
+        },
+        "en": {
+          "name": "Cross-body arm swing",
+          "summary": "A warm-up that opens the arms and swings them across the chest to prepare the shoulders and chest.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart and the arms out to the sides.",
+            "Swing the arms in so they cross in front of the chest as if hugging yourself.",
+            "Open them out to the sides again and change the top arm on each cross."
+          ],
+          "coaching_cues": [
+            "Keep the swing easy, not forceful",
+            "Open the chest as the arms go wide"
+          ],
+          "breathing_cue": "Breathe out as the arms cross and in as they open.",
+          "common_mistakes": [
+            "Flinging the arms hard to the end of the range.",
+            "Arching the lower back as the arms open."
+          ],
+          "search_aliases": [
+            "arm hugs",
+            "chest swings"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "backstroke-arm-swing",
+      "media_key": "ex-5007",
+      "exercise_id": "60000000-0000-4000-8000-000000005007",
+      "release_id": "61000000-0000-4000-8000-000000005007",
+      "media_asset_id": "62000000-0000-4000-8000-000000005007",
+      "area": "shoulder",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "arm-circles"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دوائر السباحة على الظهر",
+          "summary": "إحماء يدير ذراعاً بعد أخرى إلى الخلف فوق الرأس كضربات السباحة على الظهر.",
+          "instruction_steps": [
+            "الوقوف بثبات والقدمان بعرض الوركين والذراعان بجانب الجسم.",
+            "رفع ذراع إلى الأمام ثم فوق الرأس وإدارتها إلى الخلف في دائرة كاملة.",
+            "البدء بالذراع الأخرى عندما تعود الأولى إلى جانب الجسم، بإيقاع منتظم."
+          ],
+          "coaching_cues": [
+            "الذراع قريبة من الأذن عند المرور فوق الرأس",
+            "الجذع ثابت ولا يلتف"
+          ],
+          "breathing_cue": "تنفّس بإيقاع منتظم مع الدوائر.",
+          "common_mistakes": [
+            "تقويس الظهر عند مرور الذراع فوق الرأس.",
+            "إدارة الذراعين بسرعة كبيرة."
+          ],
+          "search_aliases": [
+            "باك ستروك",
+            "دوائر السباحة"
+          ]
+        },
+        "en": {
+          "name": "Backstroke arm swing",
+          "summary": "A warm-up that circles one arm at a time back over the head like backstroke swimming.",
+          "instruction_steps": [
+            "Stand steady with the feet hip-width apart and the arms by your sides.",
+            "Raise one arm forward, then overhead, and carry it back in a full circle.",
+            "Start the other arm as the first one returns to your side, at a steady pace."
+          ],
+          "coaching_cues": [
+            "Brush the arm past the ear overhead",
+            "Keep the trunk still, without twisting"
+          ],
+          "breathing_cue": "Breathe at a steady rhythm with the circles.",
+          "common_mistakes": [
+            "Arching the back as the arm passes overhead.",
+            "Circling the arms too fast."
+          ],
+          "search_aliases": [
+            "backstroke arms",
+            "swimmer circles"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cross-body-shoulder-stretch",
+      "media_key": "ex-5008",
+      "exercise_id": "60000000-0000-4000-8000-000000005008",
+      "release_id": "61000000-0000-4000-8000-000000005008",
+      "media_asset_id": "62000000-0000-4000-8000-000000005008",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "eagle-arms-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الكتف أمام الصدر",
+          "summary": "إطالة لخلف الكتف بسحب الذراع الممدودة أمام الصدر.",
+          "instruction_steps": [
+            "الوقوف أو الجلوس بظهر مستقيم والكتفان مرتخيتان.",
+            "مدّ ذراع أمام الصدر وسندها فوق المرفق بالساعد الآخر.",
+            "سحبها برفق نحو الصدر حتى إحساس بالشد خلف الكتف والثبات؛ المدة المطلوبة لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الكتف بعيدة عن الأذن",
+            "الضغط فوق المرفق لا عليه"
+          ],
+          "breathing_cue": "نفس عميق ثم زفير طويل يرخي الكتف مع كل عدّة.",
+          "common_mistakes": [
+            "لفّ الجذع مع الذراع.",
+            "السحب بقوة حتى الألم."
+          ],
+          "search_aliases": [
+            "ستريتش الكتف",
+            "شد الكتف"
+          ]
+        },
+        "en": {
+          "name": "Cross-body shoulder stretch",
+          "summary": "A stretch for the back of the shoulder, drawing the straight arm across the chest.",
+          "instruction_steps": [
+            "Stand or sit tall with relaxed shoulders.",
+            "Bring one arm across the chest and support it above the elbow with the other forearm.",
+            "Draw it gently toward the chest until you feel a stretch behind the shoulder and hold; the time is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the shoulder away from the ear",
+            "Press above the elbow, not on it"
+          ],
+          "breathing_cue": "Take a deep breath and let a long breath out soften the shoulder.",
+          "common_mistakes": [
+            "Turning the trunk with the arm.",
+            "Pulling hard into pain."
+          ],
+          "search_aliases": [
+            "cross arm stretch",
+            "shoulder stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sleeper-stretch",
+      "media_key": "ex-5009",
+      "exercise_id": "60000000-0000-4000-8000-000000005009",
+      "release_id": "61000000-0000-4000-8000-000000005009",
+      "media_asset_id": "62000000-0000-4000-8000-000000005009",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "towel-shoulder-rotation-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "inward rotation under load: the physiotherapist checks the range and pressure"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الكتف مستلقياً على الجنب",
+          "summary": "إطالة لدوران الكتف إلى الداخل من الاستلقاء على الجنب، لمن يشعر بشدّ خلف الكتف.",
+          "instruction_steps": [
+            "الاستلقاء على جنب ووسادة تحت الرأس، والذراع السفلى أمام الجسم والمرفق مثني بزاوية قائمة.",
+            "إنزال الساعد السفلي ببطء نحو الأرض بمساعدة اليد العليا، مع بقاء المرفق في مكانه.",
+            "الثبات عند أول شد مريح خلف الكتف ثم الرفع ببطء؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الضغط خفيف جداً",
+            "لوح الكتف السفلي ثابت تحت الجسم"
+          ],
+          "breathing_cue": "تنفّس ببطء، ومع كل زفير يرتخي الكتف قليلاً.",
+          "common_mistakes": [
+            "دفع الساعد نحو الأرض بقوة.",
+            "التدحرج إلى الخلف لزيادة المدى."
+          ],
+          "search_aliases": [
+            "سليبر ستريتش",
+            "إطالة النائم"
+          ]
+        },
+        "en": {
+          "name": "Sleeper stretch",
+          "summary": "A side-lying stretch for inward rotation of the shoulder, for anyone who feels tight behind the shoulder.",
+          "instruction_steps": [
+            "Lie on one side with a pillow under the head, the bottom arm in front of you and the elbow bent to a right angle.",
+            "Lower the bottom forearm slowly toward the floor with help from the top hand, keeping the elbow in place.",
+            "Hold at the first easy stretch behind the shoulder, then lift slowly; the time is per side."
+          ],
+          "coaching_cues": [
+            "Use very light pressure",
+            "Keep the lower shoulder blade still under you"
+          ],
+          "breathing_cue": "Breathe slowly and let the shoulder soften a little on each breath out.",
+          "common_mistakes": [
+            "Forcing the forearm down to the floor.",
+            "Rolling back to gain range."
+          ],
+          "search_aliases": [
+            "sleeper",
+            "side-lying shoulder stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "neck-side-stretch",
+      "media_key": "ex-5010",
+      "exercise_id": "60000000-0000-4000-8000-000000005010",
+      "release_id": "61000000-0000-4000-8000-000000005010",
+      "media_asset_id": "62000000-0000-4000-8000-000000005010",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "neck",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "neck-diagonal-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck entry: the physiotherapist checks the range and the pace"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة جانب الرقبة",
+          "summary": "إطالة هادئة لجانب الرقبة وأعلى الكتف بإمالة الرأس وإرخاء الكتف المقابلة.",
+          "instruction_steps": [
+            "الجلوس بظهر مستقيم ومسك حافة المقعد بيد واحدة لتثبيت تلك الكتف.",
+            "إمالة الرأس بعيداً عن اليد الممسكة حتى شد لطيف في جانب الرقبة.",
+            "وضع اليد الأخرى فوق الرأس بلا ضغط والثبات بهدوء؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "وزن اليد يكفي بلا شدّ",
+            "الكتف المثبتة تنزل إلى الأسفل"
+          ],
+          "breathing_cue": "زفير بطيء يترك الكتف المثبتة تنزل أكثر.",
+          "common_mistakes": [
+            "شد الرأس باليد بقوة.",
+            "لفّ الوجه بدل إمالة الرأس."
+          ],
+          "search_aliases": [
+            "ستريتش الرقبة",
+            "شد الرقبة الجانبي"
+          ]
+        },
+        "en": {
+          "name": "Neck side stretch",
+          "summary": "A calm stretch for the side of the neck and the top of the shoulder, tipping the head while the other shoulder relaxes.",
+          "instruction_steps": [
+            "Sit tall and hold the edge of the seat with one hand to anchor that shoulder.",
+            "Tip the head away from the holding hand until you feel a gentle stretch along the side of the neck.",
+            "Rest the other hand on the head without pressing and hold calmly; the time is per side."
+          ],
+          "coaching_cues": [
+            "The weight of the hand is enough, no pulling",
+            "Let the anchored shoulder sink down"
+          ],
+          "breathing_cue": "A slow breath out lets the anchored shoulder drop further.",
+          "common_mistakes": [
+            "Pulling the head hard with the hand.",
+            "Turning the face instead of tipping the head."
+          ],
+          "search_aliases": [
+            "side neck stretch",
+            "upper trap stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "neck-diagonal-stretch",
+      "media_key": "ex-5011",
+      "exercise_id": "60000000-0000-4000-8000-000000005011",
+      "release_id": "61000000-0000-4000-8000-000000005011",
+      "media_asset_id": "62000000-0000-4000-8000-000000005011",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "neck",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "chin-to-chest-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck entry: the physiotherapist checks the range and the pace"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الرقبة القطرية",
+          "summary": "إطالة لخلف الرقبة من جهة واحدة بالنظر نحو الإبط وإرخاء الكتف.",
+          "instruction_steps": [
+            "الجلوس بظهر مستقيم ووضع يد خلف الظهر أو على حافة المقعد.",
+            "إدارة الأنف نحو الإبط المقابل ثم خفض الذقن قليلاً.",
+            "الثبات عند شد لطيف في خلف الرقبة وأعلى لوح الكتف؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الذقن تنخفض قليلاً لا كثيراً",
+            "الظهر مستقيم والكتف منخفضة"
+          ],
+          "breathing_cue": "تنفّس بعمق نحو أعلى الظهر، وزفير طويل مع الثبات.",
+          "common_mistakes": [
+            "تقويس الظهر نحو الأمام.",
+            "ضغط الرأس إلى الأسفل باليد."
+          ],
+          "search_aliases": [
+            "إطالة خلف الرقبة",
+            "ستريتش قطري"
+          ]
+        },
+        "en": {
+          "name": "Diagonal neck stretch",
+          "summary": "A stretch for one side of the back of the neck, looking toward the armpit while the shoulder relaxes.",
+          "instruction_steps": [
+            "Sit tall and place one hand behind the back or on the edge of the seat.",
+            "Turn the nose toward the opposite armpit, then lower the chin a little.",
+            "Hold at a gentle stretch at the back of the neck and the top of the shoulder blade; the time is per side."
+          ],
+          "coaching_cues": [
+            "Lower the chin a little, not a lot",
+            "Keep the back tall and the shoulder low"
+          ],
+          "breathing_cue": "Breathe deeply into the upper back and breathe out long as you hold.",
+          "common_mistakes": [
+            "Rounding the back forward.",
+            "Pushing the head down with the hand."
+          ],
+          "search_aliases": [
+            "levator stretch",
+            "back of neck stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chin-to-chest-stretch",
+      "media_key": "ex-5012",
+      "exercise_id": "60000000-0000-4000-8000-000000005012",
+      "release_id": "61000000-0000-4000-8000-000000005012",
+      "media_asset_id": "62000000-0000-4000-8000-000000005012",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "neck",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "neck-diagonal-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck entry: the physiotherapist checks the range and the pace"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الذقن نحو الصدر",
+          "summary": "إطالة لطيفة لخلف الرقبة بإنزال الذقن نحو الصدر بوزن الرأس فقط.",
+          "instruction_steps": [
+            "الجلوس بظهر مستقيم والكتفان مرتخيتان واليدان على الفخذين.",
+            "إنزال الذقن ببطء نحو الصدر حتى شد لطيف في خلف الرقبة.",
+            "الثبات مع التنفس ثم رفع الرأس ببطء إلى وضعه."
+          ],
+          "coaching_cues": [
+            "وزن الرأس يكفي بلا ضغط",
+            "الظهر لا ينحني مع الرأس"
+          ],
+          "breathing_cue": "شهيق هادئ، ثم زفير طويل يرخي خلف الرقبة.",
+          "common_mistakes": [
+            "سحب الرأس إلى الأسفل باليدين.",
+            "رفع الرأس بسرعة في النهاية."
+          ],
+          "search_aliases": [
+            "إنزال الرأس",
+            "إطالة الرقبة للأمام"
+          ]
+        },
+        "en": {
+          "name": "Chin-to-chest stretch",
+          "summary": "A gentle stretch for the back of the neck, lowering the chin toward the chest with only the weight of the head.",
+          "instruction_steps": [
+            "Sit tall with relaxed shoulders and the hands on the thighs.",
+            "Lower the chin slowly toward the chest until you feel a gentle stretch at the back of the neck.",
+            "Hold as you breathe, then lift the head slowly back up."
+          ],
+          "coaching_cues": [
+            "Let the weight of the head do the work",
+            "Keep the back from rounding with the head"
+          ],
+          "breathing_cue": "Breathe in calmly, then breathe out long to soften the back of the neck.",
+          "common_mistakes": [
+            "Pulling the head down with the hands.",
+            "Lifting the head quickly at the end."
+          ],
+          "search_aliases": [
+            "neck flexion stretch",
+            "chin drop"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "behind-back-shoulder-stretch",
+      "media_key": "ex-5013",
+      "exercise_id": "60000000-0000-4000-8000-000000005013",
+      "release_id": "61000000-0000-4000-8000-000000005013",
+      "media_asset_id": "62000000-0000-4000-8000-000000005013",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "kneeling-overhead-shoulder-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الكتفين بشبك اليدين خلف الظهر",
+          "summary": "إطالة لمقدمة الكتفين والصدر بشبك اليدين خلف الظهر وفتح الصدر.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين وشبك اليدين خلف الظهر.",
+            "مدّ الذراعين ورفع اليدين قليلاً بعيداً عن الظهر مع فتح الصدر.",
+            "الثبات والرأس مستقيم فوق الكتفين ثم إرخاء اليدين ببطء."
+          ],
+          "coaching_cues": [
+            "الصدر يرتفع والكتفان تنزلان",
+            "منشفة بين اليدين إن لم تلتقيا"
+          ],
+          "breathing_cue": "شهيق يفتح الصدر، وزفير طويل مع الثبات.",
+          "common_mistakes": [
+            "الانحناء إلى الأمام لرفع اليدين أعلى.",
+            "دفع الرأس إلى الأمام."
+          ],
+          "search_aliases": [
+            "فتح الصدر",
+            "ستريتش الكتف الأمامي"
+          ]
+        },
+        "en": {
+          "name": "Behind-the-back shoulder stretch",
+          "summary": "A stretch for the front of the shoulders and the chest, clasping the hands behind the back and opening the chest.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and clasp the hands behind the back.",
+            "Straighten the arms and lift the hands a little away from the back as the chest opens.",
+            "Hold with the head tall over the shoulders, then release the hands slowly."
+          ],
+          "coaching_cues": [
+            "Lift the chest and let the shoulders drop",
+            "Hold a towel between the hands if they do not meet"
+          ],
+          "breathing_cue": "Breathe in to open the chest and out long as you hold.",
+          "common_mistakes": [
+            "Bending forward to lift the hands higher.",
+            "Pushing the head forward."
+          ],
+          "search_aliases": [
+            "clasped hands stretch",
+            "front shoulder stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-shoulder-rotation-stretch",
+      "media_key": "ex-5014",
+      "exercise_id": "60000000-0000-4000-8000-000000005014",
+      "release_id": "61000000-0000-4000-8000-000000005014",
+      "media_asset_id": "62000000-0000-4000-8000-000000005014",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "sleeper-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة دوران الكتف بالمنشفة",
+          "summary": "إطالة لدوران الكتف إلى الداخل بمنشفة خلف الظهر تسحبها اليد العليا.",
+          "instruction_steps": [
+            "مسك طرف منشفة باليد فوق الكتف وتركها تتدلى على الظهر.",
+            "مسك الطرف الآخر باليد السفلى خلف الظهر عند مستوى الخصر.",
+            "سحب المنشفة إلى الأعلى باليد العليا ببطء حتى شد لطيف في الكتف السفلى؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "السحب بطيء وخفيف",
+            "الظهر مستقيم والبطن مشدود"
+          ],
+          "breathing_cue": "تنفّس بهدوء، ومع كل زفير تصعد اليد السفلى قليلاً.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر.",
+            "جذب المنشفة بقوة مفاجئة."
+          ],
+          "search_aliases": [
+            "إطالة المنشفة",
+            "ستريتش الكتف خلف الظهر"
+          ]
+        },
+        "en": {
+          "name": "Towel shoulder rotation stretch",
+          "summary": "A stretch for inward shoulder rotation, with a towel behind the back pulled up by the top hand.",
+          "instruction_steps": [
+            "Hold one end of a towel in the hand above the shoulder and let it hang down the back.",
+            "Take the other end with the lower hand behind the back at waist height.",
+            "Pull the towel up slowly with the top hand until a gentle stretch in the lower shoulder; the time is per side."
+          ],
+          "coaching_cues": [
+            "Pull slowly and lightly",
+            "Keep the back tall and the abs braced"
+          ],
+          "breathing_cue": "Breathe calmly and let the lower hand rise a little on each breath out.",
+          "common_mistakes": [
+            "Arching the lower back.",
+            "Jerking the towel suddenly."
+          ],
+          "search_aliases": [
+            "towel stretch",
+            "behind-the-back towel stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "kneeling-overhead-shoulder-stretch",
+      "media_key": "ex-5015",
+      "exercise_id": "60000000-0000-4000-8000-000000005015",
+      "release_id": "61000000-0000-4000-8000-000000005015",
+      "media_asset_id": "62000000-0000-4000-8000-000000005015",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "behind-back-shoulder-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "overhead shoulder range and kneeling: the physiotherapist checks both"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الكتفين فوق الرأس على الركبتين",
+          "summary": "إطالة للكتفين والإبطين بوضع الساعدين على حافة الكنبة وترك الصدر ينزل.",
+          "instruction_steps": [
+            "الجثو أمام الكنبة ووضع الساعدين على حافة المقعد بعرض الكتفين.",
+            "الرجوع بالوركين إلى الخلف حتى تصبحا فوق الركبتين تقريباً.",
+            "ترك الصدر ينزل نحو الأرض بين الذراعين والثبات عند شد مريح في الكتفين."
+          ],
+          "coaching_cues": [
+            "الرأس بين الذراعين",
+            "البطن مشدود قليلاً لحماية أسفل الظهر"
+          ],
+          "breathing_cue": "زفير طويل يترك الصدر ينزل أكثر قليلاً.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر بقوة.",
+            "دفع الصدر إلى الأسفل بارتداد."
+          ],
+          "search_aliases": [
+            "ستريتش الكنبة للكتف",
+            "إطالة الإبط"
+          ]
+        },
+        "en": {
+          "name": "Kneeling overhead shoulder stretch",
+          "summary": "A stretch for the shoulders and armpits, resting the forearms on the sofa edge and letting the chest sink.",
+          "instruction_steps": [
+            "Kneel in front of a sofa and rest the forearms on the seat edge, shoulder-width apart.",
+            "Sit the hips back until they are roughly over the knees.",
+            "Let the chest sink toward the floor between the arms and hold at an easy stretch in the shoulders."
+          ],
+          "coaching_cues": [
+            "Keep the head between the arms",
+            "Brace the abs a little to protect the lower back"
+          ],
+          "breathing_cue": "A long breath out lets the chest sink a little further.",
+          "common_mistakes": [
+            "Sagging hard into the lower back.",
+            "Bouncing the chest down."
+          ],
+          "search_aliases": [
+            "sofa shoulder stretch",
+            "lat stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "eagle-arms-stretch",
+      "media_key": "ex-5016",
+      "exercise_id": "60000000-0000-4000-8000-000000005016",
+      "release_id": "61000000-0000-4000-8000-000000005016",
+      "media_asset_id": "62000000-0000-4000-8000-000000005016",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "cross-body-shoulder-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة ذراعي النسر",
+          "summary": "إطالة لأعلى الظهر وخلف الكتفين بلفّ الذراعين حول بعضهما.",
+          "instruction_steps": [
+            "الجلوس أو الوقوف بظهر مستقيم ومدّ الذراعين أمام الصدر.",
+            "وضع ذراع تحت الأخرى عند المرفقين، ثم ثني المرفقين وتقريب الكفّين أو ظهريهما.",
+            "رفع المرفقين قليلاً وإبعادهما عن الصدر والثبات، ثم تبديل الذراع السفلى؛ المدة المطلوبة لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الكتفان تنزلان بعيداً عن الأذنين",
+            "الشد يُحسّ بين لوحي الكتف"
+          ],
+          "breathing_cue": "تنفّس نحو أعلى الظهر ليتّسع ما بين لوحي الكتف.",
+          "common_mistakes": [
+            "رفع الكتفين مع المرفقين.",
+            "لفّ المعصمين بالقوة."
+          ],
+          "search_aliases": [
+            "ذراع النسر",
+            "لف الذراعين"
+          ]
+        },
+        "en": {
+          "name": "Eagle arms stretch",
+          "summary": "A stretch for the upper back and the back of the shoulders, wrapping the arms around each other.",
+          "instruction_steps": [
+            "Sit or stand tall and reach both arms out in front of the chest.",
+            "Cross one arm under the other at the elbows, then bend the elbows and bring the palms or the backs of the hands together.",
+            "Lift the elbows a little, ease them away from the chest and hold, then change the lower arm; the time is per arm."
+          ],
+          "coaching_cues": [
+            "Let the shoulders slide away from the ears",
+            "Feel the stretch between the shoulder blades"
+          ],
+          "breathing_cue": "Breathe into the upper back to widen the space between the shoulder blades.",
+          "common_mistakes": [
+            "Lifting the shoulders with the elbows.",
+            "Forcing the wrists to wrap."
+          ],
+          "search_aliases": [
+            "eagle arms",
+            "wrapped arm stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "shoulder-drop-breathing",
+      "media_key": "ex-5017",
+      "exercise_id": "60000000-0000-4000-8000-000000005017",
+      "release_id": "61000000-0000-4000-8000-000000005017",
+      "media_asset_id": "62000000-0000-4000-8000-000000005017",
+      "area": "shoulder",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 6,
+        "seconds": 60
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "diaphragmatic-breathing"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "تنفّس مع إرخاء الكتفين",
+          "summary": "تمرين تنفّس هادئ يرفع الكتفين مع الشهيق ويتركهما تسقطان مع الزفير لتخفيف شد الكتفين.",
+          "instruction_steps": [
+            "الجلوس بظهر مستقيم والقدمان على الأرض واليدان على الفخذين.",
+            "أخذ شهيق عميق من الأنف مع رفع الكتفين قليلاً نحو الأذنين.",
+            "إطلاق زفير طويل من الفم مع ترك الكتفين تسقطان بلا جهد، ثم البقاء مرتخياً لبضعة أنفاس قبل التكرار."
+          ],
+          "coaching_cues": [
+            "الزفير أطول من الشهيق",
+            "الفكّ والوجه مرتخيان"
+          ],
+          "breathing_cue": "شهيق في أربع عدّات، وزفير في ست عدّات أو أكثر.",
+          "common_mistakes": [
+            "حبس النفس بين الشهيق والزفير.",
+            "التنفس بسرعة."
+          ],
+          "search_aliases": [
+            "تنفس الاسترخاء",
+            "إرخاء الأكتاف"
+          ]
+        },
+        "en": {
+          "name": "Shoulder drop breathing",
+          "summary": "A calm breathing drill that lifts the shoulders on the breath in and lets them fall on the breath out to ease shoulder tension.",
+          "instruction_steps": [
+            "Sit tall with the feet on the floor and the hands on the thighs.",
+            "Breathe in deeply through the nose as the shoulders lift a little toward the ears.",
+            "Let a long breath out through the mouth as the shoulders drop without effort, then stay relaxed for a few breaths before repeating."
+          ],
+          "coaching_cues": [
+            "Make the breath out longer than the breath in",
+            "Keep the jaw and face soft"
+          ],
+          "breathing_cue": "Breathe in for a count of four and out for a count of six or more.",
+          "common_mistakes": [
+            "Holding the breath between in and out.",
+            "Breathing fast."
+          ],
+          "search_aliases": [
+            "relaxation breathing",
+            "shoulder release"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-slide",
+      "media_key": "ex-5018",
+      "exercise_id": "60000000-0000-4000-8000-000000005018",
+      "release_id": "61000000-0000-4000-8000-000000005018",
+      "media_asset_id": "62000000-0000-4000-8000-000000005018",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "scapular-push-up"
+        ],
+        "similar": [
+          "elbow-squeeze-back"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "انزلاق الذراعين على الحائط",
+          "summary": "تمرين لحركة الكتفين ولوحي الكتف بانزلاق الذراعين على الحائط من المرفقين المثنيين إلى فوق الرأس.",
+          "instruction_steps": [
+            "الوقوف والظهر إلى الحائط والقدمان على بعد خطوة قصيرة منه.",
+            "وضع الذراعين على الحائط والمرفقان مثنيان بمستوى الكتفين وظهرا الكفّين نحو الحائط.",
+            "مدّ الذراعين إلى الأعلى بانزلاق بطيء ثم إنزالهما إلى الوضع الأول مع ضمّ لوحي الكتف."
+          ],
+          "coaching_cues": [
+            "أسفل الظهر قريب من الحائط",
+            "الصعود بقدر ما تبقى الذراعان على الحائط"
+          ],
+          "breathing_cue": "شهيق مع الصعود، وزفير مع الإنزال.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر بعيداً عن الحائط.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "وول سلايد",
+            "ملاك الحائط"
+          ]
+        },
+        "en": {
+          "name": "Wall slide",
+          "summary": "A shoulder and shoulder-blade mobility exercise, sliding the arms up the wall from bent elbows to overhead.",
+          "instruction_steps": [
+            "Stand with the back to the wall and the feet a short step away from it.",
+            "Place the arms on the wall with the elbows bent at shoulder height and the backs of the hands toward the wall.",
+            "Slide the arms slowly up, then lower them to the start while drawing the shoulder blades together."
+          ],
+          "coaching_cues": [
+            "Keep the lower back close to the wall",
+            "Go only as high as the arms stay on the wall"
+          ],
+          "breathing_cue": "Breathe in as you slide up and out as you lower.",
+          "common_mistakes": [
+            "Arching the lower back off the wall.",
+            "Shrugging the shoulders up to the ears."
+          ],
+          "search_aliases": [
+            "wall angel",
+            "wall slides"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-arm-raise",
+      "media_key": "ex-5019",
+      "exercise_id": "60000000-0000-4000-8000-000000005019",
+      "release_id": "61000000-0000-4000-8000-000000005019",
+      "media_asset_id": "62000000-0000-4000-8000-000000005019",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "dumbbell-lateral-raise"
+        ],
+        "similar": [
+          "arm-scissors"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الذراعين جانبياً",
+          "summary": "تمرين للكتفين بلا أدوات يرفع الذراعين إلى الجانبين ببطء وتحت التحكم.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والذراعان بجانب الجسم والكفّان نحو الفخذين.",
+            "رفع الذراعين إلى الجانبين ببطء حتى مستوى الكتفين والمرفقان مثنيان قليلاً.",
+            "التوقف لحظة في الأعلى ثم الإنزال أبطأ من الرفع."
+          ],
+          "coaching_cues": [
+            "الإبهام يشير إلى الأمام قليلاً",
+            "الرفع حتى مستوى الكتف فقط",
+            "قارورتا ماء لزيادة الصعوبة"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "هزّ الجسم لرفع الذراعين.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "رفرفة جانبية بلا وزن",
+            "رفع جانبي"
+          ]
+        },
+        "en": {
+          "name": "Side arm raise",
+          "summary": "An equipment-free shoulder exercise that lifts the arms out to the sides slowly and under control.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart, the arms by your sides and the palms toward the thighs.",
+            "Raise the arms out to the sides slowly to shoulder height with the elbows a little bent.",
+            "Pause for a moment at the top, then lower more slowly than you lifted."
+          ],
+          "coaching_cues": [
+            "Let the thumbs point slightly forward",
+            "Stop at shoulder height",
+            "Hold two water bottles for more challenge"
+          ],
+          "breathing_cue": "Breathe out as you raise and in as you lower.",
+          "common_mistakes": [
+            "Swinging the body to lift the arms.",
+            "Shrugging the shoulders up to the ears."
+          ],
+          "search_aliases": [
+            "bodyweight lateral raise",
+            "arm raise"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "arm-scissors",
+      "media_key": "ex-5020",
+      "exercise_id": "60000000-0000-4000-8000-000000005020",
+      "release_id": "61000000-0000-4000-8000-000000005020",
+      "media_asset_id": "62000000-0000-4000-8000-000000005020",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "side-arm-raise"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "مقص الذراعين",
+          "summary": "تمرين تحمّل للكتفين يقاطع الذراعين الممدودتين أمام الصدر بإيقاع مضبوط.",
+          "instruction_steps": [
+            "الوقوف والذراعان ممدودتان أمام الصدر بمستوى الكتفين والكفّان نحو الأرض.",
+            "تحريك الذراعين أفقياً لتتقاطعا، ذراع فوق الأخرى، ثم فتحهما قليلاً.",
+            "تبديل الذراع العليا في كل تقاطع مع بقاء الذراعين بمستوى الكتفين حتى نهاية الوقت."
+          ],
+          "coaching_cues": [
+            "الذراعان لا تنخفضان مع التعب",
+            "البطن مشدود والظهر مستقيم"
+          ],
+          "breathing_cue": "تنفّس بإيقاع منتظم ولا تحبس النفس.",
+          "common_mistakes": [
+            "إنزال الذراعين تحت مستوى الكتف.",
+            "تقويس الظهر مع التعب."
+          ],
+          "search_aliases": [
+            "سيزر الذراعين",
+            "مقص اليدين"
+          ]
+        },
+        "en": {
+          "name": "Arm scissors",
+          "summary": "A shoulder endurance exercise that crosses the straight arms in front of the chest at a controlled pace.",
+          "instruction_steps": [
+            "Stand with the arms straight out in front of the chest at shoulder height, palms down.",
+            "Move the arms sideways so they cross, one over the other, then open them a little.",
+            "Change the top arm on each cross and keep the arms at shoulder height until the time ends."
+          ],
+          "coaching_cues": [
+            "Do not let the arms drop as you tire",
+            "Brace the abs and keep the back straight"
+          ],
+          "breathing_cue": "Breathe at a steady rhythm and never hold the breath.",
+          "common_mistakes": [
+            "Letting the arms sink below shoulder height.",
+            "Arching the back as you tire."
+          ],
+          "search_aliases": [
+            "arm crosses",
+            "scissor arms"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "elbow-squeeze-back",
+      "media_key": "ex-5021",
+      "exercise_id": "60000000-0000-4000-8000-000000005021",
+      "release_id": "61000000-0000-4000-8000-000000005021",
+      "media_asset_id": "62000000-0000-4000-8000-000000005021",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "bent-over-reverse-fly"
+        ],
+        "similar": [
+          "towel-pull-apart"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ضمّ المرفقين إلى الخلف",
+          "summary": "تمرين لأعلى الظهر وخلف الكتفين يسحب المرفقين إلى الخلف ويضمّ لوحي الكتف.",
+          "instruction_steps": [
+            "الوقوف والذراعان مثنيتان بزاوية قائمة والمرفقان قرب الجسم والكفّان إلى الأمام.",
+            "سحب المرفقين إلى الخلف وضمّ لوحي الكتف كأنهما يمسكان قلماً بينهما.",
+            "التوقف لحظة ثم إرجاع المرفقين ببطء إلى الأمام."
+          ],
+          "coaching_cues": [
+            "الكتفان منخفضتان طوال الحركة",
+            "الضمّ من لوحي الكتف لا من أسفل الظهر"
+          ],
+          "breathing_cue": "زفير مع الضمّ، وشهيق مع الإرخاء.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر عند الضمّ.",
+            "دفع الرأس إلى الأمام."
+          ],
+          "search_aliases": [
+            "سحب الأكواع",
+            "ضم لوحي الكتف"
+          ]
+        },
+        "en": {
+          "name": "Elbow squeeze back",
+          "summary": "An upper-back and rear-shoulder exercise that draws the elbows back and squeezes the shoulder blades together.",
+          "instruction_steps": [
+            "Stand with the arms bent to a right angle, the elbows close to the body and the palms facing forward.",
+            "Draw the elbows back and squeeze the shoulder blades as if holding a pencil between them.",
+            "Pause for a moment, then bring the elbows forward slowly."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders low the whole time",
+            "Squeeze from the shoulder blades, not the lower back"
+          ],
+          "breathing_cue": "Breathe out as you squeeze and in as you release.",
+          "common_mistakes": [
+            "Arching the lower back to squeeze.",
+            "Pushing the head forward."
+          ],
+          "search_aliases": [
+            "shoulder blade squeeze",
+            "scapular squeeze"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "band-external-rotation",
+      "media_key": "ex-5022",
+      "exercise_id": "60000000-0000-4000-8000-000000005022",
+      "release_id": "61000000-0000-4000-8000-000000005022",
+      "media_asset_id": "62000000-0000-4000-8000-000000005022",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "side-lying-external-rotation"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "rotator cuff work: the physiotherapist checks the range and band tension"
+      },
+      "translations": {
+        "ar": {
+          "name": "تدوير الكتف للخارج بالمطاط",
+          "summary": "تمرين لعضلات الكتف الدوّارة يدير الساعد إلى الخارج ضد مقاومة المطاط.",
+          "instruction_steps": [
+            "ربط المطاط بمقبض باب مغلق بإحكام على مستوى المرفق والوقوف بجانبه.",
+            "مسك المطاط باليد البعيدة عن الباب والمرفق مثني بزاوية قائمة وملاصق للخصر، ومنشفة صغيرة مطوية بينهما.",
+            "إدارة الساعد إلى الخارج ببطء ثم إعادته إلى أمام البطن؛ العدد المطلوب لكل ذراع."
+          ],
+          "coaching_cues": [
+            "المرفق لا يبتعد عن الخصر",
+            "المقاومة خفيفة والحركة نظيفة"
+          ],
+          "breathing_cue": "زفير مع الإدارة إلى الخارج، وشهيق مع العودة.",
+          "common_mistakes": [
+            "إبعاد المرفق عن الجسم.",
+            "لفّ الجذع بدل الساعد."
+          ],
+          "search_aliases": [
+            "روتيشن خارجي",
+            "تدوير خارجي للكتف"
+          ]
+        },
+        "en": {
+          "name": "Band external rotation",
+          "summary": "A rotator-cuff exercise that turns the forearm outward against a band.",
+          "instruction_steps": [
+            "Anchor the band at elbow height in a firmly closed door and stand side-on to it.",
+            "Hold the band in the hand farther from the door, the elbow bent to a right angle against the waist with a small folded towel between them.",
+            "Turn the forearm outward slowly, then bring it back in front of the stomach; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the elbow against the waist",
+            "Use light tension and a clean movement"
+          ],
+          "breathing_cue": "Breathe out as you turn out and in as you return.",
+          "common_mistakes": [
+            "Letting the elbow drift away from the body.",
+            "Turning the trunk instead of the forearm."
+          ],
+          "search_aliases": [
+            "rotator cuff rotation",
+            "band shoulder rotation"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pike-push-up",
+      "media_key": "ex-5023",
+      "exercise_id": "60000000-0000-4000-8000-000000005023",
+      "release_id": "61000000-0000-4000-8000-000000005023",
+      "media_asset_id": "62000000-0000-4000-8000-000000005023",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "incline-push-up",
+          "plank-to-downward-dog"
+        ],
+        "progression": [
+          "decline-pike-push-up"
+        ],
+        "similar": [
+          "dolphin-push-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "dolphin-push-up"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load on the hands: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط الكتف المنحني",
+          "summary": "تمرين ضغط للكتفين من وضع الوركين المرتفعين، وهو البديل بلا أدوات للضغط فوق الرأس.",
+          "instruction_steps": [
+            "البدء من وضع الضغط ثم المشي بالقدمين نحو اليدين ورفع الوركين حتى يأخذ الجسم شكل الرقم ٨.",
+            "ثني المرفقين وإنزال قمة الرأس نحو الأرض أمام اليدين قليلاً.",
+            "دفع الأرض لمدّ الذراعين والعودة إلى وضع البداية مع بقاء الوركين مرتفعين."
+          ],
+          "coaching_cues": [
+            "المرفقان يتجهان إلى الخلف بزاوية لا إلى الجانبين",
+            "الوزن فوق الكتفين لا على القدمين"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "إنزال الوركين حتى يصير ضغطاً عادياً.",
+            "النزول السريع على الرأس."
+          ],
+          "search_aliases": [
+            "بايك بوش أب",
+            "ضغط الكتف"
+          ]
+        },
+        "en": {
+          "name": "Pike push-up",
+          "summary": "A shoulder press from a hips-high position, the equipment-free swap for overhead pressing.",
+          "instruction_steps": [
+            "Start in a push-up position, walk the feet toward the hands and lift the hips into an upside-down V.",
+            "Bend the elbows and lower the top of the head toward the floor a little in front of the hands.",
+            "Push the floor away to straighten the arms and return to the start with the hips still high."
+          ],
+          "coaching_cues": [
+            "Point the elbows back at an angle, not out to the sides",
+            "Keep the weight over the shoulders, not the feet"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you push.",
+          "common_mistakes": [
+            "Dropping the hips until it becomes a normal push-up.",
+            "Dropping fast onto the head."
+          ],
+          "search_aliases": [
+            "pike press",
+            "pike push-ups"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "scapular-push-up",
+      "media_key": "ex-5024",
+      "exercise_id": "60000000-0000-4000-8000-000000005024",
+      "release_id": "61000000-0000-4000-8000-000000005024",
+      "media_asset_id": "62000000-0000-4000-8000-000000005024",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "plank-shoulder-taps"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load on the hands: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط لوحي الكتف",
+          "summary": "تمرين صغير المدى يحرّك لوحي الكتف فقط من وضع البلانك لبناء ثبات الكتفين.",
+          "instruction_steps": [
+            "البدء من وضع البلانك على الكفّين والذراعان مستقيمتان والجسم خط واحد.",
+            "ترك الصدر ينزل قليلاً بين الكتفين بضمّ لوحي الكتف، دون ثني المرفقين.",
+            "دفع الأرض لإبعاد لوحي الكتف عن بعضهما ورفع أعلى الظهر قليلاً."
+          ],
+          "coaching_cues": [
+            "المرفقان مستقيمان طوال الوقت",
+            "الحركة من لوحي الكتف فقط",
+            "الركبتان على الأرض لتسهيله"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "ثني المرفقين كأنه ضغط عادي.",
+            "ترك الوركين يهبطان."
+          ],
+          "search_aliases": [
+            "سكابيولار بوش أب",
+            "ضغط الكتف الصغير"
+          ]
+        },
+        "en": {
+          "name": "Scapular push-up",
+          "summary": "A small-range exercise that moves only the shoulder blades from a plank to build shoulder stability.",
+          "instruction_steps": [
+            "Start in a high plank with the arms straight and the body in one line.",
+            "Let the chest sink a little between the shoulders by drawing the shoulder blades together, without bending the elbows.",
+            "Push the floor away to spread the shoulder blades and round the upper back slightly."
+          ],
+          "coaching_cues": [
+            "Keep the elbows straight the whole time",
+            "Move only from the shoulder blades",
+            "Put the knees down to make it easier"
+          ],
+          "breathing_cue": "Breathe in as you sink and out as you push.",
+          "common_mistakes": [
+            "Bending the elbows into a normal push-up.",
+            "Letting the hips sag."
+          ],
+          "search_aliases": [
+            "scap push-up",
+            "plank shoulder blade push"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "plank-to-downward-dog",
+      "media_key": "ex-5025",
+      "exercise_id": "60000000-0000-4000-8000-000000005025",
+      "release_id": "61000000-0000-4000-8000-000000005025",
+      "media_asset_id": "62000000-0000-4000-8000-000000005025",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [
+          "pike-push-up"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load on the hands: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "من البلانك إلى وضعية الكلب المتجه للأسفل",
+          "summary": "تمرين ينتقل من البلانك إلى رفع الوركين عالياً لتقوية الكتفين وإطالة خلف الساقين.",
+          "instruction_steps": [
+            "البدء من وضع البلانك على الكفّين والكتفان فوق المعصمين.",
+            "دفع الأرض ورفع الوركين إلى الأعلى والخلف حتى تصطف الذراعان مع الظهر.",
+            "العودة ببطء إلى البلانك دون أن يهبط الوركان تحت خط الجسم."
+          ],
+          "coaching_cues": [
+            "الكتفان تدفعان الأرض بعيداً",
+            "الركبتان مثنيتان قليلاً إن شُدّ خلف الساقين"
+          ],
+          "breathing_cue": "زفير مع رفع الوركين، وشهيق مع العودة.",
+          "common_mistakes": [
+            "هبوط الوركين عند العودة.",
+            "انهيار أعلى الظهر بين الذراعين."
+          ],
+          "search_aliases": [
+            "بلانك داون دوق",
+            "داون دوغ"
+          ]
+        },
+        "en": {
+          "name": "Plank to downward dog",
+          "summary": "Moves from a plank to hips high to strengthen the shoulders and stretch the backs of the legs.",
+          "instruction_steps": [
+            "Start in a high plank with the shoulders over the wrists.",
+            "Push the floor away and lift the hips up and back until the arms line up with the back.",
+            "Return slowly to the plank without letting the hips drop below the body line."
+          ],
+          "coaching_cues": [
+            "Push the floor away with the shoulders",
+            "Bend the knees a little if the backs of the legs are tight"
+          ],
+          "breathing_cue": "Breathe out as the hips lift and in as you return.",
+          "common_mistakes": [
+            "Letting the hips sag on the way back.",
+            "Collapsing the upper back between the arms."
+          ],
+          "search_aliases": [
+            "plank to pike",
+            "down dog plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dolphin-push-up",
+      "media_key": "ex-5026",
+      "exercise_id": "60000000-0000-4000-8000-000000005026",
+      "release_id": "61000000-0000-4000-8000-000000005026",
+      "media_asset_id": "62000000-0000-4000-8000-000000005026",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank-to-downward-dog"
+        ],
+        "progression": [
+          "decline-pike-push-up"
+        ],
+        "similar": [
+          "pike-push-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط الدولفين",
+          "summary": "تمرين للكتفين على الساعدين ينقل الصدر إلى الأمام والخلف من وضع الوركين المرتفعين، وهو أخف على المعصمين.",
+          "instruction_steps": [
+            "البدء على الساعدين والركبتين ثم رفع الركبتين والوركين حتى يأخذ الجسم شكل الرقم ٨.",
+            "نقل الصدر إلى الأمام حتى يصل الذقن فوق اليدين تقريباً مع بقاء الوركين مرتفعين نسبياً.",
+            "دفع الساعدين في الأرض وإرجاع الوركين إلى الأعلى والخلف."
+          ],
+          "coaching_cues": [
+            "الساعدان متوازيان وثابتان",
+            "الحركة من الكتفين والوركين معاً"
+          ],
+          "breathing_cue": "شهيق مع التقدم، وزفير مع الرجوع.",
+          "common_mistakes": [
+            "هبوط أسفل الظهر عند التقدم.",
+            "تقريب اليدين والمرفقين من بعضهما."
+          ],
+          "search_aliases": [
+            "دولفين بوش أب",
+            "ضغط الساعد"
+          ]
+        },
+        "en": {
+          "name": "Dolphin push-up",
+          "summary": "A forearm shoulder exercise moving the chest forward and back from a hips-high position, easier on the wrists.",
+          "instruction_steps": [
+            "Start on the forearms and knees, then lift the knees and hips into an upside-down V.",
+            "Shift the chest forward until the chin is roughly over the hands, keeping the hips fairly high.",
+            "Press the forearms into the floor and send the hips back up."
+          ],
+          "coaching_cues": [
+            "Keep the forearms parallel and planted",
+            "Move from the shoulders and hips together"
+          ],
+          "breathing_cue": "Breathe in as you shift forward and out as you go back.",
+          "common_mistakes": [
+            "Sagging the lower back as you move forward.",
+            "Letting the hands and elbows drift in."
+          ],
+          "search_aliases": [
+            "forearm pike push-up",
+            "dolphin"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-pull-apart",
+      "media_key": "ex-5027",
+      "exercise_id": "60000000-0000-4000-8000-000000005027",
+      "release_id": "61000000-0000-4000-8000-000000005027",
+      "media_asset_id": "62000000-0000-4000-8000-000000005027",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "elbow-squeeze-back"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "شد المنشفة إلى الجانبين",
+          "summary": "تمرين لخلف الكتفين بشد منشفة بقوة إلى الجانبين أثناء رفعها وإنزالها.",
+          "instruction_steps": [
+            "الوقوف ومسك منشفة مشدودة بالكفّين أمام الصدر بعرض أوسع من الكتفين.",
+            "شدّ المنشفة بقوة كأنها ستتمزق ورفعها ببطء فوق الرأس دون تقويس الظهر.",
+            "إنزالها ببطء إلى أمام الصدر مع استمرار الشد طوال الحركة."
+          ],
+          "coaching_cues": [
+            "الشد لا يتوقف لحظة",
+            "لوحا الكتف ينضمّان مع الشد"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "إرخاء المنشفة في منتصف الحركة.",
+            "تقويس أسفل الظهر عند رفعها."
+          ],
+          "search_aliases": [
+            "تمرين المنشفة للكتف",
+            "سحب المنشفة"
+          ]
+        },
+        "en": {
+          "name": "Towel pull-apart",
+          "summary": "A rear-shoulder exercise that pulls a towel hard outward while raising and lowering it.",
+          "instruction_steps": [
+            "Stand holding a towel taut in both hands in front of the chest, wider than the shoulders.",
+            "Pull the towel hard as if trying to tear it and raise it slowly overhead without arching the back.",
+            "Lower it slowly back in front of the chest, keeping the pull the whole way."
+          ],
+          "coaching_cues": [
+            "Never let the pull ease off",
+            "Draw the shoulder blades together as you pull"
+          ],
+          "breathing_cue": "Breathe out as you raise and in as you lower.",
+          "common_mistakes": [
+            "Letting the towel go slack mid-way.",
+            "Arching the lower back as it goes up."
+          ],
+          "search_aliases": [
+            "towel shoulder pull",
+            "towel pull"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-lying-external-rotation",
+      "media_key": "ex-5028",
+      "exercise_id": "60000000-0000-4000-8000-000000005028",
+      "release_id": "61000000-0000-4000-8000-000000005028",
+      "media_asset_id": "62000000-0000-4000-8000-000000005028",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "band-external-rotation"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "rotator cuff work: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "تدوير الكتف للخارج على الجنب",
+          "summary": "تمرين لعضلات الكتف الدوّارة بلا أدوات، يرفع الساعد العلوي من الاستلقاء على الجنب.",
+          "instruction_steps": [
+            "الاستلقاء على جنب ووسادة تحت الرأس، والذراع العليا مثنية بزاوية قائمة والمرفق على الخصر.",
+            "إدارة الساعد العلوي إلى الأعلى ببطء مع بقاء المرفق ملاصقاً للخصر.",
+            "إنزاله ببطء إلى أمام البطن؛ قارورة ماء صغيرة تزيد الصعوبة، والعدد المطلوب لكل ذراع."
+          ],
+          "coaching_cues": [
+            "منشفة مطوية بين المرفق والخصر",
+            "الصدر لا يتدحرج إلى الخلف"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "رفع المرفق عن الخصر.",
+            "التدحرج إلى الخلف لرفع الساعد أعلى."
+          ],
+          "search_aliases": [
+            "روتيشن خارجي على الجنب",
+            "تمرين الكفة المدورة"
+          ]
+        },
+        "en": {
+          "name": "Side-lying external rotation",
+          "summary": "An equipment-free rotator-cuff exercise that lifts the top forearm while lying on the side.",
+          "instruction_steps": [
+            "Lie on one side with a pillow under the head, the top arm bent to a right angle and the elbow on the waist.",
+            "Turn the top forearm up slowly while the elbow stays against the waist.",
+            "Lower it slowly in front of the stomach; a small water bottle makes it harder, and the count is per arm."
+          ],
+          "coaching_cues": [
+            "Keep a folded towel between the elbow and the waist",
+            "Do not let the chest roll back"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Lifting the elbow off the waist.",
+            "Rolling back to lift the forearm higher."
+          ],
+          "search_aliases": [
+            "side lying rotation",
+            "rotator cuff lift"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bent-over-reverse-fly",
+      "media_key": "ex-5029",
+      "exercise_id": "60000000-0000-4000-8000-000000005029",
+      "release_id": "61000000-0000-4000-8000-000000005029",
+      "media_asset_id": "62000000-0000-4000-8000-000000005029",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "elbow-squeeze-back"
+        ],
+        "progression": [
+          "dumbbell-reverse-fly"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "hip hinge: the physiotherapist checks the back position"
+      },
+      "translations": {
+        "ar": {
+          "name": "الرفرفة العكسية منحنياً",
+          "summary": "تمرين لخلف الكتفين بلا أدوات يفتح الذراعين إلى الجانبين من وضع الانحناء بالوركين.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين، ثم الانحناء من الوركين بظهر مستقيم والركبتان مثنيتان قليلاً.",
+            "ترك الذراعين تتدليان تحت الكتفين والإبهامان إلى الخارج.",
+            "رفع الذراعين إلى الجانبين حتى مستوى الظهر بضمّ لوحي الكتف، ثم الإنزال ببطء."
+          ],
+          "coaching_cues": [
+            "الظهر مستقيم والرقبة امتداد له",
+            "قارورتا ماء لزيادة الصعوبة"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "تقويس الظهر أثناء الانحناء.",
+            "أرجحة الذراعين بسرعة."
+          ],
+          "search_aliases": [
+            "ريفيرس فلاي",
+            "رفرفة خلفية"
+          ]
+        },
+        "en": {
+          "name": "Bent-over reverse fly",
+          "summary": "An equipment-free rear-shoulder exercise that opens the arms to the sides from a hip hinge.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart, then hinge at the hips with a flat back and soft knees.",
+            "Let the arms hang under the shoulders with the thumbs turned out.",
+            "Raise the arms out to the sides to back height by squeezing the shoulder blades, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Keep the back flat and the neck in line with it",
+            "Hold two water bottles for more challenge"
+          ],
+          "breathing_cue": "Breathe out as you raise and in as you lower.",
+          "common_mistakes": [
+            "Rounding the back in the hinge.",
+            "Swinging the arms fast."
+          ],
+          "search_aliases": [
+            "reverse fly",
+            "rear delt raise"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "overhead-punches",
+      "media_key": "ex-5030",
+      "exercise_id": "60000000-0000-4000-8000-000000005030",
+      "release_id": "61000000-0000-4000-8000-000000005030",
+      "media_asset_id": "62000000-0000-4000-8000-000000005030",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "moderate",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 30,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "arm-scissors"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "لكمات فوق الرأس",
+          "summary": "تمرين سريع للكتفين يرفع قبضة بعد أخرى إلى الأعلى بإيقاع مستمر يرفع النبض.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين والركبتان مرتخيتان والقبضتان عند الكتفين.",
+            "لكم الهواء إلى الأعلى بقبضة واحدة حتى تمتد الذراع ثم إرجاعها إلى الكتف.",
+            "التبديل بين القبضتين بإيقاع سريع ومنتظم حتى نهاية الوقت."
+          ],
+          "coaching_cues": [
+            "البطن مشدود والظهر لا يتقوس",
+            "المرفق لا يُقفل بقوة في الأعلى"
+          ],
+          "breathing_cue": "زفير قصير مع كل لكمة.",
+          "common_mistakes": [
+            "تقويس الظهر مع التعب.",
+            "رمي الذراع وقفل المرفق بعنف."
+          ],
+          "search_aliases": [
+            "بنشز فوق الرأس",
+            "لكمات للأعلى"
+          ]
+        },
+        "en": {
+          "name": "Overhead punches",
+          "summary": "A fast shoulder exercise punching one fist up after the other at a steady rhythm that lifts the heart rate.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart, soft knees and the fists at the shoulders.",
+            "Punch one fist straight up until the arm is long, then bring it back to the shoulder.",
+            "Alternate fists at a quick, steady pace until the time ends."
+          ],
+          "coaching_cues": [
+            "Brace the abs so the back does not arch",
+            "Do not snap the elbow straight at the top"
+          ],
+          "breathing_cue": "Breathe out sharply with each punch.",
+          "common_mistakes": [
+            "Arching the back as you tire.",
+            "Throwing the arm and locking the elbow hard."
+          ],
+          "search_aliases": [
+            "punch ups",
+            "overhead boxing"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "isometric-wall-lateral-press",
+      "media_key": "ex-5031",
+      "exercise_id": "60000000-0000-4000-8000-000000005031",
+      "release_id": "61000000-0000-4000-8000-000000005031",
+      "media_asset_id": "62000000-0000-4000-8000-000000005031",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "side-arm-raise"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط الكتف الجانبي الثابت على الحائط",
+          "summary": "تمرين ثابت للكتف يدفع الذراع جانبياً نحو الحائط دون حركة، خيار هادئ لبناء قوة الكتف.",
+          "instruction_steps": [
+            "الوقوف بجانب الحائط والذراع القريبة مثنية بزاوية قائمة وظاهر الساعد على الحائط.",
+            "دفع الساعد نحو الحائط بقوة متوسطة كأن الذراع ترتفع جانبياً، دون حركة.",
+            "الثبات مع الدفع طوال الوقت ثم الإرخاء ببطء؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "القوة تزيد تدريجياً لا دفعة واحدة",
+            "الكتف منخفضة والجسم مستقيم"
+          ],
+          "breathing_cue": "تنفّس بانتظام طوال الدفع ولا تحبس النفس.",
+          "common_mistakes": [
+            "إمالة الجسم بعيداً عن الحائط.",
+            "الدفع بأقصى قوة حتى الألم."
+          ],
+          "search_aliases": [
+            "آيزومتريك كتف",
+            "ضغط ثابت على الجدار"
+          ]
+        },
+        "en": {
+          "name": "Isometric wall lateral press",
+          "summary": "A static shoulder exercise pressing the arm sideways into the wall without moving, a calm way to build shoulder strength.",
+          "instruction_steps": [
+            "Stand side-on to a wall with the near arm bent to a right angle and the outside of the forearm on the wall.",
+            "Press the forearm into the wall with moderate force as if lifting the arm sideways, without moving.",
+            "Hold the press for the whole time, then release slowly; the time is per side."
+          ],
+          "coaching_cues": [
+            "Build the force gradually, not all at once",
+            "Keep the shoulder low and the body upright"
+          ],
+          "breathing_cue": "Breathe evenly the whole time and never hold the breath.",
+          "common_mistakes": [
+            "Leaning the body away from the wall.",
+            "Pressing as hard as possible into pain."
+          ],
+          "search_aliases": [
+            "isometric shoulder press",
+            "wall shoulder hold"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "band-face-pull",
+      "media_key": "ex-5032",
+      "exercise_id": "60000000-0000-4000-8000-000000005032",
+      "release_id": "61000000-0000-4000-8000-000000005032",
+      "media_asset_id": "62000000-0000-4000-8000-000000005032",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-reverse-fly"
+        ],
+        "no_equipment_swap": [
+          "towel-pull-apart"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "سحب المطاط نحو الوجه",
+          "summary": "تمرين لخلف الكتفين وأعلى الظهر يسحب المطاط نحو الوجه ويفتح المرفقين إلى الخارج.",
+          "instruction_steps": [
+            "ربط المطاط بمقبض باب مغلق بإحكام فوق مستوى الرأس قليلاً والوقوف مواجهاً له.",
+            "مسك طرفي المطاط والكفّان إلى الأسفل، والرجوع خطوة حتى يشتد.",
+            "سحب المطاط نحو الجبهة مع فتح المرفقين إلى الجانبين وضمّ لوحي الكتف، ثم الإرجاع ببطء."
+          ],
+          "coaching_cues": [
+            "المرفقان أعلى من المعصمين قليلاً",
+            "الصدر ثابت ولا يميل إلى الخلف"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الإرجاع.",
+          "common_mistakes": [
+            "الميل بالجسم إلى الخلف للسحب.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "فيس بول",
+            "سحب للوجه"
+          ]
+        },
+        "en": {
+          "name": "Band face pull",
+          "summary": "A rear-shoulder and upper-back exercise pulling the band toward the face as the elbows open out.",
+          "instruction_steps": [
+            "Anchor the band slightly above head height in a firmly closed door and face it.",
+            "Hold both ends with the palms down and step back until the band is taut.",
+            "Pull the band toward the forehead, opening the elbows out and squeezing the shoulder blades, then return slowly."
+          ],
+          "coaching_cues": [
+            "Keep the elbows a little higher than the wrists",
+            "Keep the chest still, without leaning back"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you return.",
+          "common_mistakes": [
+            "Leaning back to pull.",
+            "Shrugging the shoulders up to the ears."
+          ],
+          "search_aliases": [
+            "face pull",
+            "band face pulls"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "band-overhead-press",
+      "media_key": "ex-5033",
+      "exercise_id": "60000000-0000-4000-8000-000000005033",
+      "release_id": "61000000-0000-4000-8000-000000005033",
+      "media_asset_id": "62000000-0000-4000-8000-000000005033",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "dumbbell-arnold-press"
+        ],
+        "similar": [
+          "dumbbell-shoulder-press"
+        ],
+        "no_equipment_swap": [
+          "pike-push-up"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "الضغط فوق الرأس بالمطاط",
+          "summary": "تمرين ضغط للكتفين بالوقوف على المطاط ودفعه فوق الرأس.",
+          "instruction_steps": [
+            "الوقوف بالقدمين على منتصف المطاط بعرض الوركين ومسك الطرفين عند الكتفين.",
+            "دفع اليدين إلى الأعلى حتى تمتد الذراعان فوق الرأس دون قفل المرفقين.",
+            "الإنزال ببطء إلى مستوى الكتفين مع بقاء البطن مشدوداً."
+          ],
+          "coaching_cues": [
+            "الضلوع لا تبرز إلى الأمام",
+            "الرأس يعود بين الذراعين في الأعلى"
+          ],
+          "breathing_cue": "زفير مع الدفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر عند الدفع.",
+            "ترك المطاط يسحب اليدين بسرعة إلى الأسفل."
+          ],
+          "search_aliases": [
+            "شولدر برس بالمطاط",
+            "ضغط أكتاف مطاط"
+          ]
+        },
+        "en": {
+          "name": "Band overhead press",
+          "summary": "A shoulder press standing on the band and pushing it overhead.",
+          "instruction_steps": [
+            "Stand on the middle of the band with the feet hip-width apart and hold the ends at the shoulders.",
+            "Press the hands up until the arms are long overhead without locking the elbows.",
+            "Lower slowly to shoulder height with the abs still braced."
+          ],
+          "coaching_cues": [
+            "Keep the ribs from flaring forward",
+            "Bring the head back between the arms at the top"
+          ],
+          "breathing_cue": "Breathe out as you press and in as you lower.",
+          "common_mistakes": [
+            "Arching the lower back as you press.",
+            "Letting the band snap the hands down."
+          ],
+          "search_aliases": [
+            "band shoulder press",
+            "banded press"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-lateral-raise",
+      "media_key": "ex-5034",
+      "exercise_id": "60000000-0000-4000-8000-000000005034",
+      "release_id": "61000000-0000-4000-8000-000000005034",
+      "media_asset_id": "62000000-0000-4000-8000-000000005034",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "side-arm-raise"
+        ],
+        "progression": [],
+        "similar": [
+          "resistance-band-lateral-raise"
+        ],
+        "no_equipment_swap": [
+          "side-arm-raise"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "الرفرفة الجانبية بالدمبل",
+          "summary": "تمرين لجانب الكتفين يرفع الدمبلين إلى الجانبين حتى مستوى الكتف.",
+          "instruction_steps": [
+            "الوقوف ومسك دمبل خفيف بكل يد بجانب الفخذين والمرفقان مثنيان قليلاً.",
+            "رفع الدمبلين إلى الجانبين حتى مستوى الكتفين بقيادة المرفقين.",
+            "الإنزال ببطء دون أن يرتطم الدمبلان بالفخذين."
+          ],
+          "coaching_cues": [
+            "المرفقان يقودان الحركة",
+            "وزن خفيف وحركة بطيئة"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "أرجحة الجسم لرفع الوزن.",
+            "الرفع أعلى من الكتف مع هزّ الكتفين."
+          ],
+          "search_aliases": [
+            "لاترال رايز",
+            "رفرفة جانبي دمبل"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell lateral raise",
+          "summary": "A side-shoulder exercise raising the dumbbells out to the sides up to shoulder height.",
+          "instruction_steps": [
+            "Stand holding a light dumbbell in each hand by the thighs with the elbows a little bent.",
+            "Raise the dumbbells out to the sides to shoulder height, leading with the elbows.",
+            "Lower slowly without letting the dumbbells knock the thighs."
+          ],
+          "coaching_cues": [
+            "Lead with the elbows",
+            "Use a light weight and a slow pace"
+          ],
+          "breathing_cue": "Breathe out as you raise and in as you lower.",
+          "common_mistakes": [
+            "Swinging the body to lift the weight.",
+            "Going above the shoulder with a shrug."
+          ],
+          "search_aliases": [
+            "lateral raise",
+            "side raise"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-front-raise",
+      "media_key": "ex-5035",
+      "exercise_id": "60000000-0000-4000-8000-000000005035",
+      "release_id": "61000000-0000-4000-8000-000000005035",
+      "media_asset_id": "62000000-0000-4000-8000-000000005035",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-lateral-raise"
+        ],
+        "no_equipment_swap": [
+          "side-arm-raise"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "الرفع الأمامي بالدمبل",
+          "summary": "تمرين لمقدمة الكتفين يرفع الدمبلين أمام الجسم حتى مستوى الكتف.",
+          "instruction_steps": [
+            "الوقوف ومسك دمبل بكل يد أمام الفخذين والكفّان نحو الجسم.",
+            "رفع الدمبلين أمام الجسم بذراعين شبه ممدودتين حتى مستوى الكتفين.",
+            "التوقف لحظة ثم الإنزال ببطء إلى أمام الفخذين."
+          ],
+          "coaching_cues": [
+            "الجذع ثابت لا يميل إلى الخلف",
+            "الكتفان منخفضتان أثناء الرفع"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "الميل إلى الخلف لرفع الوزن.",
+            "الإنزال السريع بلا تحكم."
+          ],
+          "search_aliases": [
+            "فرونت رايز",
+            "رفع أمامي"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell front raise",
+          "summary": "A front-shoulder exercise raising the dumbbells in front of the body to shoulder height.",
+          "instruction_steps": [
+            "Stand holding a dumbbell in each hand in front of the thighs, palms toward the body.",
+            "Raise the dumbbells in front of you with nearly straight arms to shoulder height.",
+            "Pause for a moment, then lower slowly to the thighs."
+          ],
+          "coaching_cues": [
+            "Keep the trunk still, without leaning back",
+            "Keep the shoulders down as the arms rise"
+          ],
+          "breathing_cue": "Breathe out as you raise and in as you lower.",
+          "common_mistakes": [
+            "Leaning back to lift the weight.",
+            "Dropping the weights without control."
+          ],
+          "search_aliases": [
+            "front raise",
+            "front delt raise"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-reverse-fly",
+      "media_key": "ex-5036",
+      "exercise_id": "60000000-0000-4000-8000-000000005036",
+      "release_id": "61000000-0000-4000-8000-000000005036",
+      "media_asset_id": "62000000-0000-4000-8000-000000005036",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bent-over-reverse-fly"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "bent-over-reverse-fly"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "hip hinge with load: the physiotherapist checks the back position"
+      },
+      "translations": {
+        "ar": {
+          "name": "الرفرفة العكسية بالدمبل",
+          "summary": "تمرين لخلف الكتفين يفتح الدمبلين إلى الجانبين من وضع الانحناء بالوركين.",
+          "instruction_steps": [
+            "مسك دمبل خفيف بكل يد والانحناء من الوركين بظهر مستقيم والركبتان مثنيتان قليلاً.",
+            "ترك الدمبلين يتدليان تحت الكتفين والمرفقان مثنيان قليلاً.",
+            "فتح الذراعين إلى الجانبين حتى مستوى الظهر بضمّ لوحي الكتف، ثم الإنزال ببطء."
+          ],
+          "coaching_cues": [
+            "وزن أخف من المتوقع",
+            "الرقبة امتداد للظهر"
+          ],
+          "breathing_cue": "زفير مع الفتح، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "رفع الجذع مع كل تكرار.",
+            "أرجحة الدمبلين بالزخم."
+          ],
+          "search_aliases": [
+            "رير دلت فلاي",
+            "رفرفة خلفي دمبل"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell reverse fly",
+          "summary": "A rear-shoulder exercise opening the dumbbells to the sides from a hip hinge.",
+          "instruction_steps": [
+            "Hold a light dumbbell in each hand and hinge at the hips with a flat back and soft knees.",
+            "Let the dumbbells hang under the shoulders with the elbows a little bent.",
+            "Open the arms out to the sides to back height by squeezing the shoulder blades, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Use less weight than you expect",
+            "Keep the neck in line with the back"
+          ],
+          "breathing_cue": "Breathe out as you open and in as you lower.",
+          "common_mistakes": [
+            "Lifting the trunk on each rep.",
+            "Swinging the dumbbells with momentum."
+          ],
+          "search_aliases": [
+            "rear delt fly",
+            "bent-over fly"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "decline-pike-push-up",
+      "media_key": "ex-5037",
+      "exercise_id": "60000000-0000-4000-8000-000000005037",
+      "release_id": "61000000-0000-4000-8000-000000005037",
+      "media_asset_id": "62000000-0000-4000-8000-000000005037",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "pike-push-up"
+        ],
+        "progression": [
+          "wall-walk"
+        ],
+        "similar": [
+          "pike-shoulder-tap"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load on the hands: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط الكتف المنحني والقدمان على الكنبة",
+          "summary": "نسخة أصعب من ضغط الكتف المنحني بوضع القدمين على الكنبة لنقل وزن أكبر إلى الكتفين.",
+          "instruction_steps": [
+            "وضع القدمين على حافة الكنبة واليدين على الأرض بعرض الكتفين، ثم رفع الوركين حتى يقترب الجذع من الوضع العمودي.",
+            "ثني المرفقين وإنزال قمة الرأس نحو الأرض أمام اليدين قليلاً.",
+            "دفع الأرض لمدّ الذراعين مع بقاء الوركين فوق الكتفين."
+          ],
+          "coaching_cues": [
+            "الكنبة ثابتة ولا تنزلق",
+            "المرفقان إلى الخلف بزاوية"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "النزول السريع على الرأس.",
+            "ترك الوركين يهبطان مع التعب."
+          ],
+          "search_aliases": [
+            "بايك مرتفع",
+            "ضغط كتف على الكنبة"
+          ]
+        },
+        "en": {
+          "name": "Decline pike push-up",
+          "summary": "A harder pike push-up with the feet on the sofa to shift more weight onto the shoulders.",
+          "instruction_steps": [
+            "Place the feet on the sofa edge and the hands on the floor shoulder-width apart, then lift the hips until the trunk is close to upright.",
+            "Bend the elbows and lower the top of the head toward the floor a little in front of the hands.",
+            "Push the floor away to straighten the arms while the hips stay over the shoulders."
+          ],
+          "coaching_cues": [
+            "Make sure the sofa is steady and cannot slide",
+            "Point the elbows back at an angle"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you push.",
+          "common_mistakes": [
+            "Dropping fast onto the head.",
+            "Letting the hips sink as you tire."
+          ],
+          "search_aliases": [
+            "elevated pike push-up",
+            "feet-up pike"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-walk",
+      "media_key": "ex-5038",
+      "exercise_id": "60000000-0000-4000-8000-000000005038",
+      "release_id": "61000000-0000-4000-8000-000000005038",
+      "media_asset_id": "62000000-0000-4000-8000-000000005038",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 4,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "decline-pike-push-up"
+        ],
+        "progression": [
+          "wall-handstand-hold"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "inversion on the hands: the physiotherapist and coach confirm who should avoid it (blood pressure, eyes, neck)"
+      },
+      "translations": {
+        "ar": {
+          "name": "المشي على الحائط",
+          "summary": "تمرين متقدم يصعد بالقدمين على الحائط بينما تقترب اليدان منه حتى وضع قريب من الوقوف على اليدين.",
+          "instruction_steps": [
+            "البدء من وضع البلانك والقدمان عند أسفل الحائط.",
+            "صعود القدمين على الحائط خطوة خطوة مع تقريب اليدين نحو الحائط حتى يقترب الجسم من الوضع العمودي.",
+            "العودة بالترتيب العكسي ببطء حتى البلانك مع بقاء البطن مشدوداً."
+          ],
+          "coaching_cues": [
+            "الصعود بقدر الثقة فقط",
+            "مساحة خالية من الأثاث حول الجسم"
+          ],
+          "breathing_cue": "تنفّس مع كل خطوة ولا تحبس النفس.",
+          "common_mistakes": [
+            "تقريب اليدين كثيراً من الحائط فيميل الوزن إلى الخلف.",
+            "النزول السريع والسقوط على الصدر."
+          ],
+          "search_aliases": [
+            "وول ووك",
+            "صعود الحائط"
+          ]
+        },
+        "en": {
+          "name": "Wall walk",
+          "summary": "An advanced exercise walking the feet up the wall as the hands move in, toward a near handstand.",
+          "instruction_steps": [
+            "Start in a plank with the feet at the base of the wall.",
+            "Walk the feet up the wall step by step while the hands move toward the wall until the body is close to upright.",
+            "Return slowly in reverse order to the plank, keeping the abs braced."
+          ],
+          "coaching_cues": [
+            "Climb only as high as you feel confident",
+            "Clear the space around you of furniture"
+          ],
+          "breathing_cue": "Breathe with each step and never hold the breath.",
+          "common_mistakes": [
+            "Bringing the hands so close to the wall that the weight tips back.",
+            "Coming down fast and dropping onto the chest."
+          ],
+          "search_aliases": [
+            "wall climb",
+            "wall walks"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-handstand-hold",
+      "media_key": "ex-5039",
+      "exercise_id": "60000000-0000-4000-8000-000000005039",
+      "release_id": "61000000-0000-4000-8000-000000005039",
+      "media_asset_id": "62000000-0000-4000-8000-000000005039",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 3,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "wall-walk"
+        ],
+        "progression": [
+          "wall-handstand-shoulder-tap"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "inversion on the hands: the physiotherapist and coach confirm who should avoid it (blood pressure, eyes, neck)"
+      },
+      "translations": {
+        "ar": {
+          "name": "الوقوف على اليدين مقابل الحائط",
+          "summary": "ثبات متقدم مقلوب على اليدين والصدر نحو الحائط لبناء قوة الكتفين وثباتهما.",
+          "instruction_steps": [
+            "الصعود إلى الوضع العمودي بالمشي على الحائط، والصدر نحو الحائط واليدان قريبتان منه.",
+            "دفع الأرض بقوة ومدّ الذراعين وشدّ البطن والأرداف ليصير الجسم خطاً واحداً.",
+            "الثبات للمدة المطلوبة ثم النزول بالمشي البطيء على الحائط."
+          ],
+          "coaching_cues": [
+            "النظر إلى الأرض بين اليدين",
+            "الأذنان بين الذراعين"
+          ],
+          "breathing_cue": "أنفاس قصيرة منتظمة طوال الثبات.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر نحو الحائط.",
+            "الصعود بالقفز بدل المشي."
+          ],
+          "search_aliases": [
+            "هاند ستاند على الجدار",
+            "وقفة اليدين"
+          ]
+        },
+        "en": {
+          "name": "Wall handstand hold",
+          "summary": "An advanced upside-down hold on the hands with the chest to the wall, building shoulder strength and stability.",
+          "instruction_steps": [
+            "Walk up the wall to vertical with the chest facing the wall and the hands close to it.",
+            "Push the floor away hard, lengthen the arms and brace the abs and glutes so the body forms one line.",
+            "Hold for the time, then walk slowly back down the wall."
+          ],
+          "coaching_cues": [
+            "Look at the floor between the hands",
+            "Keep the ears between the arms"
+          ],
+          "breathing_cue": "Take short, steady breaths throughout the hold.",
+          "common_mistakes": [
+            "Arching the lower back toward the wall.",
+            "Kicking up instead of walking up."
+          ],
+          "search_aliases": [
+            "handstand hold",
+            "chest-to-wall handstand"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-handstand-shoulder-tap",
+      "media_key": "ex-5040",
+      "exercise_id": "60000000-0000-4000-8000-000000005040",
+      "release_id": "61000000-0000-4000-8000-000000005040",
+      "media_asset_id": "62000000-0000-4000-8000-000000005040",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "wall-handstand-hold"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "inversion on the hands: the physiotherapist and coach confirm who should avoid it (blood pressure, eyes, neck)"
+      },
+      "translations": {
+        "ar": {
+          "name": "لمس الكتف أثناء الوقوف على اليدين",
+          "summary": "تمرين متقدم جداً ينقل الوزن إلى ذراع واحدة لحظة لمس الكتف أثناء الوقوف على اليدين مقابل الحائط.",
+          "instruction_steps": [
+            "الصعود إلى الوقوف على اليدين والصدر نحو الحائط والجسم خط واحد.",
+            "نقل الوزن ببطء إلى يد واحدة ورفع الأخرى لتلمس الكتف من الجهة نفسها.",
+            "إعادة اليد إلى الأرض والتبديل بين اليدين، ثم النزول بالمشي على الحائط."
+          ],
+          "coaching_cues": [
+            "الحوض ثابت لا يتأرجح",
+            "رفع اليد قليلاً فقط في البداية"
+          ],
+          "breathing_cue": "زفير مع كل لمسة، وشهيق مع إعادة اليد.",
+          "common_mistakes": [
+            "تأرجح الوركين مع كل لمسة.",
+            "البقاء في الوضع بعد تعب الكتفين."
+          ],
+          "search_aliases": [
+            "هاند ستاند تابس",
+            "لمس الكتف مقلوباً"
+          ]
+        },
+        "en": {
+          "name": "Wall handstand shoulder tap",
+          "summary": "A very advanced move that shifts the weight to one arm for a shoulder tap while in a chest-to-wall handstand.",
+          "instruction_steps": [
+            "Walk up into a chest-to-wall handstand with the body in one line.",
+            "Shift the weight slowly onto one hand and lift the other to tap the shoulder on the same side.",
+            "Place the hand back down and alternate hands, then walk down the wall."
+          ],
+          "coaching_cues": [
+            "Keep the hips still, without swaying",
+            "Lift the hand only a little at first"
+          ],
+          "breathing_cue": "Breathe out with each tap and in as the hand returns.",
+          "common_mistakes": [
+            "Swaying the hips on every tap.",
+            "Staying up after the shoulders are tired."
+          ],
+          "search_aliases": [
+            "handstand taps",
+            "wall handstand taps"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "planche-lean",
+      "media_key": "ex-5042",
+      "exercise_id": "60000000-0000-4000-8000-000000005042",
+      "release_id": "61000000-0000-4000-8000-000000005042",
+      "media_asset_id": "62000000-0000-4000-8000-000000005042",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 3,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "push-up"
+        ],
+        "progression": [],
+        "similar": [
+          "scapular-push-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load on the hands: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ميل البلانك إلى الأمام",
+          "summary": "ثبات متقدم في وضع البلانك مع ميل الكتفين أمام اليدين، لبناء قوة مقدمة الكتفين.",
+          "instruction_steps": [
+            "البدء من وضع البلانك والكفّان على الأرض والأصابع تشير إلى الجانبين أو إلى الخلف قليلاً.",
+            "ميل الجسم كله إلى الأمام حتى تتجاوز الكتفان اليدين، والذراعان مستقيمتان.",
+            "الثبات والجسم خط واحد ثم الرجوع ببطء إلى البلانك."
+          ],
+          "coaching_cues": [
+            "الميل بقدر ما يسمح المعصمان",
+            "لوحا الكتف يدفعان الأرض بعيداً"
+          ],
+          "breathing_cue": "أنفاس قصيرة منتظمة طوال الثبات.",
+          "common_mistakes": [
+            "ثني المرفقين أثناء الميل.",
+            "هبوط الوركين."
+          ],
+          "search_aliases": [
+            "بلانش لين",
+            "ميلان البلانك"
+          ]
+        },
+        "en": {
+          "name": "Planche lean",
+          "summary": "An advanced plank hold with the shoulders leaning past the hands to build front-shoulder strength.",
+          "instruction_steps": [
+            "Start in a high plank with the palms down and the fingers turned out to the sides or slightly back.",
+            "Lean the whole body forward until the shoulders pass the hands, keeping the arms straight.",
+            "Hold with the body in one line, then return slowly to the plank."
+          ],
+          "coaching_cues": [
+            "Lean only as far as the wrists allow",
+            "Push the floor away with the shoulder blades"
+          ],
+          "breathing_cue": "Take short, steady breaths throughout the hold.",
+          "common_mistakes": [
+            "Bending the elbows during the lean.",
+            "Letting the hips sag."
+          ],
+          "search_aliases": [
+            "pseudo planche",
+            "planche lean hold"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pike-shoulder-tap",
+      "media_key": "ex-5043",
+      "exercise_id": "60000000-0000-4000-8000-000000005043",
+      "release_id": "61000000-0000-4000-8000-000000005043",
+      "media_asset_id": "62000000-0000-4000-8000-000000005043",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank-shoulder-taps"
+        ],
+        "progression": [],
+        "similar": [
+          "decline-pike-push-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load on the hands: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "لمس الكتف من وضع الوركين المرتفعين",
+          "summary": "تمرين لثبات الكتفين يرفع يداً لتلمس الكتف المقابل بينما يبقى الجسم في وضع الوركين المرتفعين.",
+          "instruction_steps": [
+            "البدء من وضع الوركين المرتفعين والجسم على شكل الرقم ٨ واليدان بعرض الكتفين.",
+            "نقل الوزن إلى يد واحدة ورفع الأخرى لتلمس الكتف المقابل.",
+            "إعادة اليد إلى الأرض والتبديل بين اليدين مع بقاء الوركين مرتفعين."
+          ],
+          "coaching_cues": [
+            "القدمان أوسع قليلاً للتوازن",
+            "الحركة بطيئة والوركان ثابتان"
+          ],
+          "breathing_cue": "زفير مع كل لمسة، وشهيق مع إعادة اليد.",
+          "common_mistakes": [
+            "هبوط الوركين مع كل لمسة.",
+            "الإسراع على حساب الثبات."
+          ],
+          "search_aliases": [
+            "بايك تابس",
+            "لمس الكتف بايك"
+          ]
+        },
+        "en": {
+          "name": "Pike shoulder tap",
+          "summary": "A shoulder-stability exercise lifting one hand to tap the opposite shoulder while holding a hips-high position.",
+          "instruction_steps": [
+            "Start with the hips high in an upside-down V and the hands shoulder-width apart.",
+            "Shift the weight onto one hand and lift the other to tap the opposite shoulder.",
+            "Place the hand back down and alternate hands while the hips stay high."
+          ],
+          "coaching_cues": [
+            "Widen the feet a little for balance",
+            "Move slowly and keep the hips still"
+          ],
+          "breathing_cue": "Breathe out with each tap and in as the hand returns.",
+          "common_mistakes": [
+            "Dropping the hips on each tap.",
+            "Rushing at the cost of control."
+          ],
+          "search_aliases": [
+            "pike taps",
+            "downward dog shoulder tap"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-arnold-press",
+      "media_key": "ex-5044",
+      "exercise_id": "60000000-0000-4000-8000-000000005044",
+      "release_id": "61000000-0000-4000-8000-000000005044",
+      "media_asset_id": "62000000-0000-4000-8000-000000005044",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dumbbell-shoulder-press"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "pike-push-up"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط أرنولد بالدمبل",
+          "summary": "ضغط للكتفين يبدأ والكفّان نحو الوجه ثم يديرهما إلى الخارج أثناء الدفع فوق الرأس.",
+          "instruction_steps": [
+            "الجلوس بظهر مستقيم أو الوقوف ومسك الدمبلين أمام الكتفين والكفّان نحو الوجه.",
+            "دفع الدمبلين إلى الأعلى مع إدارة الكفّين إلى الأمام حتى تمتد الذراعان فوق الرأس.",
+            "الإنزال ببطء مع إدارة الكفّين نحو الوجه مجدداً."
+          ],
+          "coaching_cues": [
+            "الدوران سلس طوال الحركة",
+            "البطن مشدود والضلوع إلى الأسفل"
+          ],
+          "breathing_cue": "زفير مع الدفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر عند الدفع.",
+            "وزن ثقيل يكسر الدوران."
+          ],
+          "search_aliases": [
+            "أرنولد برس",
+            "ضغط دوار"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell Arnold press",
+          "summary": "A shoulder press that starts with the palms toward the face and turns them out as the dumbbells rise overhead.",
+          "instruction_steps": [
+            "Sit tall or stand holding the dumbbells in front of the shoulders, palms toward the face.",
+            "Press the dumbbells up while turning the palms forward until the arms are long overhead.",
+            "Lower slowly while turning the palms back toward the face."
+          ],
+          "coaching_cues": [
+            "Keep the turn smooth the whole way",
+            "Brace the abs and keep the ribs down"
+          ],
+          "breathing_cue": "Breathe out as you press and in as you lower.",
+          "common_mistakes": [
+            "Arching the lower back as you press.",
+            "Going so heavy that the turn breaks down."
+          ],
+          "search_aliases": [
+            "arnold press",
+            "rotating press"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-z-press",
+      "media_key": "ex-5045",
+      "exercise_id": "60000000-0000-4000-8000-000000005045",
+      "release_id": "61000000-0000-4000-8000-000000005045",
+      "media_asset_id": "62000000-0000-4000-8000-000000005045",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dumbbell-shoulder-press"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "decline-pike-push-up"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "overhead load while sitting upright on the floor: the physiotherapist checks the back and shoulder"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط الكتفين جالساً على الأرض بالدمبل",
+          "summary": "ضغط فوق الرأس جالساً على الأرض بساقين ممدودتين، يمنع الاتكاء ويختبر قوة الكتفين وثبات الجذع.",
+          "instruction_steps": [
+            "الجلوس على الأرض بساقين ممدودتين وظهر مستقيم ومسك الدمبلين عند الكتفين.",
+            "دفع الدمبلين إلى الأعلى حتى تمتد الذراعان فوق الرأس دون الميل إلى الخلف.",
+            "الإنزال ببطء إلى الكتفين مع بقاء الجذع منتصباً."
+          ],
+          "coaching_cues": [
+            "الجلوس على حافة وسادة إن انحنى الظهر",
+            "وزن أخف من الضغط واقفاً"
+          ],
+          "breathing_cue": "زفير مع الدفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "الميل إلى الخلف لدفع الوزن.",
+            "استدارة أسفل الظهر أثناء الجلوس."
+          ],
+          "search_aliases": [
+            "زد برس",
+            "ضغط أرضي"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell Z press",
+          "summary": "An overhead press sitting on the floor with the legs straight, which removes any lean-back and tests shoulder strength and trunk control.",
+          "instruction_steps": [
+            "Sit on the floor with the legs straight and the back tall, holding the dumbbells at the shoulders.",
+            "Press the dumbbells up until the arms are long overhead without leaning back.",
+            "Lower slowly to the shoulders while the trunk stays upright."
+          ],
+          "coaching_cues": [
+            "Sit on the edge of a cushion if the back rounds",
+            "Use less weight than for a standing press"
+          ],
+          "breathing_cue": "Breathe out as you press and in as you lower.",
+          "common_mistakes": [
+            "Leaning back to push the weight.",
+            "Rounding the lower back while sitting."
+          ],
+          "search_aliases": [
+            "z press",
+            "floor seated press"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-cuban-press",
+      "media_key": "ex-5046",
+      "exercise_id": "60000000-0000-4000-8000-000000005046",
+      "release_id": "61000000-0000-4000-8000-000000005046",
+      "media_asset_id": "62000000-0000-4000-8000-000000005046",
+      "area": "shoulder",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "band-external-rotation"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "side-lying-external-rotation"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "rotation under load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "الضغط الكوبي بالدمبل",
+          "summary": "تمرين متسلسل للكتفين يجمع الرفع إلى الجانبين والدوران إلى الخارج والضغط فوق الرأس بوزن خفيف.",
+          "instruction_steps": [
+            "الوقوف ومسك دمبل خفيف بكل يد أمام الفخذين.",
+            "سحب المرفقين إلى الجانبين حتى مستوى الكتفين، ثم إدارة الساعدين إلى الأعلى حتى يصير الدمبلان فوق المرفقين.",
+            "دفع الدمبلين فوق الرأس، ثم عكس الخطوات ببطء للعودة."
+          ],
+          "coaching_cues": [
+            "وزن خفيف جداً في البداية",
+            "الكتفان منخفضتان أثناء الدوران"
+          ],
+          "breathing_cue": "زفير مع الدفع إلى الأعلى، وشهيق أثناء العودة.",
+          "common_mistakes": [
+            "الدوران بسرعة وبالزخم.",
+            "رفع المرفقين أعلى من الكتفين."
+          ],
+          "search_aliases": [
+            "كوبان برس",
+            "الضغط الكوبي"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell Cuban press",
+          "summary": "A chained shoulder exercise combining a raise to the sides, an outward turn and an overhead press with a light weight.",
+          "instruction_steps": [
+            "Stand holding a light dumbbell in each hand in front of the thighs.",
+            "Draw the elbows out to shoulder height, then turn the forearms up until the dumbbells are above the elbows.",
+            "Press the dumbbells overhead, then reverse the steps slowly to return."
+          ],
+          "coaching_cues": [
+            "Start with a very light weight",
+            "Keep the shoulders low during the turn"
+          ],
+          "breathing_cue": "Breathe out as you press up and in on the way back.",
+          "common_mistakes": [
+            "Turning fast with momentum.",
+            "Lifting the elbows above the shoulders."
+          ],
+          "search_aliases": [
+            "cuban press",
+            "cuban rotation"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "rule": "E.3-2",
+  "expect": "rest_days names day 5, which is a workout day",
+  "why": "a grid programme that declares a workout day as a rest day",
+  "patch": [
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "rest_days"
+      ],
+      "value": [
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "rule": "re-release",
+  "expect": "no workout with that slug and workout_id",
+  "why": "a workout re-release whose workout_id names no published workout",
+  "patch": [
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "rereleases",
+        0,
+        "workout_id"
+      ],
+      "value": "70000000-0000-4000-8000-000d12999999"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "rule": "E.3-3",
+  "also": [
+    "schedule"
+  ],
+  "expect": "duration_weeks is 6 but a 30-day span needs 5",
+  "why": "a 30-day list that claims six weeks",
+  "patch": [
+    {
+      "file": "dr12b.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "duration_weeks"
+      ],
+      "value": 6
+    },
+    {
+      "file": "dr12b.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "sessions_per_week"
+      ],
+      "value": 4
+    }
+  ]
+}

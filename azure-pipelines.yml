@@ -1,0 +1,422 @@
+# CI3: the hosted gates on Azure Pipelines while GitHub Actions refuses every job for account billing
+# (STATUS "Current blockers", item 106). docs/runbooks/CI_AZURE_PIPELINES.md has the owner steps.
+#
+# .github/workflows/ stays the primary definition. This file mirrors flutter.yml (verify-flutter and
+# verify-goldens), governance.yml and secrets.yml with the same commands, the same Flutter pin and the same
+# gitleaks pin; change both together. supabase.yml and release.yml need secrets and are not mirrored.
+# No secrets, variable groups or service connections are used: like flutter.yml the app builds and tests on
+# MockBackend because no --dart-define-from-file is passed.
+#
+# Path filters: Azure path filters apply to the whole pipeline, and secrets.yml has none, so the pipeline
+# runs on every push and PR and the `changes` job applies each workflow's own filter to the changed files:
+#   Flutter    frontend/** (and this file); pushes to main and codex/*, and PRs
+#   Governance AGENTS.md, README.md, docs/delivery|handoffs|runbooks/** (and this file); pushes to main, and PRs
+#   Secrets    every file; pushes to main and codex/*, PRs and manual runs
+# A manual run, or a push with no earlier green build on its branch to compare against, runs every gate.
+#
+# Free tier (one Microsoft-hosted parallel job, 1 800 minutes a month, 60 minutes per job): the jobs run one
+# after another, cheapest first, and a failed gate skips the expensive ones after it. Expected minutes per run:
+# changes ~1, secrets ~3, governance ~2, Flutter (Linux) ~20, goldens (Windows) ~8; so ~4 for a docs-only push
+# to a codex/* branch and ~34 for a frontend push. The manual macOS iOS stub adds ~20.
+name: $(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  # A push that arrives while a run is in progress joins the next run, which compares against the last green one.
+  batch: true
+  branches:
+    include:
+      - main
+      - codex/*
+
+pr:
+  branches:
+    include:
+      - '*'
+  autoCancel: true
+
+parameters:
+  - name: runGates
+    displayName: Run the gates (Flutter, goldens, governance, secrets)
+    type: boolean
+    default: true
+  - name: iosBuild
+    displayName: Also try the iOS build on macOS (stub; may fail until iOS is configured)
+    type: boolean
+    default: false
+
+variables:
+  # Same pin as flutter.yml, LOCAL_SETUP.md and TECH_BASELINE.md. The commit is the tag's target, read with
+  # `git ls-remote https://github.com/flutter/flutter.git refs/tags/3.47.2`; change the two together.
+  FLUTTER_VERSION: '3.47.2'
+  FLUTTER_COMMIT: 'd3b14c876900e553bc736ca19295fc09e3853e8e'
+  # Same pin as secrets.yml: gitleaks is built from its Go module after a module-hash check.
+  GITLEAKS_VERSION: v8.30.1
+  GITLEAKS_MODULE_SUM: 'h1:PmEvCfVI7ti9dV3s5aMZUY7sS2GxRvG3yzih7E+cS3w='
+  # gitleaks v8.30.1 requires go >= 1.24.11.
+  GO_VERSION: '1.24.11'
+
+jobs:
+  - ${{ if eq(parameters.runGates, true) }}:
+      - job: changes
+        displayName: Change scope
+        timeoutInMinutes: 10
+        pool:
+          vmImage: ubuntu-latest
+        steps:
+          - checkout: self
+            fetchDepth: 0
+            fetchTags: false
+          - bash: |
+              set -euo pipefail
+              zero=0000000000000000000000000000000000000000
+              head="$(git rev-parse HEAD)"
+              base=""
+              if [ "$BUILD_REASON" = "PullRequest" ]; then
+                # A GitHub PR builds refs/pull/N/merge: parent 1 is the target tip (pull_request.base.sha),
+                # parent 2 the PR head (pull_request.head.sha).
+                if git rev-parse -q --verify 'HEAD^2' >/dev/null; then
+                  base="$(git rev-parse 'HEAD^1')"
+                  head="$(git rev-parse 'HEAD^2')"
+                fi
+              elif [ "$BUILD_REASON" = "IndividualCI" ] || [ "$BUILD_REASON" = "BatchedCI" ]; then
+                # Azure has no `github.event.before`. The commit of the last green run of this pipeline on this
+                # branch stands in for it, so a red run's commits are checked again by the next push.
+                branch="$(jq -rn --arg v "$BUILD_SOURCEBRANCH" '$v|@uri')"
+                url="${SYSTEM_COLLECTIONURI}${SYSTEM_TEAMPROJECTID}/_apis/build/builds?definitions=${SYSTEM_DEFINITIONID}&branchName=${branch}&statusFilter=completed&resultFilter=succeeded&queryOrder=finishTimeDescending&%24top=1&api-version=7.1"
+                base="$(curl -fsS -H "Authorization: Bearer ${SYSTEM_ACCESSTOKEN}" "$url" | jq -r '.value[0].sourceVersion // ""')" || base=""
+              fi
+              if [ -n "$base" ] && { [ "$base" = "$zero" ] || ! git cat-file -e "${base}^{commit}" 2>/dev/null; }; then
+                echo "Base ${base} is not in the clone; treating the run as having no base"
+                base=""
+              fi
+
+              # Secrets (secrets.yml "Choose the scan range"): full history on a manual run, without a usable base,
+              # and on a push to main that changes the scanner, its allowlist or this pipeline.
+              full=""
+              if [ "$BUILD_REASON" = "Manual" ] || [ -z "$base" ]; then
+                full=1
+              elif [ "$BUILD_REASON" != "PullRequest" ] && [ "$BUILD_SOURCEBRANCH" = "refs/heads/main" ]; then
+                scanner_changes="$(git diff --name-only "$base" "$head")"
+                if grep -qxE '\.gitleaks\.toml|\.github/workflows/secrets\.yml|azure-pipelines\.yml' <<<"$scanner_changes"; then
+                  full=1
+                fi
+              fi
+              if [ -n "$full" ]; then log_opts="--all"; else log_opts="${base}..${head}"; fi
+
+              # Path filters. Without a base: a codex/* branch compares with its merge-base on main; anything
+              # else (a manual run, the first run on main) runs every gate.
+              diff_base="$base"
+              if [ -z "$diff_base" ] && [ "$BUILD_REASON" != "Manual" ] && [ "$BUILD_SOURCEBRANCH" != "refs/heads/main" ] \
+                && git rev-parse -q --verify refs/remotes/origin/main >/dev/null; then
+                diff_base="$(git merge-base refs/remotes/origin/main HEAD)"
+                if [ "$diff_base" = "$(git rev-parse HEAD)" ]; then diff_base=""; fi
+              fi
+              if [ -n "$diff_base" ]; then
+                changed="$(git diff --name-only "$diff_base" HEAD)"
+                flutter=false
+                if grep -qE '^(frontend/|azure-pipelines\.yml$)' <<<"$changed"; then flutter=true; fi
+                governance_paths=false
+                if grep -qE '^(AGENTS\.md|README\.md|docs/(delivery|handoffs|runbooks)/.*|azure-pipelines\.yml)$' <<<"$changed"; then
+                  governance_paths=true
+                fi
+              else
+                changed="(no base: every gate runs)"
+                flutter=true
+                governance_paths=true
+              fi
+              # governance.yml runs on PRs and on pushes to main only.
+              governance=false
+              if [ "$governance_paths" = true ]; then
+                if [ "$BUILD_REASON" = "PullRequest" ] || [ "$BUILD_REASON" = "Manual" ] || [ "$BUILD_SOURCEBRANCH" = "refs/heads/main" ]; then
+                  governance=true
+                fi
+              fi
+              # governance.yml's whitespace base: the PR base or the previous tip, else HEAD^.
+              whitespace_base="${base:-$(git rev-parse 'HEAD^')}"
+
+              echo "Reason ${BUILD_REASON}, branch ${BUILD_SOURCEBRANCH}, base '${base}', head ${head}"
+              echo "Secrets scan: ${log_opts}; Flutter: ${flutter}; Governance: ${governance}; whitespace base: ${whitespace_base}"
+              summary="$AGENT_TEMPDIRECTORY/ci-scope.md"
+              {
+                echo "## CI scope"
+                echo
+                echo "| Gate | Runs | Range |"
+                echo "|---|---|---|"
+                echo "| Secrets (gitleaks) | true | \`${log_opts}\` |"
+                echo "| Governance | ${governance} | \`${whitespace_base}..HEAD\` |"
+                echo "| Flutter (Linux) and goldens (Windows) | ${flutter} | \`${diff_base:-all}..HEAD\` |"
+                echo
+                echo "Changed files:"
+                echo
+                echo '```'
+                sed -n '1,200p' <<<"$changed"
+                echo '```'
+              } > "$summary"
+              echo "##vso[task.uploadsummary]$summary"
+              echo "##vso[task.setvariable variable=logOpts;isOutput=true]${log_opts}"
+              echo "##vso[task.setvariable variable=flutter;isOutput=true]${flutter}"
+              echo "##vso[task.setvariable variable=governance;isOutput=true]${governance}"
+              echo "##vso[task.setvariable variable=whitespaceBase;isOutput=true]${whitespace_base}"
+            name: detect
+            displayName: Choose the gates and ranges
+            env:
+              # Read access to this pipeline's own build list only; never printed.
+              SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+      # secrets.yml `gitleaks`.
+      - job: secrets
+        displayName: Secrets (gitleaks)
+        dependsOn: changes
+        condition: succeeded()
+        timeoutInMinutes: 15
+        pool:
+          vmImage: ubuntu-latest
+        variables:
+          logOpts: $[ dependencies.changes.outputs['detect.logOpts'] ]
+        steps:
+          - checkout: self
+            # The range and full-history scans need the commits before HEAD (and, like fetch-depth 0, the tags).
+            fetchDepth: 0
+            fetchTags: true
+          - task: GoTool@0
+            displayName: Install Go $(GO_VERSION)
+            inputs:
+              version: $(GO_VERSION)
+          - bash: |
+              set -euo pipefail
+              sum="$(go mod download -json "github.com/zricethezav/gitleaks/v8@${GITLEAKS_VERSION}" | jq -r .Sum)"
+              if [ "$sum" != "$GITLEAKS_MODULE_SUM" ]; then
+                echo "gitleaks ${GITLEAKS_VERSION} module hash ${sum} does not match the pinned ${GITLEAKS_MODULE_SUM}" >&2
+                exit 1
+              fi
+              GOBIN="$AGENT_TEMPDIRECTORY/bin" go install "github.com/zricethezav/gitleaks/v8@${GITLEAKS_VERSION}"
+              echo "##vso[task.prependpath]$AGENT_TEMPDIRECTORY/bin"
+            displayName: Install gitleaks (pinned, checksum-verified)
+          - bash: gitleaks git --redact --no-banner --verbose --config .gitleaks.toml --log-opts="$LOG_OPTS" .
+            displayName: Scan for secrets (findings are redacted in the log)
+            env:
+              LOG_OPTS: $(logOpts)
+
+      # governance.yml `verify-governance`.
+      - job: governance
+        displayName: Governance
+        dependsOn:
+          - changes
+          - secrets
+        condition: and(succeeded(), eq(dependencies.changes.outputs['detect.governance'], 'true'))
+        timeoutInMinutes: 10
+        pool:
+          vmImage: ubuntu-latest
+        variables:
+          whitespaceBase: $[ dependencies.changes.outputs['detect.whitespaceBase'] ]
+        steps:
+          - checkout: self
+            fetchDepth: 0
+            fetchTags: false
+          - bash: |
+              set -euo pipefail
+              base="$WHITESPACE_BASE"
+              if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" 2>/dev/null; then
+                base="$(git rev-parse 'HEAD^')"
+              fi
+              echo "Checking ${base}..HEAD"
+              git diff --check "$base" HEAD
+            displayName: Check changed files for whitespace errors
+            env:
+              WHITESPACE_BASE: $(whitespaceBase)
+          - bash: sudo apt-get update -qq && sudo apt-get install -y -qq ripgrep
+            displayName: Install ripgrep (verify-governance.ps1 searches with rg)
+          - pwsh: ./docs/delivery/verify-governance.ps1
+            displayName: Verify governance policy and local Markdown links
+
+      # flutter.yml `verify-flutter`.
+      - job: verify_flutter
+        displayName: Flutter (Linux)
+        dependsOn:
+          - changes
+          - secrets
+          - governance
+        condition: >-
+          and(not(canceled()),
+          eq(dependencies.changes.result, 'Succeeded'),
+          eq(dependencies.secrets.result, 'Succeeded'),
+          in(dependencies.governance.result, 'Succeeded', 'Skipped'),
+          eq(dependencies.changes.outputs['detect.flutter'], 'true'))
+        timeoutInMinutes: 60
+        pool:
+          vmImage: ubuntu-latest
+        variables:
+          PUB_CACHE: $(Pipeline.Workspace)/.pub-cache
+          GRADLE_USER_HOME: $(Pipeline.Workspace)/.gradle
+        steps:
+          # The debug build plus the three-ABI release build ran out of disk on a stock runner (CI1, run 2).
+          # Remove preinstalled toolchains this job never uses; the Android SDK stays.
+          - bash: |
+              df -h /
+              sudo rm -rf /usr/share/dotnet /usr/local/lib/node_modules /opt/ghc /usr/local/.ghcup \
+                /opt/hostedtoolcache/CodeQL /usr/share/swift /usr/local/share/boost /usr/local/share/powershell
+              df -h /
+            displayName: Free agent disk space
+          - checkout: self
+            fetchDepth: 1
+            fetchTags: false
+          - task: JavaToolInstaller@0
+            displayName: Use JDK 17
+            inputs:
+              versionSpec: '17'
+              jdkArchitectureOption: x64
+              jdkSourceOption: PreInstalled
+          - bash: |
+              set -euo pipefail
+              sdk="$AGENT_TOOLSDIRECTORY/flutter/$FLUTTER_VERSION"
+              git -c advice.detachedHead=false clone --quiet --depth 1 --branch "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$sdk"
+              actual="$(git -C "$sdk" rev-parse HEAD)"
+              if [ "$actual" != "$FLUTTER_COMMIT" ]; then
+                echo "Flutter ${FLUTTER_VERSION} resolved to ${actual}, expected ${FLUTTER_COMMIT}" >&2
+                exit 1
+              fi
+              echo "##vso[task.prependpath]$sdk/bin"
+            displayName: Install Flutter $(FLUTTER_VERSION) (pinned commit)
+          - task: Cache@2
+            displayName: Cache pub packages
+            inputs:
+              key: 'pub | "$(Agent.OS)" | frontend/pubspec.lock'
+              restoreKeys: 'pub | "$(Agent.OS)"'
+              path: $(PUB_CACHE)
+          - task: Cache@2
+            displayName: Cache Gradle
+            inputs:
+              key: 'gradle | "$(Agent.OS)" | frontend/android/settings.gradle.kts | frontend/android/build.gradle.kts | frontend/android/app/build.gradle.kts | frontend/android/gradle/wrapper/gradle-wrapper.properties'
+              restoreKeys: 'gradle | "$(Agent.OS)"'
+              path: $(GRADLE_USER_HOME)
+          - bash: flutter --version
+            displayName: Show toolchain versions
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: flutter pub get
+            displayName: Resolve packages
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: |
+              set -eo pipefail
+              flutter gen-l10n
+              git diff --exit-code
+              test -z "$(git status --porcelain --untracked-files=all -- lib/app/l10n)"
+            displayName: Check that generated localizations are committed and current
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: dart format --set-exit-if-changed lib test integration_test
+            displayName: Check formatting
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: flutter analyze
+            displayName: Analyze
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: flutter test $(find test -name '*_test.dart' -not -path 'test/golden/*' | sort)
+            displayName: Run unit and widget tests (goldens run in verify_goldens)
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: flutter build apk --debug
+            displayName: Build the Android debug APK
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: flutter build apk --release --split-per-abi
+            displayName: Build the Android release APKs
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+            env:
+              # Verification APKs only, never distributed (S21P-D01; docs/runbooks/RELEASE_ANDROID.md §8).
+              # Distributable builds come from release.yml with the upload key.
+              AZM_ALLOW_DEBUG_SIGNED_RELEASE: 'true'
+          # Release the Gradle cache's file locks before Cache@2 saves it at the end of the job.
+          - bash: if [ -x android/gradlew ]; then (cd android && ./gradlew --stop); fi
+            displayName: Stop the Gradle daemon
+            condition: always()
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+
+      # flutter.yml `verify-goldens`: goldens are accepted on Windows only (GOVERNANCE.md "golden policy").
+      - job: verify_goldens
+        displayName: Flutter goldens (Windows)
+        dependsOn: verify_flutter
+        condition: and(not(canceled()), eq(dependencies.verify_flutter.result, 'Succeeded'))
+        timeoutInMinutes: 30
+        pool:
+          vmImage: windows-latest
+        variables:
+          PUB_CACHE: $(Pipeline.Workspace)\.pub-cache
+        steps:
+          - checkout: self
+            fetchDepth: 1
+            fetchTags: false
+          - pwsh: |
+              $sdk = Join-Path $env:AGENT_TOOLSDIRECTORY "flutter\$env:FLUTTER_VERSION"
+              git -c advice.detachedHead=false clone --quiet --depth 1 --branch $env:FLUTTER_VERSION https://github.com/flutter/flutter.git $sdk
+              if ($LASTEXITCODE -ne 0) { throw "git clone of Flutter $env:FLUTTER_VERSION failed" }
+              $actual = git -C $sdk rev-parse HEAD
+              if ($actual -ne $env:FLUTTER_COMMIT) {
+                throw "Flutter $env:FLUTTER_VERSION resolved to $actual, expected $env:FLUTTER_COMMIT"
+              }
+              Write-Output "##vso[task.prependpath]$sdk\bin"
+            displayName: Install Flutter $(FLUTTER_VERSION) (pinned commit)
+          - task: Cache@2
+            displayName: Cache pub packages
+            inputs:
+              key: 'pub | "$(Agent.OS)" | frontend/pubspec.lock'
+              restoreKeys: 'pub | "$(Agent.OS)"'
+              path: $(PUB_CACHE)
+          - pwsh: flutter --version
+            displayName: Show toolchain versions
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - pwsh: flutter pub get
+            displayName: Resolve packages
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - pwsh: flutter test test/golden
+            displayName: Run golden tests
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - pwsh: |
+              if (Test-Path test/golden/failures) {
+                Write-Output '##vso[task.setvariable variable=goldenFailures]true'
+              }
+            displayName: Look for golden failure images
+            condition: failed()
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - task: PublishPipelineArtifact@1
+            displayName: Upload golden failures
+            condition: and(failed(), eq(variables['goldenFailures'], 'true'))
+            inputs:
+              targetPath: $(Build.SourcesDirectory)/frontend/test/golden/failures
+              artifact: golden-failures-Windows
+
+  # Future iOS path (GOVERNANCE.md "iOS: build on macOS runner"; STATUS blockers "Windows host only", "iOS deep
+  # links unproven"). Manual only: Run pipeline → "Also try the iOS build". It is expected to fail until the iOS
+  # project is configured for CI (bundle id, deployment target, CocoaPods), so continueOnError keeps a failure
+  # from failing the run, which then reads "partially succeeded". Not a gate and no evidence of an iOS release;
+  # signing, an archive and TestFlight are later work with an Apple account.
+  - ${{ if eq(parameters.iosBuild, true) }}:
+      - job: ios_build_stub
+        displayName: iOS build without signing (manual stub)
+        dependsOn: []
+        continueOnError: true
+        timeoutInMinutes: 60
+        pool:
+          vmImage: macOS-latest
+        steps:
+          - checkout: self
+            fetchDepth: 1
+            fetchTags: false
+          - bash: |
+              set -euo pipefail
+              sdk="$AGENT_TOOLSDIRECTORY/flutter/$FLUTTER_VERSION"
+              git -c advice.detachedHead=false clone --quiet --depth 1 --branch "$FLUTTER_VERSION" https://github.com/flutter/flutter.git "$sdk"
+              actual="$(git -C "$sdk" rev-parse HEAD)"
+              if [ "$actual" != "$FLUTTER_COMMIT" ]; then
+                echo "Flutter ${FLUTTER_VERSION} resolved to ${actual}, expected ${FLUTTER_COMMIT}" >&2
+                exit 1
+              fi
+              echo "##vso[task.prependpath]$sdk/bin"
+            displayName: Install Flutter $(FLUTTER_VERSION) (pinned commit)
+          - bash: |
+              set -euo pipefail
+              flutter --version
+              xcodebuild -version
+            displayName: Show toolchain versions
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: flutter pub get
+            displayName: Resolve packages
+            workingDirectory: $(Build.SourcesDirectory)/frontend
+          - bash: flutter build ios --no-codesign
+            displayName: Build iOS without code signing
+            workingDirectory: $(Build.SourcesDirectory)/frontend

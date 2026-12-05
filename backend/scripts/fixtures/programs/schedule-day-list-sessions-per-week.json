@@ -1,0 +1,16 @@
+{
+  "rule": "schedule",
+  "expect": "sessions_per_week is 5 but 12 days over 2 weeks round to 6",
+  "why": "a day list whose sessions_per_week is not its days divided by its weeks, rounded",
+  "patch": [
+    {
+      "file": "cnt5b.v2.json",
+      "path": [
+        "programs",
+        0,
+        "sessions_per_week"
+      ],
+      "value": 5
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WID1 (D-055 C46): the home-screen widgets' text. The launcher draws the widgets without Flutter, so their
+     text lives here, in English and in values-ar; titles and weekday names repeat the ARB wording
+     (rp2bStreakTitle, homeWeeklyGoalTitle, pf4WeekdayShort), pinned by test/features/home/wid1_android_resources_test.dart. -->
+<resources>
+    <string name="wid1_streak_label">Streak</string>
+    <string name="wid1_streak_wide_label">Streak, wide</string>
+    <string name="wid1_goal_label">Weekly goal</string>
+    <string name="wid1_goal_wide_label">Weekly goal, wide</string>
+    <string name="wid1_streak_description">Your current day streak</string>
+    <string name="wid1_goal_description">This week\'s training days against your goal</string>
+    <string name="wid1_streak_title">Day streak</string>
+    <string name="wid1_goal_title">Weekly goal</string>
+    <string name="wid1_empty">Open AZM to see your streak and weekly goal</string>
+    <string name="wid1_goal_unset">Weekly goal not set. Open AZM to set it.</string>
+    <string name="wid1_goal_summary">Weekly goal: %1$d of %2$d days</string>
+    <plurals name="wid1_streak_summary">
+        <item quantity="one">Streak: %d day</item>
+        <item quantity="other">Streak: %d days</item>
+    </plurals>
+    <!-- Monday first: indexed by java.time.DayOfWeek value − 1. -->
+    <string-array name="wid1_weekday_short">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+</resources>

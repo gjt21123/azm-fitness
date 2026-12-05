@@ -1,0 +1,326 @@
+{
+  "_comment": "PLN1 fixtures for RFC-0010 \u00a7G.1's lookup until PI1a ships the program_listings markers. Synthetic ids; no real content.",
+  "full": [
+    {
+      "program_id": "pp-b-full_body",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-b-core",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "core"
+    },
+    {
+      "program_id": "pp-b-upper_body",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "upper_body"
+    },
+    {
+      "program_id": "pp-b-lower_body",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "lower_body"
+    },
+    {
+      "program_id": "pp-i-full_body",
+      "family_key": "personal-plan",
+      "level": "intermediate",
+      "personal_level": "intermediate",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-i-core",
+      "family_key": "personal-plan",
+      "level": "intermediate",
+      "personal_level": "intermediate",
+      "personal_focus": "core"
+    },
+    {
+      "program_id": "pp-i-upper_body",
+      "family_key": "personal-plan",
+      "level": "intermediate",
+      "personal_level": "intermediate",
+      "personal_focus": "upper_body"
+    },
+    {
+      "program_id": "pp-i-lower_body",
+      "family_key": "personal-plan",
+      "level": "intermediate",
+      "personal_level": "intermediate",
+      "personal_focus": "lower_body"
+    },
+    {
+      "program_id": "pp-a-full_body",
+      "family_key": "personal-plan",
+      "level": "advanced",
+      "personal_level": "advanced",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-a-core",
+      "family_key": "personal-plan",
+      "level": "advanced",
+      "personal_level": "advanced",
+      "personal_focus": "core"
+    },
+    {
+      "program_id": "pp-a-upper_body",
+      "family_key": "personal-plan",
+      "level": "advanced",
+      "personal_level": "advanced",
+      "personal_focus": "upper_body"
+    },
+    {
+      "program_id": "pp-a-lower_body",
+      "family_key": "personal-plan",
+      "level": "advanced",
+      "personal_level": "advanced",
+      "personal_focus": "lower_body"
+    },
+    {
+      "program_id": "ch-b",
+      "family_key": "full-body-challenge",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ch-i",
+      "family_key": "full-body-challenge",
+      "level": "intermediate"
+    },
+    {
+      "program_id": "ch-a",
+      "family_key": "full-body-challenge",
+      "level": "advanced"
+    },
+    {
+      "program_id": "fb28-b",
+      "family_key": "full-body-28",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ub28-i",
+      "family_key": "upper-body-28",
+      "level": "intermediate"
+    }
+  ],
+  "no_core": [
+    {
+      "program_id": "pp-b-full_body",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-b-upper_body",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "upper_body"
+    },
+    {
+      "program_id": "pp-b-lower_body",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "lower_body"
+    },
+    {
+      "program_id": "pp-i-full_body",
+      "family_key": "personal-plan",
+      "level": "intermediate",
+      "personal_level": "intermediate",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-i-upper_body",
+      "family_key": "personal-plan",
+      "level": "intermediate",
+      "personal_level": "intermediate",
+      "personal_focus": "upper_body"
+    },
+    {
+      "program_id": "pp-i-lower_body",
+      "family_key": "personal-plan",
+      "level": "intermediate",
+      "personal_level": "intermediate",
+      "personal_focus": "lower_body"
+    },
+    {
+      "program_id": "pp-a-full_body",
+      "family_key": "personal-plan",
+      "level": "advanced",
+      "personal_level": "advanced",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-a-upper_body",
+      "family_key": "personal-plan",
+      "level": "advanced",
+      "personal_level": "advanced",
+      "personal_focus": "upper_body"
+    },
+    {
+      "program_id": "pp-a-lower_body",
+      "family_key": "personal-plan",
+      "level": "advanced",
+      "personal_level": "advanced",
+      "personal_focus": "lower_body"
+    },
+    {
+      "program_id": "ch-b",
+      "family_key": "full-body-challenge",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ch-i",
+      "family_key": "full-body-challenge",
+      "level": "intermediate"
+    },
+    {
+      "program_id": "ch-a",
+      "family_key": "full-body-challenge",
+      "level": "advanced"
+    },
+    {
+      "program_id": "fb28-b",
+      "family_key": "full-body-28",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ub28-i",
+      "family_key": "upper-body-28",
+      "level": "intermediate"
+    }
+  ],
+  "beginner_full_body_only": [
+    {
+      "program_id": "pp-b-full_body",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "ch-b",
+      "family_key": "full-body-challenge",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ch-i",
+      "family_key": "full-body-challenge",
+      "level": "intermediate"
+    },
+    {
+      "program_id": "ch-a",
+      "family_key": "full-body-challenge",
+      "level": "advanced"
+    }
+  ],
+  "challenge_only": [
+    {
+      "program_id": "ch-b",
+      "family_key": "full-body-challenge",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ch-i",
+      "family_key": "full-body-challenge",
+      "level": "intermediate"
+    },
+    {
+      "program_id": "ch-a",
+      "family_key": "full-body-challenge",
+      "level": "advanced"
+    },
+    {
+      "program_id": "fb28-b",
+      "family_key": "full-body-28",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ub28-i",
+      "family_key": "upper-body-28",
+      "level": "intermediate"
+    }
+  ],
+  "challenge_beginner_only": [
+    {
+      "program_id": "ch-b",
+      "family_key": "full-body-challenge",
+      "level": "beginner"
+    },
+    {
+      "program_id": "fb28-b",
+      "family_key": "full-body-28",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ub28-i",
+      "family_key": "upper-body-28",
+      "level": "intermediate"
+    }
+  ],
+  "unknown_markers": [
+    {
+      "program_id": "pp-x",
+      "family_key": "personal-plan",
+      "level": "expert",
+      "personal_level": "expert",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-y",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "conditioning"
+    },
+    {
+      "program_id": "pp-z",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner"
+    },
+    {
+      "program_id": "ch-b",
+      "family_key": "full-body-challenge",
+      "level": "beginner"
+    },
+    {
+      "program_id": "ch-i",
+      "family_key": "full-body-challenge",
+      "level": "intermediate"
+    },
+    {
+      "program_id": "ch-a",
+      "family_key": "full-body-challenge",
+      "level": "advanced"
+    }
+  ],
+  "duplicates": [
+    {
+      "program_id": "pp-b-full_body-2",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "full_body"
+    },
+    {
+      "program_id": "pp-b-full_body-1",
+      "family_key": "personal-plan",
+      "level": "beginner",
+      "personal_level": "beginner",
+      "personal_focus": "full_body"
+    }
+  ],
+  "empty": []
+}

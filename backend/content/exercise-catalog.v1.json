@@ -1,0 +1,754 @@
+{
+  "content_version": "1.1.0",
+  "decision": "D-010",
+  "frozen_on": "2026-10-16",
+  "frozen_by": "S11 backend session (v1.0.0); SC1 backend/content session applied the 2026-10-16 coach-audit corrections (v1.1.0)",
+  "locales": ["ar", "en"],
+  "release_number": 1,
+  "change_note": "SC1 coach-audit corrections v1.1.0",
+  "provenance": {
+    "source_kind": "authored",
+    "source_reference": "backend/content/exercise-catalog.v1.json",
+    "reviewed_by": "azm-content-editor",
+    "approved_by": "azm-product-owner"
+  },
+  "media": {
+    "bucket_id": "exercise-media",
+    "placeholder_key_rule": "placeholder_<slug with '-' replaced by '_'>",
+    "object_path_rule": "exercises/<slug>/<release_number>/<media_role>.<ext>",
+    "placeholder": {"media_kind": "image", "mime_type": "image/png", "license_kind": "development_placeholder"},
+    "proprietary": {"media_kind": "image", "mime_type": "image/jpeg", "license_kind": "azm_proprietary", "extension": "jpg"},
+    "rights_reference_prefix": "AZM-MEDIA-RIGHTS-2026-"
+  },
+  "notes": [
+    "Synthetic development content only. No third-party or scraped media, text or brand is referenced (D-003).",
+    "Reference codes are not extended: every muscle group and equipment code below already exists in the S06 reference data (S04-D18).",
+    "Every entry carries approved ar and en translations, at least one primary muscle and exactly one primary_image, which are the three publish preconditions of private.validate_exercise_release_publish().",
+    "The proprietary media block is metadata only in this session: no file is uploaded and the development import never inserts a supabase_storage asset (S04-D15).",
+    "The first four entries keep the ids, slugs and placeholder roles the S06 seed shipped, so the seeded workouts, the program and every pgTAP fixture that names them keep resolving.",
+    "v1.1.0 (SC1, 2026-10-16) corrects the coach-audit findings (audit 01-coach.md sections 2.3/2.4) in place of v1.0.0: the list was never imported outside the development project, so the source file is edited and content_version is bumped; any database that already holds v1.0.0 receives a new release_number through the import (p_allow_new_release), never an in-place rewrite (ADR-0003).",
+    "This content is AI-drafted. It still requires sign-off by a certified strength coach and a physiotherapist before production; that review is an owner action (docs/product/CONTENT_PLAN_V2.md)."
+  ],
+  "exercises": [
+    {
+      "slug": "bodyweight-squat",
+      "exercise_id": "60000000-0000-4000-8000-000000000001",
+      "release_id": "61000000-0000-4000-8000-000000000001",
+      "media_asset_id": "62000000-0000-4000-8000-000000000001",
+      "difficulty": "beginner",
+      "muscles": [{"code": "quadriceps", "role": "primary"}, {"code": "glutes", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["glute-bridge", "wall-sit"],
+      "translations": {
+        "ar": {
+          "name": "سكوات بوزن الجسم",
+          "summary": "تمرين أساسي للجزء السفلي يبني قوة الفخذين والأرداف بلا معدات.",
+          "instruction_steps": ["قف وقدماك بعرض الكتفين أو أوسع قليلاً، وأصابع القدمين متجهة للخارج قليلاً.", "انزل بالحوض للخلف والأسفل حتى يوازي الفخذان الأرض، أو إلى أعمق مدى مريح لك.", "ادفع الأرض بكامل القدم للعودة إلى الوقوف مع شد الأرداف."],
+          "coaching_cues": ["أبقِ الصدر مرفوعاً", "الركبتان تتبعان اتجاه أصابع القدمين ولا تنهاران للداخل", "ازفر وأنت تصعد"]
+        },
+        "en": {
+          "name": "Bodyweight squat",
+          "summary": "A foundational lower-body movement that builds leg and glute strength with no equipment.",
+          "instruction_steps": ["Stand with your feet shoulder-width apart or slightly wider and your toes turned slightly out.", "Send the hips back and down until your thighs are parallel to the floor, or as deep as is comfortable.", "Push the floor away through the whole foot to stand and squeeze the glutes at the top."],
+          "coaching_cues": ["Keep the chest up", "Keep the knees tracking over the toes, not collapsing inward", "Breathe out as you stand up"]
+        }
+      }
+    },
+    {
+      "slug": "push-up",
+      "exercise_id": "60000000-0000-4000-8000-000000000002",
+      "release_id": "61000000-0000-4000-8000-000000000002",
+      "media_asset_id": "62000000-0000-4000-8000-000000000002",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "chest", "role": "primary"}, {"code": "triceps", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["knee-push-up", "incline-push-up"],
+      "translations": {
+        "ar": {
+          "name": "تمرين الضغط",
+          "summary": "تمرين دفع للجزء العلوي يعمل على الصدر والذراعين وثبات الجذع.",
+          "instruction_steps": ["ابدأ بوضع البلانك على اليدين، واليدان تحت الكتفين أو أوسع قليلاً.", "انزل بالصدر نحو الأرض مع بقاء الجسم في خط واحد والمرفقان بزاوية نحو 45° من الجذع.", "ادفع الأرض للعودة إلى وضع البداية."],
+          "coaching_cues": ["ثبّت الجذع واعصر الأرداف طوال الحركة", "لا تفتح المرفقين للجانبين", "ازفر وأنت تدفع للأعلى"]
+        },
+        "en": {
+          "name": "Push-up",
+          "summary": "An upper-body pushing movement that trains the chest, arms and trunk stability.",
+          "instruction_steps": ["Start in a high plank with the hands under the shoulders or slightly wider.", "Lower the chest toward the floor with the body in one line and the elbows at about 45° from the trunk.", "Press the floor away to return to the start."],
+          "coaching_cues": ["Brace the trunk and squeeze the glutes throughout", "Do not flare the elbows out to the sides", "Breathe out as you press up"]
+        }
+      }
+    },
+    {
+      "slug": "glute-bridge",
+      "exercise_id": "60000000-0000-4000-8000-000000000003",
+      "release_id": "61000000-0000-4000-8000-000000000003",
+      "media_asset_id": "62000000-0000-4000-8000-000000000003",
+      "difficulty": "beginner",
+      "muscles": [{"code": "glutes", "role": "primary"}, {"code": "hamstrings", "role": "secondary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["hip-thrust", "dumbbell-romanian-deadlift"],
+      "translations": {
+        "ar": {
+          "name": "جسر الأرداف",
+          "summary": "تمرين مدّ للورك يقوّي الأرداف والفخذ الخلفي مع حماية أسفل الظهر.",
+          "instruction_steps": ["استلقِ على ظهرك واثنِ الركبتين مع تثبيت القدمين على الأرض.", "ارفع الحوض حتى يستقيم الجذع مع الفخذين.", "اهبط ببطء دون أن يلامس الحوض الأرض تماماً."],
+          "coaching_cues": ["اعصر الأرداف في الأعلى", "لا تقوّس أسفل الظهر", "ازفر وأنت ترفع الحوض"]
+        },
+        "en": {
+          "name": "Glute bridge",
+          "summary": "A hip extension movement that strengthens the glutes and hamstrings while sparing the lower back.",
+          "instruction_steps": ["Lie on your back with the knees bent and the feet planted.", "Lift the hips until the trunk and thighs form a straight line.", "Lower slowly without letting the hips rest fully on the floor."],
+          "coaching_cues": ["Squeeze the glutes at the top", "Do not arch the lower back", "Breathe out as you lift the hips"]
+        }
+      }
+    },
+    {
+      "slug": "plank",
+      "exercise_id": "60000000-0000-4000-8000-000000000004",
+      "release_id": "61000000-0000-4000-8000-000000000004",
+      "media_asset_id": "62000000-0000-4000-8000-000000000004",
+      "difficulty": "beginner",
+      "muscles": [{"code": "core", "role": "primary"}, {"code": "shoulders", "role": "secondary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["dead-bug", "side-plank"],
+      "translations": {
+        "ar": {
+          "name": "بلانك",
+          "summary": "تثبيت ساكن للجذع يعلّم الجسم مقاومة تقوّس أسفل الظهر.",
+          "instruction_steps": ["اتكئ على الساعدين والمرفقان تحت الكتفين مباشرة.", "ثبّت الجسم بخط مستقيم من الكعب إلى الرأس.", "تنفس بانتظام واحتفظ بالوضع للمدة المطلوبة."],
+          "coaching_cues": ["شدّ البطن كأنك تستعد لضربة واعصر الأرداف", "لا تدع الحوض يهبط أو يرتفع"]
+        },
+        "en": {
+          "name": "Plank",
+          "summary": "An isometric trunk hold that teaches the body to resist arching the lower back.",
+          "instruction_steps": ["Rest on your forearms with the elbows directly under the shoulders.", "Hold the body in a straight line from heels to head.", "Breathe steadily and keep the position for the prescribed time."],
+          "coaching_cues": ["Brace the abs as if bracing for a punch and squeeze the glutes", "Do not let the hips sag or rise"]
+        }
+      }
+    },
+    {
+      "slug": "forward-lunge",
+      "exercise_id": "60000000-0000-4000-8000-000000000005",
+      "release_id": "61000000-0000-4000-8000-000000000005",
+      "media_asset_id": "62000000-0000-4000-8000-000000000005",
+      "difficulty": "beginner",
+      "muscles": [{"code": "quadriceps", "role": "primary"}, {"code": "glutes", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["reverse-lunge", "step-up"],
+      "translations": {
+        "ar": {
+          "name": "طعنة أمامية",
+          "summary": "خطوة أمامية على ساق واحدة تبني القوة والاتزان في الجزء السفلي.",
+          "instruction_steps": ["قف مستقيماً والقدمان بعرض الحوض.", "اخطُ للأمام بساق واحدة وانزل حتى تقترب الركبة الخلفية من الأرض.", "ادفع بالقدم الأمامية للعودة إلى الوقوف.", "العدد المطلوب لكل ساق: أكمله على ساق ثم بدّل إلى الأخرى."],
+          "coaching_cues": ["أبقِ الجذع عمودياً", "الركبة الأمامية تتجه مع أصابع القدم ولا تنهار للداخل", "ثقل الجسم على منتصف القدم الأمامية", "ازفر وأنت تصعد"]
+        },
+        "en": {
+          "name": "Forward lunge",
+          "summary": "A single-leg forward step that builds lower-body strength and balance.",
+          "instruction_steps": ["Stand tall with the feet hip-width apart.", "Step forward with one leg and lower until the back knee is close to the floor.", "Push through the front foot to stand.", "The target is per leg: finish it on one leg, then switch."],
+          "coaching_cues": ["Keep the trunk upright", "Keep the front knee in line with the toes, not collapsing inward", "Keep your weight over the middle of the front foot", "Breathe out as you stand up"]
+        }
+      }
+    },
+    {
+      "slug": "reverse-lunge",
+      "exercise_id": "60000000-0000-4000-8000-000000000006",
+      "release_id": "61000000-0000-4000-8000-000000000006",
+      "media_asset_id": "62000000-0000-4000-8000-000000000006",
+      "difficulty": "beginner",
+      "muscles": [{"code": "glutes", "role": "primary"}, {"code": "quadriceps", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["forward-lunge", "step-up"],
+      "translations": {
+        "ar": {
+          "name": "طعنة خلفية",
+          "summary": "بديل ألطف على الركبة للطعنة الأمامية مع تركيز أكبر على الأرداف.",
+          "instruction_steps": ["قف مستقيماً والقدمان بعرض الحوض.", "اخطُ للخلف بساق واحدة وانزل حتى تقترب الركبة الخلفية من الأرض.", "ادفع بالقدم الأمامية للعودة.", "العدد المطلوب لكل ساق: أكمله على ساق ثم بدّل إلى الأخرى."],
+          "coaching_cues": ["أنزل ببطء", "وزّع الثقل على القدم الأمامية", "ازفر وأنت تصعد"]
+        },
+        "en": {
+          "name": "Reverse lunge",
+          "summary": "A knee-friendly alternative to the forward lunge with more glute emphasis.",
+          "instruction_steps": ["Stand tall with the feet hip-width apart.", "Step backward with one leg and lower until the back knee is close to the floor.", "Push through the front foot to return.", "The target is per leg: finish it on one leg, then switch."],
+          "coaching_cues": ["Lower under control", "Keep the weight on the front foot", "Breathe out as you stand up"]
+        }
+      }
+    },
+    {
+      "slug": "wall-sit",
+      "exercise_id": "60000000-0000-4000-8000-000000000007",
+      "release_id": "61000000-0000-4000-8000-000000000007",
+      "media_asset_id": "62000000-0000-4000-8000-000000000007",
+      "difficulty": "beginner",
+      "muscles": [{"code": "quadriceps", "role": "primary"}, {"code": "glutes", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["bodyweight-squat"],
+      "translations": {
+        "ar": {
+          "name": "جلسة الحائط",
+          "summary": "تثبيت ساكن للفخذ الأمامي لا يحتاج أي معدات ويناسب المبتدئين.",
+          "instruction_steps": ["أسند ظهرك إلى الحائط وانزل حتى تصير الركبتان بزاوية قائمة.", "ثبّت القدمين بعرض الحوض والكعبان تحت الركبتين.", "احتفظ بالوضع للمدة المطلوبة ثم قف ببطء."],
+          "coaching_cues": ["ألصق أسفل الظهر بالحائط", "وزّع الثقل على كامل القدم", "تنفّس بانتظام ولا تحبس نفَسك"]
+        },
+        "en": {
+          "name": "Wall sit",
+          "summary": "An isometric quadriceps hold that needs no equipment and suits beginners.",
+          "instruction_steps": ["Rest your back against the wall and slide down until the knees are at a right angle.", "Keep the feet hip-width apart with the heels under the knees.", "Hold for the prescribed time, then stand up slowly."],
+          "coaching_cues": ["Keep the lower back against the wall", "Spread the weight across the whole foot", "Breathe steadily; do not hold your breath"]
+        }
+      }
+    },
+    {
+      "slug": "incline-push-up",
+      "exercise_id": "60000000-0000-4000-8000-000000000008",
+      "release_id": "61000000-0000-4000-8000-000000000008",
+      "media_asset_id": "62000000-0000-4000-8000-000000000008",
+      "difficulty": "beginner",
+      "muscles": [{"code": "chest", "role": "primary"}, {"code": "shoulders", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["knee-push-up", "push-up"],
+      "translations": {
+        "ar": {
+          "name": "ضغط مائل على الحائط أو الكاونتر",
+          "summary": "نسخة أسهل من الضغط ترفع اليدين على حائط أو كاونتر المطبخ لتقليل الحمل.",
+          "instruction_steps": ["ضع يديك على الحائط أو على حافة كاونتر مطبخ ثابت، تحت الكتفين أو أوسع قليلاً.", "ابتعد بالقدمين حتى يصير الجسم في خط مائل مستقيم؛ كلما ارتفع السطح سهل التمرين، والحائط أسهلها.", "انزل بالصدر نحو السطح والمرفقان بزاوية نحو 45° ثم ادفع للعودة."],
+          "coaching_cues": ["استخدم سطحاً مثبتاً لا ينزلق، لا كرسياً", "أبقِ الحوض في خط الجسم", "ازفر وأنت تدفع"]
+        },
+        "en": {
+          "name": "Incline push-up",
+          "summary": "An easier push-up variation with the hands raised on a wall or kitchen counter to reduce the load.",
+          "instruction_steps": ["Place your hands on a wall or on the edge of a fixed kitchen counter, under the shoulders or slightly wider.", "Walk the feet back until the body forms a straight incline; the higher the surface, the easier the push-up, and a wall is easiest.", "Lower the chest toward the surface with the elbows at about 45°, then press back up."],
+          "coaching_cues": ["Use a fixed surface that cannot slide, not a chair", "Keep the hips in line with the body", "Breathe out as you press"]
+        }
+      }
+    },
+    {
+      "slug": "knee-push-up",
+      "exercise_id": "60000000-0000-4000-8000-000000000009",
+      "release_id": "61000000-0000-4000-8000-000000000009",
+      "media_asset_id": "62000000-0000-4000-8000-000000000009",
+      "difficulty": "beginner",
+      "muscles": [{"code": "chest", "role": "primary"}, {"code": "triceps", "role": "secondary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["incline-push-up", "push-up"],
+      "translations": {
+        "ar": {
+          "name": "ضغط على الركبتين",
+          "summary": "بداية مناسبة لمن لا يستطيع أداء الضغط الكامل بعد.",
+          "instruction_steps": ["اركع على سجادة واسند اليدين على الأرض تحت الكتفين أو أوسع قليلاً.", "حافظ على خط مستقيم من الركبتين إلى الرأس.", "انزل بالصدر نحو الأرض والمرفقان بزاوية نحو 45° ثم ادفع للعودة."],
+          "coaching_cues": ["لا ترخِ الحوض للأسفل", "أنزل ببطء", "ازفر وأنت تدفع"]
+        },
+        "en": {
+          "name": "Knee push-up",
+          "summary": "A sensible starting point for anyone who cannot yet do a full push-up.",
+          "instruction_steps": ["Kneel on a mat and place the hands on the floor under the shoulders or slightly wider.", "Hold a straight line from the knees to the head.", "Lower the chest toward the floor with the elbows at about 45°, then press back up."],
+          "coaching_cues": ["Do not let the hips sag", "Lower under control", "Breathe out as you press"]
+        }
+      }
+    },
+    {
+      "slug": "mountain-climber",
+      "exercise_id": "60000000-0000-4000-8000-000000000010",
+      "release_id": "61000000-0000-4000-8000-000000000010",
+      "media_asset_id": "62000000-0000-4000-8000-000000000010",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "core", "role": "primary"}, {"code": "shoulders", "role": "secondary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["high-knees", "plank"],
+      "translations": {
+        "ar": {
+          "name": "متسلق الجبل",
+          "summary": "تمرين حركي من وضع البلانك يرفع النبض ويشغّل الجذع.",
+          "instruction_steps": ["ابدأ بوضع البلانك على اليدين والكتفان فوق الرسغين.", "اسحب ركبة واحدة نحو الصدر ثم أعدها.", "بدّل بين الساقين بإيقاع ثابت للمدة المطلوبة."],
+          "coaching_cues": ["أبقِ الحوض منخفضاً", "لا تتأرجح بالكتفين", "تنفّس بإيقاع منتظم مع الحركة"]
+        },
+        "en": {
+          "name": "Mountain climber",
+          "summary": "A dynamic plank-based movement that raises the heart rate and works the trunk.",
+          "instruction_steps": ["Start in a high plank with the shoulders over the wrists.", "Drive one knee toward the chest, then return it.", "Alternate legs at a steady rhythm for the prescribed time."],
+          "coaching_cues": ["Keep the hips low", "Do not rock the shoulders", "Breathe rhythmically with the movement"]
+        }
+      }
+    },
+    {
+      "slug": "jumping-jack",
+      "exercise_id": "60000000-0000-4000-8000-000000000011",
+      "release_id": "61000000-0000-4000-8000-000000000011",
+      "media_asset_id": "62000000-0000-4000-8000-000000000011",
+      "difficulty": "beginner",
+      "muscles": [{"code": "full_body", "role": "primary"}, {"code": "calves", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["high-knees", "jump-rope-basic-bounce"],
+      "translations": {
+        "ar": {
+          "name": "قفز مع فتح الذراعين",
+          "summary": "تمرين قفز بسيط يرفع النبض وحرارة الجسم قبل التمرين أو ضمن دائرة كارديو.",
+          "instruction_steps": ["قف والقدمان متلاصقتان والذراعان بجانب الجسم.", "اقفز وافتح القدمين مع رفع الذراعين فوق الرأس.", "اقفز مرة أخرى للعودة إلى وضع البداية وكرّر بإيقاع ثابت."],
+          "coaching_cues": ["اهبط على مقدمة القدم", "أبقِ الركبتين ليّنتين", "تنفّس بإيقاع منتظم مع الحركة"]
+        },
+        "en": {
+          "name": "Jumping jack",
+          "summary": "A simple jumping movement that raises the heart rate and body temperature, before training or inside a cardio circuit.",
+          "instruction_steps": ["Stand with the feet together and the arms at your sides.", "Jump the feet apart while raising the arms overhead.", "Jump back to the start and repeat at a steady rhythm."],
+          "coaching_cues": ["Land on the balls of the feet", "Keep the knees soft", "Breathe rhythmically with the movement"]
+        }
+      }
+    },
+    {
+      "slug": "high-knees",
+      "exercise_id": "60000000-0000-4000-8000-000000000012",
+      "release_id": "61000000-0000-4000-8000-000000000012",
+      "media_asset_id": "62000000-0000-4000-8000-000000000012",
+      "difficulty": "beginner",
+      "muscles": [{"code": "quadriceps", "role": "primary"}, {"code": "calves", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["jumping-jack"],
+      "translations": {
+        "ar": {
+          "name": "رفع الركبتين في المكان",
+          "summary": "جري في المكان برفع الركبتين لرفع النبض في مساحة صغيرة.",
+          "instruction_steps": ["قف مستقيماً والقدمان بعرض الحوض.", "ارفع ركبة واحدة إلى مستوى الحوض ثم أنزلها بسرعة.", "بدّل بين الساقين بإيقاع سريع للمدة المطلوبة."],
+          "coaching_cues": ["أبقِ الصدر مرفوعاً", "اهبط بخفة على مقدمة القدم", "تنفّس بإيقاع منتظم مع الحركة"]
+        },
+        "en": {
+          "name": "High knees",
+          "summary": "Running in place with a high knee lift to raise the heart rate in a small space.",
+          "instruction_steps": ["Stand tall with the feet hip-width apart.", "Drive one knee up to hip height, then lower it quickly.", "Alternate legs at a fast rhythm for the prescribed time."],
+          "coaching_cues": ["Keep the chest up", "Land lightly on the balls of the feet", "Breathe rhythmically with the movement"]
+        }
+      }
+    },
+    {
+      "slug": "bird-dog",
+      "exercise_id": "60000000-0000-4000-8000-000000000013",
+      "release_id": "61000000-0000-4000-8000-000000000013",
+      "media_asset_id": "62000000-0000-4000-8000-000000000013",
+      "difficulty": "beginner",
+      "muscles": [{"code": "core", "role": "primary"}, {"code": "back", "role": "secondary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["dead-bug"],
+      "translations": {
+        "ar": {
+          "name": "تمرين الطائر والكلب",
+          "summary": "تمرين اتزان على أربع يعلّم ثبات الجذع أثناء حركة الأطراف.",
+          "instruction_steps": ["ابدأ على أربع واليدان تحت الكتفين والركبتان تحت الحوض.", "مدّ ذراعاً وساقاً متقابلتين حتى يستقيما مع الجذع.", "عد ببطء إلى البداية وبدّل الجهة.", "العدد المطلوب لكل جهة."],
+          "coaching_cues": ["لا تدر الحوض", "امتدّ ولا ترفع الظهر", "ازفر وأنت تمدّ الذراع والساق"]
+        },
+        "en": {
+          "name": "Bird dog",
+          "summary": "A quadruped balance drill that teaches trunk stability while the limbs move.",
+          "instruction_steps": ["Start on all fours with the hands under the shoulders and the knees under the hips.", "Extend one arm and the opposite leg until they line up with the trunk.", "Return slowly to the start and change sides.", "The target is per side."],
+          "coaching_cues": ["Do not rotate the hips", "Reach out rather than lifting the back", "Breathe out as you reach"]
+        }
+      }
+    },
+    {
+      "slug": "dead-bug",
+      "exercise_id": "60000000-0000-4000-8000-000000000014",
+      "release_id": "61000000-0000-4000-8000-000000000014",
+      "media_asset_id": "62000000-0000-4000-8000-000000000014",
+      "difficulty": "beginner",
+      "muscles": [{"code": "core", "role": "primary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["bird-dog", "plank"],
+      "translations": {
+        "ar": {
+          "name": "تمرين الحشرة الميتة",
+          "summary": "تمرين جذع على الظهر يحافظ على أسفل الظهر ملتصقاً بالأرض.",
+          "instruction_steps": ["استلقِ على ظهرك وارفع الذراعين والركبتين بزاوية قائمة.", "أنزل ذراعاً وساقاً متقابلتين ببطء نحو الأرض.", "عد إلى البداية وبدّل الجهة.", "العدد المطلوب لكل جهة."],
+          "coaching_cues": ["ألصق أسفل الظهر بالأرض", "ازفر وأنت تمدّ الذراع والساق"]
+        },
+        "en": {
+          "name": "Dead bug",
+          "summary": "A supine trunk drill that keeps the lower back flat against the floor.",
+          "instruction_steps": ["Lie on your back with the arms up and the knees bent at a right angle.", "Lower one arm and the opposite leg slowly toward the floor.", "Return to the start and change sides.", "The target is per side."],
+          "coaching_cues": ["Keep the lower back on the floor", "Breathe out as you extend the arm and leg"]
+        }
+      }
+    },
+    {
+      "slug": "side-plank",
+      "exercise_id": "60000000-0000-4000-8000-000000000015",
+      "release_id": "61000000-0000-4000-8000-000000000015",
+      "media_asset_id": "62000000-0000-4000-8000-000000000015",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "core", "role": "primary"}, {"code": "shoulders", "role": "secondary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["plank"],
+      "translations": {
+        "ar": {
+          "name": "بلانك جانبي",
+          "summary": "تثبيت جانبي للجذع يقوّي عضلات الخصر وثبات الكتف.",
+          "instruction_steps": ["استلقِ على جنبك واسند الساعد تحت الكتف مباشرة.", "ارفع الحوض حتى يستقيم الجسم من الكاحل إلى الرأس.", "احتفظ بالوضع للمدة المطلوبة ثم بدّل الجهة؛ المدة المطلوبة لكل جهة."],
+          "coaching_cues": ["لا تدع الحوض يهبط", "ادفع الأرض بالساعد", "تنفّس بانتظام ولا تحبس نفَسك"]
+        },
+        "en": {
+          "name": "Side plank",
+          "summary": "A lateral trunk hold that strengthens the waist muscles and shoulder stability.",
+          "instruction_steps": ["Lie on your side with the forearm directly under the shoulder.", "Lift the hips until the body is straight from ankle to head.", "Hold for the prescribed time, then change sides; the time is per side."],
+          "coaching_cues": ["Do not let the hips drop", "Press the floor away with the forearm", "Breathe steadily; do not hold your breath"]
+        }
+      }
+    },
+    {
+      "slug": "superman-hold",
+      "exercise_id": "60000000-0000-4000-8000-000000000016",
+      "release_id": "61000000-0000-4000-8000-000000000016",
+      "media_asset_id": "62000000-0000-4000-8000-000000000016",
+      "difficulty": "beginner",
+      "muscles": [{"code": "back", "role": "primary"}, {"code": "glutes", "role": "secondary"}],
+      "equipment": [{"code": "mat", "requirement": "optional"}],
+      "alternatives": ["bird-dog"],
+      "translations": {
+        "ar": {
+          "name": "تثبيت سوبرمان",
+          "summary": "تمرين على البطن يقوّي عضلات الظهر الممتدة والأرداف.",
+          "instruction_steps": ["استلقِ على بطنك والذراعان ممدودتان للأمام.", "ارفع الذراعين والصدر والساقين قليلاً عن الأرض.", "احتفظ بالوضع للمدة المطلوبة ثم اهبط ببطء."],
+          "coaching_cues": ["انظر إلى الأرض لا للأمام", "ارفع بلا اندفاع", "تنفّس بانتظام ولا تحبس نفَسك"]
+        },
+        "en": {
+          "name": "Superman hold",
+          "summary": "A prone hold that strengthens the back extensors and the glutes.",
+          "instruction_steps": ["Lie face down with the arms reaching forward.", "Lift the arms, chest and legs slightly off the floor.", "Hold for the prescribed time, then lower slowly."],
+          "coaching_cues": ["Look at the floor, not forward", "Lift without swinging", "Breathe steadily; do not hold your breath"]
+        }
+      }
+    },
+    {
+      "slug": "calf-raise",
+      "exercise_id": "60000000-0000-4000-8000-000000000017",
+      "release_id": "61000000-0000-4000-8000-000000000017",
+      "media_asset_id": "62000000-0000-4000-8000-000000000017",
+      "difficulty": "beginner",
+      "muscles": [{"code": "calves", "role": "primary"}],
+      "equipment": [],
+      "alternatives": [],
+      "translations": {
+        "ar": {
+          "name": "رفع السمانة",
+          "summary": "حركة بسيطة تقوّي السمانة وتدعم ثبات الكاحل.",
+          "instruction_steps": ["قف مستقيماً والقدمان بعرض الحوض.", "ارفع كعبيك عن الأرض حتى تقف على مقدمة القدمين.", "اهبط ببطء حتى يلامس الكعبان الأرض وكرّر."],
+          "coaching_cues": ["اصعد ببطء واهبط أبطأ", "استند إلى حائط عند الحاجة للاتزان", "ازفر وأنت تصعد"]
+        },
+        "en": {
+          "name": "Calf raise",
+          "summary": "A simple movement that strengthens the calves and supports ankle stability.",
+          "instruction_steps": ["Stand tall with the feet hip-width apart.", "Lift the heels until you are on the balls of the feet.", "Lower slowly until the heels touch the floor and repeat."],
+          "coaching_cues": ["Rise slowly and lower even more slowly", "Hold a wall for balance if you need it", "Breathe out as you rise"]
+        }
+      }
+    },
+    {
+      "slug": "step-up",
+      "exercise_id": "60000000-0000-4000-8000-000000000018",
+      "release_id": "61000000-0000-4000-8000-000000000018",
+      "media_asset_id": "62000000-0000-4000-8000-000000000018",
+      "difficulty": "beginner",
+      "muscles": [{"code": "quadriceps", "role": "primary"}, {"code": "glutes", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["reverse-lunge", "forward-lunge"],
+      "translations": {
+        "ar": {
+          "name": "الصعود على درجة",
+          "summary": "صعود على ساق واحدة يبني قوة وظيفية واتزاناً للجزء السفلي.",
+          "instruction_steps": ["قف أمام أول درجة في السلّم وامسك الدرابزين للاتزان؛ إن لم يوجد سلّم فاستخدم منصة منخفضة ثابتة مسنودة إلى الحائط.", "اصعد بقدم واحدة كاملة على الدرجة ثم استقم فوقها.", "انزل ببطء بالقدم نفسها.", "العدد المطلوب لكل ساق: أكمله على ساق ثم بدّل إلى الأخرى."],
+          "coaching_cues": ["استخدم درجة سلّم ثابتة، لا كرسياً قد ينزلق أو ينقلب", "ادفع بكامل القدم التي على الدرجة", "ازفر وأنت تصعد"]
+        },
+        "en": {
+          "name": "Step-up",
+          "summary": "A single-leg step that builds functional lower-body strength and balance.",
+          "instruction_steps": ["Stand facing the bottom step of a staircase and hold the rail for balance; with no stairs, use a low fixed platform braced against a wall.", "Step up with one whole foot on the step and stand tall on it.", "Lower slowly with the same foot.", "The target is per leg: finish it on one leg, then switch."],
+          "coaching_cues": ["Use a fixed stair, not a chair that can slide or tip", "Push through the whole foot on the step", "Breathe out as you step up"]
+        }
+      }
+    },
+    {
+      "slug": "hip-thrust",
+      "exercise_id": "60000000-0000-4000-8000-000000000019",
+      "release_id": "61000000-0000-4000-8000-000000000019",
+      "media_asset_id": "62000000-0000-4000-8000-000000000019",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "glutes", "role": "primary"}, {"code": "hamstrings", "role": "secondary"}],
+      "equipment": [],
+      "alternatives": ["glute-bridge"],
+      "translations": {
+        "ar": {
+          "name": "دفع الحوض على حافة الكنبة",
+          "summary": "نسخة أوسع مدى من جسر الأرداف بإسناد أعلى الظهر إلى حافة الكنبة.",
+          "instruction_steps": ["اجلس على الأرض وأسند أعلى الظهر إلى حافة كنبة ثابتة لا تتحرك.", "اثنِ الركبتين وثبّت القدمين ثم ادفع الحوض للأعلى.", "توقف لحظة في الأعلى واهبط ببطء."],
+          "coaching_cues": ["أبقِ الذقن قريباً من الصدر", "ادفع بالكعبين", "ازفر وأنت ترفع الحوض"]
+        },
+        "en": {
+          "name": "Hip thrust",
+          "summary": "A larger-range version of the glute bridge with the upper back on the edge of a sofa.",
+          "instruction_steps": ["Sit on the floor and rest the upper back on the edge of a sofa that will not slide.", "Bend the knees, plant the feet and drive the hips upward.", "Pause briefly at the top and lower slowly."],
+          "coaching_cues": ["Keep the chin tucked", "Drive through the heels", "Breathe out as you lift the hips"]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-romanian-deadlift",
+      "exercise_id": "60000000-0000-4000-8000-000000000020",
+      "release_id": "61000000-0000-4000-8000-000000000020",
+      "media_asset_id": "62000000-0000-4000-8000-000000000020",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "hamstrings", "role": "primary"}, {"code": "glutes", "role": "secondary"}],
+      "equipment": [{"code": "dumbbells", "requirement": "required"}],
+      "alternatives": ["glute-bridge"],
+      "translations": {
+        "ar": {
+          "name": "الرفعة الرومانية بالدمبل",
+          "summary": "ثني الورك بحمل خفيف لتقوية الفخذ الخلفي والأرداف.",
+          "instruction_steps": ["قف والقدمان بعرض الحوض وامسك دمبلاً في كل يد أمام الفخذين.", "ادفع الحوض للخلف وأنزل الدمبل بمحاذاة الساقين مع ظهر مستقيم.", "عد إلى الوقوف بمدّ الورك وشد الأرداف."],
+          "coaching_cues": ["حافظ على انحناء بسيط في الركبتين", "لا تقوّس الظهر", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Dumbbell Romanian deadlift",
+          "summary": "A hip hinge with a light load to strengthen the hamstrings and glutes.",
+          "instruction_steps": ["Stand with the feet hip-width apart and hold a dumbbell in each hand in front of the thighs.", "Push the hips back and lower the dumbbells along the legs with a flat back.", "Return to standing by extending the hips and squeezing the glutes."],
+          "coaching_cues": ["Keep a small bend in the knees", "Do not round the back", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-goblet-squat",
+      "exercise_id": "60000000-0000-4000-8000-000000000021",
+      "release_id": "61000000-0000-4000-8000-000000000021",
+      "media_asset_id": "62000000-0000-4000-8000-000000000021",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "quadriceps", "role": "primary"}, {"code": "glutes", "role": "secondary"}],
+      "equipment": [{"code": "dumbbells", "requirement": "required"}],
+      "alternatives": ["bodyweight-squat"],
+      "translations": {
+        "ar": {
+          "name": "سكوات الكأس بالدمبل",
+          "summary": "سكوات بحمل أمامي يساعد على إبقاء الجذع مستقيماً.",
+          "instruction_steps": ["امسك دمبلاً واحداً عمودياً أمام الصدر بكلتا اليدين.", "انزل بالحوض للأسفل حتى يوازي الفخذان الأرض.", "ادفع بالكعبين للعودة إلى الوقوف."],
+          "coaching_cues": ["أبقِ المرفقين داخل الركبتين", "لا تدع الكعبين يرتفعان", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Dumbbell goblet squat",
+          "summary": "A front-loaded squat that helps keep the trunk upright.",
+          "instruction_steps": ["Hold one dumbbell vertically at chest height with both hands.", "Lower the hips until the thighs are parallel to the floor.", "Drive through the heels to return to standing."],
+          "coaching_cues": ["Keep the elbows inside the knees", "Do not let the heels lift", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-shoulder-press",
+      "exercise_id": "60000000-0000-4000-8000-000000000022",
+      "release_id": "61000000-0000-4000-8000-000000000022",
+      "media_asset_id": "62000000-0000-4000-8000-000000000022",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "shoulders", "role": "primary"}, {"code": "triceps", "role": "secondary"}],
+      "equipment": [{"code": "dumbbells", "requirement": "required"}],
+      "alternatives": [],
+      "translations": {
+        "ar": {
+          "name": "ضغط الكتف بالدمبل",
+          "summary": "دفع عمودي فوق الرأس يقوّي الكتفين والذراعين.",
+          "instruction_steps": ["اجلس أو قف مستقيماً وامسك دمبلاً في كل يد بمستوى الكتفين.", "ادفع الدمبلين للأعلى حتى تستقيم الذراعان.", "أنزل ببطء إلى مستوى الكتفين وكرّر."],
+          "coaching_cues": ["لا تقوّس أسفل الظهر", "أبقِ الرسغين فوق المرفقين", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Dumbbell shoulder press",
+          "summary": "A vertical overhead press that strengthens the shoulders and arms.",
+          "instruction_steps": ["Sit or stand tall with a dumbbell in each hand at shoulder height.", "Press the dumbbells overhead until the arms are straight.", "Lower slowly to shoulder height and repeat."],
+          "coaching_cues": ["Do not arch the lower back", "Keep the wrists above the elbows", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-bent-over-row",
+      "exercise_id": "60000000-0000-4000-8000-000000000023",
+      "release_id": "61000000-0000-4000-8000-000000000023",
+      "media_asset_id": "62000000-0000-4000-8000-000000000023",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "back", "role": "primary"}, {"code": "biceps", "role": "secondary"}],
+      "equipment": [{"code": "dumbbells", "requirement": "required"}],
+      "alternatives": ["resistance-band-row"],
+      "translations": {
+        "ar": {
+          "name": "التجديف المنحني بالدمبل",
+          "summary": "سحب أفقي يوازن تمارين الدفع ويقوّي أعلى الظهر.",
+          "instruction_steps": ["قف والقدمان بعرض الحوض وادفع الحوض للخلف حتى يميل الجذع للأمام.", "اسحب الدمبلين نحو أسفل الضلوع مع تقريب لوحي الكتف.", "أنزل الدمبلين ببطء وكرّر."],
+          "coaching_cues": ["أبقِ الرقبة في امتداد الظهر", "لا ترفع الجذع مع كل سحبة", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Dumbbell bent-over row",
+          "summary": "A horizontal pull that balances pressing work and strengthens the upper back.",
+          "instruction_steps": ["Stand with the feet hip-width apart and hinge the hips back until the trunk leans forward.", "Pull the dumbbells toward the lower ribs while drawing the shoulder blades together.", "Lower the dumbbells slowly and repeat."],
+          "coaching_cues": ["Keep the neck in line with the back", "Do not lift the trunk with every pull", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-biceps-curl",
+      "exercise_id": "60000000-0000-4000-8000-000000000024",
+      "release_id": "61000000-0000-4000-8000-000000000024",
+      "media_asset_id": "62000000-0000-4000-8000-000000000024",
+      "difficulty": "beginner",
+      "muscles": [{"code": "biceps", "role": "primary"}],
+      "equipment": [{"code": "dumbbells", "requirement": "required"}],
+      "alternatives": [],
+      "translations": {
+        "ar": {
+          "name": "ثني الذراع بالدمبل",
+          "summary": "تمرين عزل بسيط للعضلة ذات الرأسين.",
+          "instruction_steps": ["قف مستقيماً وامسك دمبلاً في كل يد والكفان للأمام.", "اثنِ المرفقين لرفع الدمبلين نحو الكتفين.", "أنزل ببطء حتى تستقيم الذراعان وكرّر."],
+          "coaching_cues": ["ثبّت المرفقين بجانب الجسم", "لا تتأرجح بالجذع", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Dumbbell biceps curl",
+          "summary": "A simple isolation exercise for the biceps.",
+          "instruction_steps": ["Stand tall with a dumbbell in each hand and the palms facing forward.", "Bend the elbows to lift the dumbbells toward the shoulders.", "Lower slowly until the arms are straight and repeat."],
+          "coaching_cues": ["Keep the elbows pinned to your sides", "Do not swing the trunk", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-triceps-kickback",
+      "exercise_id": "60000000-0000-4000-8000-000000000025",
+      "release_id": "61000000-0000-4000-8000-000000000025",
+      "media_asset_id": "62000000-0000-4000-8000-000000000025",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "triceps", "role": "primary"}, {"code": "shoulders", "role": "secondary"}],
+      "equipment": [{"code": "dumbbells", "requirement": "required"}],
+      "alternatives": [],
+      "translations": {
+        "ar": {
+          "name": "مدّ الذراع الخلفي بالدمبل",
+          "summary": "تمرين عزل للعضلة ثلاثية الرؤوس من وضع الانحناء.",
+          "instruction_steps": ["أمِل الجذع للأمام وثبّت المرفقين قريبين من الجسم.", "مدّ الساعدين للخلف حتى تستقيم الذراعان.", "عد ببطء إلى وضع الثني وكرّر."],
+          "coaching_cues": ["لا تحرّك المرفقين", "استخدم وزناً خفيفاً", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Dumbbell triceps kickback",
+          "summary": "A triceps isolation exercise performed from a hinged position.",
+          "instruction_steps": ["Hinge the trunk forward and pin the elbows close to the body.", "Extend the forearms backward until the arms are straight.", "Return slowly to the bent position and repeat."],
+          "coaching_cues": ["Do not move the elbows", "Use a light weight", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "resistance-band-row",
+      "exercise_id": "60000000-0000-4000-8000-000000000026",
+      "release_id": "61000000-0000-4000-8000-000000000026",
+      "media_asset_id": "62000000-0000-4000-8000-000000000026",
+      "difficulty": "beginner",
+      "muscles": [{"code": "back", "role": "primary"}, {"code": "biceps", "role": "secondary"}],
+      "equipment": [{"code": "resistance_band", "requirement": "required"}],
+      "alternatives": ["dumbbell-bent-over-row"],
+      "translations": {
+        "ar": {
+          "name": "التجديف بمطاط المقاومة",
+          "summary": "سحب أفقي بمطاط مقاومة مناسب للبيت والسفر.",
+          "instruction_steps": ["اجلس أو قف وثبّت المطاط حول نقطة ثابتة بمستوى الصدر.", "اسحب الطرفين نحو الجذع مع تقريب لوحي الكتف.", "عد ببطء إلى وضع البداية وكرّر."],
+          "coaching_cues": ["أبقِ الكتفين بعيدين عن الأذنين", "تحكّم في العودة", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Resistance band row",
+          "summary": "A horizontal pull with a band that suits home and travel training.",
+          "instruction_steps": ["Sit or stand and anchor the band around a fixed point at chest height.", "Pull both ends toward the trunk while drawing the shoulder blades together.", "Return slowly to the start and repeat."],
+          "coaching_cues": ["Keep the shoulders away from the ears", "Control the return", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "resistance-band-lateral-raise",
+      "exercise_id": "60000000-0000-4000-8000-000000000027",
+      "release_id": "61000000-0000-4000-8000-000000000027",
+      "media_asset_id": "62000000-0000-4000-8000-000000000027",
+      "difficulty": "beginner",
+      "muscles": [{"code": "shoulders", "role": "primary"}],
+      "equipment": [{"code": "resistance_band", "requirement": "required"}],
+      "alternatives": [],
+      "translations": {
+        "ar": {
+          "name": "الرفع الجانبي بمطاط المقاومة",
+          "summary": "تمرين عزل لرأس الكتف الجانبي بمقاومة خفيفة.",
+          "instruction_steps": ["قف على منتصف المطاط وامسك طرفيه بجانب الفخذين.", "ارفع الذراعين جانباً حتى مستوى الكتفين.", "أنزل ببطء وكرّر."],
+          "coaching_cues": ["أبقِ انحناءً بسيطاً في المرفقين", "لا ترفع فوق مستوى الكتف", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Resistance band lateral raise",
+          "summary": "An isolation exercise for the side of the shoulder with light resistance.",
+          "instruction_steps": ["Stand on the middle of the band and hold one end in each hand beside the thighs.", "Raise the arms out to the sides up to shoulder height.", "Lower slowly and repeat."],
+          "coaching_cues": ["Keep a small bend in the elbows", "Do not raise above shoulder height", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "kettlebell-swing",
+      "exercise_id": "60000000-0000-4000-8000-000000000028",
+      "release_id": "61000000-0000-4000-8000-000000000028",
+      "media_asset_id": "62000000-0000-4000-8000-000000000028",
+      "difficulty": "advanced",
+      "muscles": [{"code": "glutes", "role": "primary"}, {"code": "hamstrings", "role": "secondary"}, {"code": "back", "role": "secondary"}],
+      "equipment": [{"code": "kettlebell", "requirement": "required"}],
+      "alternatives": ["dumbbell-romanian-deadlift", "glute-bridge"],
+      "translations": {
+        "ar": {
+          "name": "أرجحة الكيتل بل",
+          "summary": "حركة قوة سريعة من الورك تتطلب إتقان الرفعة الرومانية أولاً.",
+          "instruction_steps": ["قف والقدمان أوسع قليلاً من الحوض والكيتل بل أمامك على الأرض.", "ادفع الحوض للخلف وأرجح الكيتل بل بين الفخذين.", "مدّ الورك بقوة لدفع الكيتل بل إلى مستوى الصدر ثم اترك الأرجحة تعود."],
+          "coaching_cues": ["الحركة من الورك لا من الذراعين", "لا ترفع الكيتل بل فوق الرأس", "ازفر بقوة عند مدّ الورك"]
+        },
+        "en": {
+          "name": "Kettlebell swing",
+          "summary": "An explosive hip movement that requires a solid Romanian deadlift first.",
+          "instruction_steps": ["Stand slightly wider than hip-width with the kettlebell on the floor in front of you.", "Hinge the hips back and swing the kettlebell between the thighs.", "Extend the hips sharply to drive the kettlebell to chest height, then let it swing back."],
+          "coaching_cues": ["The movement comes from the hips, not the arms", "Do not swing the kettlebell overhead", "Breathe out sharply as the hips extend"]
+        }
+      }
+    },
+    {
+      "slug": "pull-up",
+      "exercise_id": "60000000-0000-4000-8000-000000000029",
+      "release_id": "61000000-0000-4000-8000-000000000029",
+      "media_asset_id": "62000000-0000-4000-8000-000000000029",
+      "difficulty": "advanced",
+      "muscles": [{"code": "back", "role": "primary"}, {"code": "biceps", "role": "secondary"}],
+      "equipment": [{"code": "pull_up_bar", "requirement": "required"}],
+      "alternatives": ["resistance-band-row", "dumbbell-bent-over-row"],
+      "translations": {
+        "ar": {
+          "name": "العقلة",
+          "summary": "سحب عمودي بوزن الجسم وهو من أصعب تمارين الظهر.",
+          "instruction_steps": ["امسك العقلة بقبضة أوسع من الكتفين والكفان للأمام.", "اسحب جسمك للأعلى حتى يتجاوز الذقن مستوى العقلة.", "أنزل ببطء حتى تستقيم الذراعان."],
+          "coaching_cues": ["ابدأ بمقاومة الهبوط إن لم تكتمل السحبة", "تجنّب الأرجحة", "ازفر مع الجهد وخذ نفساً مع العودة"]
+        },
+        "en": {
+          "name": "Pull-up",
+          "summary": "A bodyweight vertical pull and one of the hardest back exercises.",
+          "instruction_steps": ["Grip the bar wider than the shoulders with the palms facing forward.", "Pull yourself up until the chin passes the bar.", "Lower slowly until the arms are straight."],
+          "coaching_cues": ["Start with slow lowering if you cannot complete a pull", "Avoid swinging", "Breathe out on the effort, in on the return"]
+        }
+      }
+    },
+    {
+      "slug": "jump-rope-basic-bounce",
+      "exercise_id": "60000000-0000-4000-8000-000000000030",
+      "release_id": "61000000-0000-4000-8000-000000000030",
+      "media_asset_id": "62000000-0000-4000-8000-000000000030",
+      "difficulty": "intermediate",
+      "muscles": [{"code": "calves", "role": "primary"}, {"code": "full_body", "role": "secondary"}],
+      "equipment": [{"code": "jump_rope", "requirement": "required"}],
+      "alternatives": ["jumping-jack", "high-knees"],
+      "translations": {
+        "ar": {
+          "name": "نط الحبل الأساسي",
+          "summary": "قفز متكرر بحبل يرفع اللياقة القلبية ويحسّن التناسق.",
+          "instruction_steps": ["قف والقدمان متقاربتان وامسك مقبضي الحبل بجانب الحوض.", "أدر الحبل بالرسغين واقفز قفزة صغيرة فوقه.", "حافظ على إيقاع ثابت للمدة المطلوبة."],
+          "coaching_cues": ["اقفز على ارتفاع منخفض", "أدر الحبل بالرسغين لا بالذراعين", "تأكد من ارتفاع السقف وخلوّ المكان، واقفز على سطح غير قاسٍ؛ القفز مزعج في الشقق"]
+        },
+        "en": {
+          "name": "Jump rope basic bounce",
+          "summary": "Repeated rope jumping that raises cardiovascular fitness and improves coordination.",
+          "instruction_steps": ["Stand with the feet close together and hold the rope handles beside the hips.", "Turn the rope with the wrists and make a small jump over it.", "Keep a steady rhythm for the prescribed time."],
+          "coaching_cues": ["Jump low", "Turn the rope with the wrists, not the arms", "Check the ceiling height and clear space, and jump on a forgiving surface; jumping is loud in apartments"]
+        }
+      }
+    }
+  ]
+}

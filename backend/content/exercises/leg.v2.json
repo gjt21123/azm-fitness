@@ -1,0 +1,4609 @@
+{
+  "format": 2,
+  "shard": "leg",
+  "row": "CNT4f",
+  "id_block": {
+    "from": 6001,
+    "to": 6999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "CNT4f (RFC-0009 §B.1, §D.1): 46 new leg exercises, ex-6001 ... ex-6046: 5 warm-ups, 10 stretches, 31 training moves; 21 beginner, 18 intermediate and 7 advanced; 42 equipment-free. AZM wrote every name, step, cue, breathing cue, mistake and alias; nothing is copied from the design reference or any other app. AI-drafted; unapproved until the coach (and the physiotherapist where flagged) sign (§E).",
+  "notes": [
+    "Includes the CONTENT_PLAN_V2 §3.2 leg slugs (chair-squat, sumo-squat, split-squat, hip-hinge-drill, single-leg-rdl, lateral-lunge, bulgarian-split-squat, jump-squat) and the leg cool-down stretches (standing-quad-stretch, supine-hamstring-stretch, wall-calf-stretch). Other rows must not author these slugs.",
+    "Glute, hip-flexor and whole-body moves (leg-swings, kneeling-hip-flexor-stretch, figure-four-glute-stretch, low-impact-skater, clamshell and the like) are left to CNT4g.",
+    "Every high-impact entry (jump-squat, jump-lunge) has a quiet, no-jump swap in this shard and a non-high regression in core-1-1.",
+    "Household fixtures only for the equipment-free entries: wall, stair, sofa, doorframe, book, towel, cushion and water bottles."
+  ],
+  "entries": [
+    {
+      "slug": "ankle-circles",
+      "media_key": "ex-6001",
+      "exercise_id": "60000000-0000-4000-8000-000000006001",
+      "release_id": "61000000-0000-4000-8000-000000006001",
+      "media_asset_id": "62000000-0000-4000-8000-000000006001",
+      "area": "leg",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "calves",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "heel-toe-rock"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دوائر الكاحل",
+          "summary": "إحماء لطيف يحرّك مفصل الكاحل في كل الاتجاهات قبل تمارين الوقوف والقفز.",
+          "instruction_steps": [
+            "الوقوف بجانب حائط ووضع اليد عليه للتوازن.",
+            "رفع قدم واحدة قليلاً عن الأرض مع إبقاء الركبة مرتخية.",
+            "رسم دوائر بطيئة بأصابع القدم في اتجاه ثم في الاتجاه المعاكس.",
+            "إعادة القدم إلى الأرض وتكرار الدوائر بالقدم الأخرى، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الحركة من الكاحل لا من الركبة",
+            "الدائرة واسعة وبطيئة"
+          ],
+          "breathing_cue": "تنفّس هادئ ومنتظم طوال الدوائر دون حبس النفس.",
+          "common_mistakes": [
+            "تحريك الساق كلها بدل الكاحل",
+            "الإسراع حتى تصغر الدائرة"
+          ],
+          "search_aliases": [
+            "تدوير الكاحل",
+            "إحماء الكاحل"
+          ]
+        },
+        "en": {
+          "name": "Ankle circles",
+          "summary": "A gentle warm-up that moves the ankle through every direction before standing and jumping work.",
+          "instruction_steps": [
+            "Stand beside a wall with one hand on it for balance.",
+            "Lift one foot slightly off the floor and keep the knee soft.",
+            "Draw slow circles with the toes in one direction, then the other.",
+            "Put the foot down and repeat with the other foot; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Move from the ankle, not the knee",
+            "Make the circle wide and slow"
+          ],
+          "breathing_cue": "Breathe calmly and evenly through the circles without holding your breath.",
+          "common_mistakes": [
+            "Swinging the whole leg instead of the ankle",
+            "Rushing until the circle shrinks"
+          ],
+          "search_aliases": [
+            "ankle rotations"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "heel-toe-rock",
+      "media_key": "ex-6002",
+      "exercise_id": "60000000-0000-4000-8000-000000006002",
+      "release_id": "61000000-0000-4000-8000-000000006002",
+      "media_asset_id": "62000000-0000-4000-8000-000000006002",
+      "area": "leg",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "calves",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "ankle-circles"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "التأرجح بين الكعب والأصابع",
+          "summary": "إحماء يوقظ السمانة ومقدّمة الساق بنقل الوزن بين الكعبين وأطراف الأصابع.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والذراعان مرتخيتان أو على حائط.",
+            "نقل الوزن إلى أطراف الأصابع برفع الكعبين ببطء.",
+            "النزول ثم نقل الوزن إلى الكعبين برفع أصابع القدمين عن الأرض."
+          ],
+          "coaching_cues": [
+            "الجسم مستقيم كلوح خشب",
+            "إيقاع ثابت دون ارتداد"
+          ],
+          "breathing_cue": "شهيق مع الصعود إلى الأصابع، وزفير مع الرجوع إلى الكعبين.",
+          "common_mistakes": [
+            "ثني الوركين للحفاظ على التوازن",
+            "السقوط السريع على الكعبين"
+          ],
+          "search_aliases": [
+            "هز الكعب",
+            "روك القدم"
+          ]
+        },
+        "en": {
+          "name": "Heel-toe rock",
+          "summary": "A warm-up that wakes up the calves and shins by shifting weight between the heels and the balls of the feet.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the arms relaxed or on a wall.",
+            "Shift onto the balls of the feet by lifting the heels slowly.",
+            "Come down, then rock back onto the heels by lifting the toes off the floor."
+          ],
+          "coaching_cues": [
+            "Keep the body straight like a plank of wood",
+            "Keep a steady rhythm without bouncing"
+          ],
+          "breathing_cue": "Breathe in as you rise onto the toes and out as you rock back onto the heels.",
+          "common_mistakes": [
+            "Bending at the hips to stay balanced",
+            "Dropping hard onto the heels"
+          ],
+          "search_aliases": [
+            "toe heel rocks"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "straight-leg-kick",
+      "media_key": "ex-6003",
+      "exercise_id": "60000000-0000-4000-8000-000000006003",
+      "release_id": "61000000-0000-4000-8000-000000006003",
+      "media_asset_id": "62000000-0000-4000-8000-000000006003",
+      "area": "leg",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "heel-flick-march"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ركلة الساق المستقيمة بالتناوب",
+          "summary": "إحماء ديناميكي يمدّ الفخذ الخلفي برفع ساق مستقيمة إلى الأمام بالتناوب.",
+          "instruction_steps": [
+            "الوقوف باستقامة ومدّ الذراعين أمام الجسم على مستوى الكتفين.",
+            "رفع ساق مستقيمة إلى الأمام نحو اليد المقابلة إلى ارتفاع مريح.",
+            "إنزال الساق بتحكّم والتبديل إلى الساق الأخرى.",
+            "زيادة الارتفاع تدريجياً مع كل تكرار دون أرجحة عنيفة."
+          ],
+          "coaching_cues": [
+            "الظهر مستقيم والصدر مرفوع",
+            "الارتفاع يأتي من مرونة الفخذ لا من الاندفاع"
+          ],
+          "breathing_cue": "زفير مع رفع الساق، وشهيق مع إنزالها.",
+          "common_mistakes": [
+            "تقويس الظهر لرفع الساق أعلى",
+            "ثني ركبة الساق الواقفة كثيراً",
+            "ركل الساق بقوة وسرعة"
+          ],
+          "search_aliases": [
+            "ركلة فرانكنشتاين",
+            "ركلات مستقيمة"
+          ]
+        },
+        "en": {
+          "name": "Straight-leg kick",
+          "summary": "A dynamic warm-up that opens the hamstrings by lifting a straight leg forward, alternating sides.",
+          "instruction_steps": [
+            "Stand tall with the arms reaching forward at shoulder height.",
+            "Lift one straight leg forward toward the opposite hand to a comfortable height.",
+            "Lower the leg with control and switch to the other leg.",
+            "Let the height build a little each repetition without swinging hard."
+          ],
+          "coaching_cues": [
+            "Keep the back straight and the chest lifted",
+            "Let height come from flexibility, not momentum"
+          ],
+          "breathing_cue": "Breathe out as the leg lifts and in as it lowers.",
+          "common_mistakes": [
+            "Rounding the back to kick higher",
+            "Bending the standing knee a lot",
+            "Kicking fast and hard"
+          ],
+          "search_aliases": [
+            "frankenstein walk",
+            "toy soldier"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "squat-to-stand",
+      "media_key": "ex-6004",
+      "exercise_id": "60000000-0000-4000-8000-000000006004",
+      "release_id": "61000000-0000-4000-8000-000000006004",
+      "media_asset_id": "62000000-0000-4000-8000-000000006004",
+      "area": "leg",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "sumo-squat"
+        ],
+        "similar": [
+          "hip-hinge-drill"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load at the bottom of the squat: physio checks the depth advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "من القرفصاء إلى الوقوف",
+          "summary": "إحماء يفتح الوركين والفخذ الخلفي بالانتقال من انحناء أمامي إلى قرفصاء عميقة ثم الوقوف.",
+          "instruction_steps": [
+            "الوقوف والقدمان أوسع قليلاً من الوركين والانحناء للإمساك بأصابع القدمين أو الساقين.",
+            "ثني الركبتين والنزول إلى قرفصاء مع دفع الركبتين للخارج بالمرفقين.",
+            "رفع الصدر ورفع ذراع ثم الأخرى نحو السقف.",
+            "مدّ الركبتين مع بقاء اليدين على القدمين ثم الوقوف ببطء."
+          ],
+          "coaching_cues": [
+            "الكعبان على الأرض في القرفصاء",
+            "العمق بقدر الراحة فقط"
+          ],
+          "breathing_cue": "زفير مع النزول إلى القرفصاء، وشهيق مع رفع الذراعين.",
+          "common_mistakes": [
+            "رفع الكعبين في أسفل الحركة",
+            "إجبار الركبتين على مدى مؤلم"
+          ],
+          "search_aliases": [
+            "سكوات تو ستاند",
+            "فتح الورك"
+          ]
+        },
+        "en": {
+          "name": "Squat to stand",
+          "summary": "A warm-up that opens the hips and hamstrings by moving from a forward fold into a deep squat and back up.",
+          "instruction_steps": [
+            "Stand with the feet a little wider than the hips and fold forward to hold the toes or shins.",
+            "Bend the knees into a squat, using the elbows to press the knees out.",
+            "Lift the chest and raise one arm, then the other, toward the ceiling.",
+            "Straighten the knees with the hands still on the feet, then roll up slowly."
+          ],
+          "coaching_cues": [
+            "Keep the heels down in the squat",
+            "Go only as deep as feels comfortable"
+          ],
+          "breathing_cue": "Breathe out as you sink into the squat and in as the arms lift.",
+          "common_mistakes": [
+            "Lifting the heels at the bottom",
+            "Forcing the knees into a painful range"
+          ],
+          "search_aliases": [
+            "squat stand"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "heel-flick-march",
+      "media_key": "ex-6005",
+      "exercise_id": "60000000-0000-4000-8000-000000006005",
+      "release_id": "61000000-0000-4000-8000-000000006005",
+      "media_asset_id": "62000000-0000-4000-8000-000000006005",
+      "area": "leg",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "low",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "straight-leg-kick"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "المشي مع ثني الكعب للخلف",
+          "summary": "إحماء هادئ يرفع الحرارة بالمشي في المكان مع تقريب الكعب من الأرداف دون قفز.",
+          "instruction_steps": [
+            "الوقوف باستقامة واليدان على الخصر أو خلف الظهر.",
+            "المشي في المكان مع ثني الركبة ورفع الكعب نحو الأرداف.",
+            "التبديل بين الساقين بإيقاع متصل وزيادة السرعة قليلاً مع الوقت."
+          ],
+          "coaching_cues": [
+            "قدم واحدة على الأرض دائماً",
+            "الركبتان متجهتان نحو الأرض"
+          ],
+          "breathing_cue": "تنفّس إيقاعي مع الخطوات، شهيق لخطوتين وزفير لخطوتين.",
+          "common_mistakes": [
+            "القفز بدل المشي",
+            "دفع الركبة إلى الأمام بدل ثنيها"
+          ],
+          "search_aliases": [
+            "بت كيك",
+            "ركل الأرداف مشياً"
+          ]
+        },
+        "en": {
+          "name": "Heel-flick march",
+          "summary": "A quiet warm-up that raises the temperature by marching in place and bringing each heel toward the glutes, no jumping.",
+          "instruction_steps": [
+            "Stand tall with the hands on the hips or behind the back.",
+            "March in place, bending the knee to bring the heel toward the glutes.",
+            "Alternate legs in a steady rhythm and speed up a little over time."
+          ],
+          "coaching_cues": [
+            "Keep one foot on the floor at all times",
+            "Point the knees at the floor"
+          ],
+          "breathing_cue": "Breathe in rhythm with the steps: in for two steps, out for two.",
+          "common_mistakes": [
+            "Jumping instead of marching",
+            "Driving the knee forward instead of bending it"
+          ],
+          "search_aliases": [
+            "butt kicks",
+            "low-impact butt kicks"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-quad-stretch",
+      "media_key": "ex-6006",
+      "exercise_id": "60000000-0000-4000-8000-000000006006",
+      "release_id": "61000000-0000-4000-8000-000000006006",
+      "media_asset_id": "62000000-0000-4000-8000-000000006006",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "side-lying-quad-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الفخذ الأمامي واقفاً",
+          "summary": "إطالة ثابتة لمقدّمة الفخذ بعد تمارين السكوات والطعنات، مع حائط للتوازن.",
+          "instruction_steps": [
+            "الوقوف بجانب حائط ووضع اليد القريبة عليه.",
+            "ثني الركبة البعيدة والإمساك بالقدم أو الكاحل خلف الجسم.",
+            "تقريب الكعب من الأرداف مع بقاء الركبتين متجاورتين وشدّ الأرداف قليلاً.",
+            "الثبات ثم إنزال القدم ببطء وتكرار الإطالة لكل ساق."
+          ],
+          "coaching_cues": [
+            "الركبة تشير إلى الأرض",
+            "الحوض مائل قليلاً للأمام دون تقوّس الظهر"
+          ],
+          "breathing_cue": "شهيق عميق من الأنف، وزفير طويل يسمح للفخذ بالارتخاء أكثر.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر",
+            "إبعاد الركبة إلى الأمام أو للجانب"
+          ],
+          "search_aliases": [
+            "ستريتش كواد",
+            "إطالة الفخذ"
+          ]
+        },
+        "en": {
+          "name": "Standing quad stretch",
+          "summary": "A static stretch for the front of the thigh after squats and lunges, using a wall for balance.",
+          "instruction_steps": [
+            "Stand beside a wall with the near hand on it.",
+            "Bend the far knee and hold the foot or ankle behind you.",
+            "Draw the heel toward the glutes with the knees side by side and the glutes lightly squeezed.",
+            "Hold, lower the foot slowly and repeat the stretch per leg."
+          ],
+          "coaching_cues": [
+            "Point the knee at the floor",
+            "Tuck the pelvis slightly without arching the back"
+          ],
+          "breathing_cue": "Breathe in through the nose and take a long breath out to let the thigh relax further.",
+          "common_mistakes": [
+            "Arching the lower back",
+            "Letting the knee drift forward or out to the side"
+          ],
+          "search_aliases": [
+            "quad stretch",
+            "standing thigh stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-lying-quad-stretch",
+      "media_key": "ex-6007",
+      "exercise_id": "60000000-0000-4000-8000-000000006007",
+      "release_id": "61000000-0000-4000-8000-000000006007",
+      "media_asset_id": "62000000-0000-4000-8000-000000006007",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-quad-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الفخذ الأمامي على الجنب",
+          "summary": "إطالة لمقدّمة الفخذ مستلقياً على الجنب لمن يصعب عليه التوازن واقفاً.",
+          "instruction_steps": [
+            "الاستلقاء على الجنب مع إسناد الرأس على الذراع السفلية.",
+            "ثني الركبة العلوية والإمساك بالكاحل أو بطرف السروال باليد العلوية.",
+            "سحب الكعب نحو الأرداف بلطف ودفع الورك إلى الأمام قليلاً.",
+            "الثبات ثم الانقلاب إلى الجنب الآخر، والوقت لكل ساق."
+          ],
+          "coaching_cues": [
+            "الركبتان على خط واحد",
+            "السحب لطيف دون ألم في الركبة"
+          ],
+          "breathing_cue": "زفير بطيء مع كل دفعة صغيرة للورك إلى الأمام.",
+          "common_mistakes": [
+            "رفع الركبة العلوية نحو السقف",
+            "تقويس الظهر بدل دفع الورك"
+          ],
+          "search_aliases": [
+            "إطالة الكواد على الجنب"
+          ]
+        },
+        "en": {
+          "name": "Side-lying quad stretch",
+          "summary": "A front-thigh stretch lying on your side, for anyone who finds standing balance hard.",
+          "instruction_steps": [
+            "Lie on your side with the head resting on the lower arm.",
+            "Bend the top knee and hold the ankle, or the hem of your trousers, with the top hand.",
+            "Ease the heel toward the glutes and press the hip a little forward.",
+            "Hold, then roll to the other side; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the knees in line",
+            "Pull gently with no pain in the knee"
+          ],
+          "breathing_cue": "Breathe out slowly with each small press of the hip forward.",
+          "common_mistakes": [
+            "Lifting the top knee toward the ceiling",
+            "Arching the back instead of pressing the hip"
+          ],
+          "search_aliases": [
+            "lying quad stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "supine-hamstring-stretch",
+      "media_key": "ex-6008",
+      "exercise_id": "60000000-0000-4000-8000-000000006008",
+      "release_id": "61000000-0000-4000-8000-000000006008",
+      "media_asset_id": "62000000-0000-4000-8000-000000006008",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-hamstring-stretch",
+          "seated-forward-fold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الفخذ الخلفي مستلقياً",
+          "summary": "إطالة آمنة للفخذ الخلفي مستلقياً على الظهر بمنشفة حول القدم، دون ضغط على أسفل الظهر.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر وثني الركبتين والقدمان على الأرض.",
+            "لفّ منشفة حول باطن قدم واحدة ورفع الساق نحو السقف.",
+            "مدّ الركبة قدر الراحة وسحب المنشفة بلطف حتى الإحساس بشدّ خلف الفخذ.",
+            "الثبات ثم إنزال الساق والتبديل، والوقت لكل ساق."
+          ],
+          "coaching_cues": [
+            "الحوض وأسفل الظهر على الأرض",
+            "الكتفان مرتخيان والرقبة على الأرض"
+          ],
+          "breathing_cue": "شهيق في البطن، ومع كل زفير يرتخي الفخذ قليلاً.",
+          "common_mistakes": [
+            "سحب المنشفة بقوة حتى يرتفع الحوض",
+            "قفل الركبة بعنف"
+          ],
+          "search_aliases": [
+            "ستريتش هامسترنج",
+            "إطالة بالمنشفة"
+          ]
+        },
+        "en": {
+          "name": "Supine hamstring stretch",
+          "summary": "A safe hamstring stretch lying on your back with a towel around the foot, without loading the lower back.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the feet on the floor.",
+            "Loop a towel around the sole of one foot and raise the leg toward the ceiling.",
+            "Straighten the knee as far as is comfortable and ease the towel until you feel the back of the thigh.",
+            "Hold, lower the leg and switch; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the pelvis and lower back on the floor",
+            "Relax the shoulders and keep the head down"
+          ],
+          "breathing_cue": "Breathe into the belly and let the thigh soften a little with each breath out.",
+          "common_mistakes": [
+            "Pulling so hard the pelvis lifts",
+            "Locking the knee forcefully"
+          ],
+          "search_aliases": [
+            "towel hamstring stretch",
+            "lying hamstring stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-hamstring-stretch",
+      "media_key": "ex-6009",
+      "exercise_id": "60000000-0000-4000-8000-000000006009",
+      "release_id": "61000000-0000-4000-8000-000000006009",
+      "media_asset_id": "62000000-0000-4000-8000-000000006009",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "supine-hamstring-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الفخذ الخلفي على درجة",
+          "summary": "إطالة واقفة للفخذ الخلفي بوضع الكعب على درجة سلّم منخفضة والميل من الوركين.",
+          "instruction_steps": [
+            "الوقوف أمام درجة سلّم منخفضة ووضع كعب قدم واحدة عليها والأصابع للأعلى.",
+            "إبقاء الظهر مستقيماً ووضع اليدين على الوركين.",
+            "الميل إلى الأمام من الوركين حتى الإحساس بشدّ خلف الفخذ الممدودة.",
+            "الثبات ثم العودة إلى الوقوف والتبديل، والوقت لكل ساق."
+          ],
+          "coaching_cues": [
+            "الصدر يتقدّم والظهر لا ينحني",
+            "ركبة الساق الواقفة مرتخية قليلاً"
+          ],
+          "breathing_cue": "زفير طويل مع الميل، وشهيق هادئ أثناء الثبات.",
+          "common_mistakes": [
+            "تقويس الظهر للوصول إلى القدم",
+            "درجة عالية تشدّ أكثر من اللازم"
+          ],
+          "search_aliases": [
+            "إطالة الهامسترنج واقفاً"
+          ]
+        },
+        "en": {
+          "name": "Step hamstring stretch",
+          "summary": "A standing hamstring stretch with the heel on a low stair, hinging from the hips.",
+          "instruction_steps": [
+            "Stand facing a low stair with one heel on it and the toes pointing up.",
+            "Keep the back straight and place the hands on the hips.",
+            "Hinge forward from the hips until you feel the back of the straight leg.",
+            "Hold, stand back up and switch; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Lead with the chest without rounding the back",
+            "Keep the standing knee slightly soft"
+          ],
+          "breathing_cue": "Take a long breath out as you hinge and breathe calmly through the hold.",
+          "common_mistakes": [
+            "Rounding the back to reach the foot",
+            "Using a step so high it overstretches"
+          ],
+          "search_aliases": [
+            "standing hamstring stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-forward-fold",
+      "media_key": "ex-6010",
+      "exercise_id": "60000000-0000-4000-8000-000000006010",
+      "release_id": "61000000-0000-4000-8000-000000006010",
+      "media_asset_id": "62000000-0000-4000-8000-000000006010",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "supine-hamstring-stretch",
+          "wide-leg-forward-fold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "الانحناء الأمامي جلوساً",
+          "summary": "إطالة للفخذين الخلفيين معاً جلوساً والساقان ممدودتان، مع ثني الركبتين إن لزم.",
+          "instruction_steps": [
+            "الجلوس على الأرض والساقان ممدودتان إلى الأمام، مع ثني الركبتين قليلاً إن شدّ الظهر.",
+            "الجلوس باستقامة وإطالة العمود الفقري برفع الصدر.",
+            "الميل إلى الأمام من الوركين ومدّ اليدين نحو الساقين أو القدمين.",
+            "الثبات مع إرخاء الكتفين ثم العودة ببطء إلى الجلوس."
+          ],
+          "coaching_cues": [
+            "الحركة من الوركين قبل الظهر",
+            "اليدان تصلان حيث تصلان دون شدّ"
+          ],
+          "breathing_cue": "شهيق لإطالة الظهر، وزفير للميل قليلاً إلى الأمام.",
+          "common_mistakes": [
+            "شدّ الجسم إلى الأمام بارتداد",
+            "قفل الركبتين مع ألم خلفهما"
+          ],
+          "search_aliases": [
+            "لمس أصابع القدم جلوساً"
+          ]
+        },
+        "en": {
+          "name": "Seated forward fold",
+          "summary": "A stretch for both hamstrings, seated with the legs straight out and the knees bent a little if needed.",
+          "instruction_steps": [
+            "Sit on the floor with the legs out in front, bending the knees slightly if the back pulls.",
+            "Sit tall and lengthen the spine by lifting the chest.",
+            "Hinge forward from the hips and reach the hands toward the shins or feet.",
+            "Hold with the shoulders relaxed, then roll back up slowly."
+          ],
+          "coaching_cues": [
+            "Move from the hips before the back",
+            "Rest the hands wherever they reach, without straining"
+          ],
+          "breathing_cue": "Breathe in to lengthen the back and out to fold a little further.",
+          "common_mistakes": [
+            "Bouncing forward",
+            "Locking the knees with pain behind them"
+          ],
+          "search_aliases": [
+            "seated toe touch",
+            "seated hamstring stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-calf-stretch",
+      "media_key": "ex-6011",
+      "exercise_id": "60000000-0000-4000-8000-000000006011",
+      "release_id": "61000000-0000-4000-8000-000000006011",
+      "media_asset_id": "62000000-0000-4000-8000-000000006011",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "calves",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "bent-knee-calf-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة السمانة على الحائط",
+          "summary": "إطالة ثابتة لعضلة السمانة بالضغط على حائط والساق الخلفية ممدودة.",
+          "instruction_steps": [
+            "الوقوف مقابل حائط ووضع الكفّين عليه على مستوى الكتفين.",
+            "إرجاع قدم خطوة كبيرة إلى الخلف والكعب على الأرض والأصابع إلى الأمام.",
+            "ثني الركبة الأمامية والميل نحو الحائط مع بقاء الساق الخلفية ممدودة.",
+            "الثبات ثم التبديل، والوقت لكل ساق."
+          ],
+          "coaching_cues": [
+            "الكعب الخلفي ملتصق بالأرض",
+            "الجسم خط واحد من الرأس إلى الكعب الخلفي"
+          ],
+          "breathing_cue": "زفير هادئ مع الميل نحو الحائط، وتنفّس منتظم أثناء الثبات.",
+          "common_mistakes": [
+            "رفع الكعب الخلفي عن الأرض",
+            "توجيه القدم الخلفية إلى الخارج"
+          ],
+          "search_aliases": [
+            "ستريتش السمانة",
+            "إطالة بطة الساق"
+          ]
+        },
+        "en": {
+          "name": "Wall calf stretch",
+          "summary": "A static calf stretch, leaning into a wall with the back leg straight.",
+          "instruction_steps": [
+            "Stand facing a wall with the palms on it at shoulder height.",
+            "Step one foot well back with the heel down and the toes pointing forward.",
+            "Bend the front knee and lean toward the wall, keeping the back leg straight.",
+            "Hold, then switch; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the back heel glued to the floor",
+            "Make one line from the head to the back heel"
+          ],
+          "breathing_cue": "Breathe out softly as you lean in and keep breathing evenly through the hold.",
+          "common_mistakes": [
+            "Lifting the back heel",
+            "Turning the back foot out"
+          ],
+          "search_aliases": [
+            "calf stretch",
+            "gastrocnemius stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bent-knee-calf-stretch",
+      "media_key": "ex-6012",
+      "exercise_id": "60000000-0000-4000-8000-000000006012",
+      "release_id": "61000000-0000-4000-8000-000000006012",
+      "media_asset_id": "62000000-0000-4000-8000-000000006012",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "calves",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wall-calf-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة السمانة بركبة مثنية",
+          "summary": "إطالة للجزء السفلي من السمانة قرب الكاحل، بثني الركبة الخلفية بدل مدّها.",
+          "instruction_steps": [
+            "الوقوف مقابل حائط واليدان عليه، وإرجاع قدم نصف خطوة إلى الخلف.",
+            "إبقاء الكعبين على الأرض وثني الركبتين معاً.",
+            "إنزال الوركين قليلاً حتى الإحساس بشدّ منخفض قرب كاحل الساق الخلفية.",
+            "الثبات ثم التبديل، والوقت لكل ساق."
+          ],
+          "coaching_cues": [
+            "الشدّ قرب الكاحل لا في أعلى السمانة",
+            "الوزن موزّع على القدمين"
+          ],
+          "breathing_cue": "شهيق عميق ثم زفير طويل يرخي الكاحل.",
+          "common_mistakes": [
+            "رفع الكعب الخلفي",
+            "إرجاع القدم بعيداً حتى تستقيم الركبة"
+          ],
+          "search_aliases": [
+            "إطالة السوليوس"
+          ]
+        },
+        "en": {
+          "name": "Bent-knee calf stretch",
+          "summary": "A stretch for the lower calf near the ankle, made by bending the back knee instead of straightening it.",
+          "instruction_steps": [
+            "Stand facing a wall with the hands on it and step one foot half a step back.",
+            "Keep both heels down and bend both knees.",
+            "Sink the hips a little until you feel a low stretch near the back ankle.",
+            "Hold, then switch; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Feel it near the ankle, not high in the calf",
+            "Share the weight between both feet"
+          ],
+          "breathing_cue": "Take a deep breath in, then a long breath out to relax the ankle.",
+          "common_mistakes": [
+            "Lifting the back heel",
+            "Stepping so far back that the knee straightens"
+          ],
+          "search_aliases": [
+            "soleus stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "butterfly-stretch",
+      "media_key": "ex-6013",
+      "exercise_id": "60000000-0000-4000-8000-000000006013",
+      "release_id": "61000000-0000-4000-8000-000000006013",
+      "media_asset_id": "62000000-0000-4000-8000-000000006013",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wide-leg-forward-fold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الفراشة",
+          "summary": "إطالة للفخذ الداخلي جلوساً وباطنا القدمين متلاصقان والركبتان إلى الجانبين.",
+          "instruction_steps": [
+            "الجلوس على الأرض وضمّ باطني القدمين معاً والركبتان تسقطان إلى الجانبين.",
+            "الإمساك بالقدمين أو الكاحلين وتقريب الكعبين من الجسم بقدر الراحة.",
+            "الجلوس باستقامة وترك الركبتين تنخفضان بوزنهما دون ضغط.",
+            "الثبات مع إمكانية الميل قليلاً إلى الأمام بظهر مستقيم."
+          ],
+          "coaching_cues": [
+            "الظهر طويل والكتفان مرتخيان",
+            "الركبتان تنخفضان وحدهما"
+          ],
+          "breathing_cue": "مع كل زفير تنخفض الركبتان قليلاً نحو الأرض.",
+          "common_mistakes": [
+            "الضغط على الركبتين باليدين",
+            "تقويس الظهر للميل أكثر"
+          ],
+          "search_aliases": [
+            "بترفلاي ستريتش",
+            "الفراشة"
+          ]
+        },
+        "en": {
+          "name": "Butterfly stretch",
+          "summary": "An inner-thigh stretch, seated with the soles together and the knees falling out to the sides.",
+          "instruction_steps": [
+            "Sit on the floor with the soles of the feet together and the knees falling out to the sides.",
+            "Hold the feet or ankles and bring the heels as close to you as is comfortable.",
+            "Sit tall and let the knees lower under their own weight, without pushing.",
+            "Hold, leaning forward a little with a straight back if you like."
+          ],
+          "coaching_cues": [
+            "Keep the back long and the shoulders relaxed",
+            "Let the knees drop on their own"
+          ],
+          "breathing_cue": "Let the knees sink a little toward the floor with each breath out.",
+          "common_mistakes": [
+            "Pushing the knees down with the hands",
+            "Rounding the back to fold further"
+          ],
+          "search_aliases": [
+            "bound angle stretch",
+            "seated groin stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wide-leg-forward-fold",
+      "media_key": "ex-6014",
+      "exercise_id": "60000000-0000-4000-8000-000000006014",
+      "release_id": "61000000-0000-4000-8000-000000006014",
+      "media_asset_id": "62000000-0000-4000-8000-000000006014",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "butterfly-stretch",
+          "seated-forward-fold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "الانحناء الأمامي بساقين متباعدتين",
+          "summary": "إطالة واقفة للفخذ الداخلي والخلفي معاً بفتح القدمين واسعاً والميل من الوركين.",
+          "instruction_steps": [
+            "الوقوف والقدمان متباعدتان مسافة واسعة والأصابع إلى الأمام.",
+            "وضع اليدين على الوركين وإطالة الظهر.",
+            "الميل من الوركين إلى الأمام وإنزال اليدين إلى الأرض أو إلى كرسي أمامك.",
+            "الثبات ثم وضع اليدين على الفخذين والعودة إلى الوقوف ببطء."
+          ],
+          "coaching_cues": [
+            "الوزن فوق القدمين لا على الكعبين",
+            "الرأس يتدلّى بارتخاء"
+          ],
+          "breathing_cue": "زفير مع النزول، وتنفّس بطيء في الأسفل، وشهيق مع الصعود.",
+          "common_mistakes": [
+            "فتح القدمين أكثر من الراحة",
+            "الصعود بسرعة مع دوار"
+          ],
+          "search_aliases": [
+            "إطالة الفخذ الداخلي واقفاً"
+          ]
+        },
+        "en": {
+          "name": "Wide-leg forward fold",
+          "summary": "A standing stretch for the inner and back thighs together, with the feet wide and a hinge from the hips.",
+          "instruction_steps": [
+            "Stand with the feet wide apart and the toes pointing forward.",
+            "Place the hands on the hips and lengthen the back.",
+            "Hinge forward from the hips and lower the hands to the floor or to a chair in front of you.",
+            "Hold, then bring the hands to the thighs and rise slowly."
+          ],
+          "coaching_cues": [
+            "Keep the weight over the feet, not the heels",
+            "Let the head hang loosely"
+          ],
+          "breathing_cue": "Breathe out on the way down, slowly at the bottom, and in on the way up.",
+          "common_mistakes": [
+            "Spreading the feet wider than is comfortable",
+            "Standing up quickly and feeling dizzy"
+          ],
+          "search_aliases": [
+            "straddle fold",
+            "wide stance stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "frog-stretch",
+      "media_key": "ex-6015",
+      "exercise_id": "60000000-0000-4000-8000-000000006015",
+      "release_id": "61000000-0000-4000-8000-000000006015",
+      "media_asset_id": "62000000-0000-4000-8000-000000006015",
+      "area": "leg",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "butterfly-stretch"
+        ],
+        "progression": [],
+        "similar": [
+          "wide-leg-forward-fold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee and hip load on all fours with wide knees: physio checks the width and padding advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الضفدع",
+          "summary": "إطالة عميقة للفخذ الداخلي على أربع والركبتان متباعدتان، مع وسادة تحت الركبتين.",
+          "instruction_steps": [
+            "البدء على أربع على سطح ليّن ووضع وسادة أو منشفة مطوية تحت الركبتين.",
+            "إبعاد الركبتين عن بعضهما ببطء مع بقاء الكاحلين على خط الركبتين.",
+            "النزول على الساعدين ودفع الوركين إلى الخلف قليلاً حتى الإحساس بشدّ داخل الفخذين.",
+            "الثبات ثم تقريب الركبتين معاً بلطف قبل الخروج من الوضعية."
+          ],
+          "coaching_cues": [
+            "المدى يتّسع ببطء لا بالقوة",
+            "الظهر محايد دون تقوّس"
+          ],
+          "breathing_cue": "تنفّس بطيء وعميق، ومع الزفير ترتخي الوركان أكثر.",
+          "common_mistakes": [
+            "فتح الركبتين بسرعة وبعيداً",
+            "الركبتان على أرض صلبة دون وسادة"
+          ],
+          "search_aliases": [
+            "فروج ستريتش",
+            "الضفدع"
+          ]
+        },
+        "en": {
+          "name": "Frog stretch",
+          "summary": "A deep inner-thigh stretch on all fours with the knees wide, with padding under the knees.",
+          "instruction_steps": [
+            "Start on all fours on a soft surface with a cushion or folded towel under the knees.",
+            "Slide the knees apart slowly, keeping the ankles in line with the knees.",
+            "Lower onto the forearms and ease the hips back a little until you feel the inner thighs.",
+            "Hold, then bring the knees together gently before coming out of the position."
+          ],
+          "coaching_cues": [
+            "Widen slowly, never by force",
+            "Keep the back neutral, not arched"
+          ],
+          "breathing_cue": "Breathe slowly and deeply and let the hips soften on each breath out.",
+          "common_mistakes": [
+            "Sliding the knees wide quickly",
+            "Kneeling on a hard floor without padding"
+          ],
+          "search_aliases": [
+            "frog pose",
+            "adductor rock stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chair-squat",
+      "media_key": "ex-6016",
+      "exercise_id": "60000000-0000-4000-8000-000000006016",
+      "release_id": "61000000-0000-4000-8000-000000006016",
+      "media_asset_id": "62000000-0000-4000-8000-000000006016",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "bodyweight-squat"
+        ],
+        "similar": [
+          "wall-sit"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load: physio checks the seat height advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات إلى الكرسي",
+          "summary": "سكوات للمبتدئ يجلس فيه الجسم برفق على كرسي ثابت ثم يقف، فيتعلّم العمق الآمن.",
+          "instruction_steps": [
+            "الوقوف أمام كرسي ثابت مسنود إلى الحائط والقدمان بعرض الوركين.",
+            "دفع الوركين إلى الخلف وثني الركبتين للنزول ببطء حتى تلامس الأرداف المقعد.",
+            "لمس المقعد بخفة دون الارتماء عليه والصدر مرفوع.",
+            "الدفع بالقدمين كاملتين للوقوف وشدّ الأرداف في الأعلى."
+          ],
+          "coaching_cues": [
+            "الركبتان تتبعان أصابع القدمين",
+            "لمسة خفيفة على المقعد لا جلوس كامل"
+          ],
+          "breathing_cue": "شهيق مع النزول نحو الكرسي، وزفير مع الدفع للوقوف.",
+          "common_mistakes": [
+            "الارتماء على الكرسي",
+            "دخول الركبتين إلى الداخل عند الوقوف",
+            "التأرجح إلى الأمام للوقوف"
+          ],
+          "search_aliases": [
+            "سكوات الكرسي",
+            "بوكس سكوات"
+          ]
+        },
+        "en": {
+          "name": "Squat to chair",
+          "summary": "A beginner squat that lightly touches a steady chair and stands again, to learn a safe depth.",
+          "instruction_steps": [
+            "Stand in front of a steady chair set against a wall, feet hip-width apart.",
+            "Push the hips back and bend the knees to lower slowly until the glutes touch the seat.",
+            "Touch the seat lightly without dropping onto it, chest lifted.",
+            "Drive through the whole foot to stand and squeeze the glutes at the top."
+          ],
+          "coaching_cues": [
+            "Let the knees follow the toes",
+            "Tap the seat; do not sit down fully"
+          ],
+          "breathing_cue": "Breathe in as you lower toward the chair and out as you drive up.",
+          "common_mistakes": [
+            "Dropping onto the chair",
+            "Knees caving in on the way up",
+            "Rocking forward to stand"
+          ],
+          "search_aliases": [
+            "box squat",
+            "sit to stand"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sumo-squat",
+      "media_key": "ex-6017",
+      "exercise_id": "60000000-0000-4000-8000-000000006017",
+      "release_id": "61000000-0000-4000-8000-000000006017",
+      "media_asset_id": "62000000-0000-4000-8000-000000006017",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "chair-squat"
+        ],
+        "progression": [
+          "dumbbell-sumo-squat",
+          "lateral-lunge"
+        ],
+        "similar": [
+          "bodyweight-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee and hip load in a wide stance: physio checks the stance width"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات سومو",
+          "summary": "سكوات بقدمين متباعدتين وأصابع للخارج يركّز على الفخذ الداخلي والأرداف.",
+          "instruction_steps": [
+            "الوقوف والقدمان أوسع من الكتفين والأصابع متجهة للخارج قليلاً.",
+            "شبك اليدين أمام الصدر وإبقاء الجذع مستقيماً.",
+            "النزول بثني الركبتين في اتجاه الأصابع حتى يقترب الفخذان من الموازاة للأرض.",
+            "الدفع بالكعبين للعودة إلى الوقوف وضمّ الفخذين قليلاً في الأعلى."
+          ],
+          "coaching_cues": [
+            "الركبتان فوق أصابع القدمين",
+            "الجذع مستقيم لا يميل إلى الأمام"
+          ],
+          "breathing_cue": "شهيق في النزول، وزفير مع الصعود.",
+          "common_mistakes": [
+            "دخول الركبتين إلى الداخل",
+            "ميل الصدر إلى الأمام",
+            "رفع الكعبين"
+          ],
+          "search_aliases": [
+            "سومو سكوات",
+            "سكوات واسع"
+          ]
+        },
+        "en": {
+          "name": "Sumo squat",
+          "summary": "A squat with a wide stance and the toes turned out that targets the inner thighs and glutes.",
+          "instruction_steps": [
+            "Stand with the feet wider than the shoulders and the toes turned slightly out.",
+            "Clasp the hands in front of the chest and keep the torso upright.",
+            "Bend the knees in line with the toes and lower until the thighs are nearly parallel to the floor.",
+            "Push through the heels to stand and squeeze the thighs together slightly at the top."
+          ],
+          "coaching_cues": [
+            "Keep the knees over the toes",
+            "Keep the torso upright, not tipping forward"
+          ],
+          "breathing_cue": "Breathe in on the way down and out on the way up.",
+          "common_mistakes": [
+            "Knees caving in",
+            "Chest dropping forward",
+            "Heels lifting"
+          ],
+          "search_aliases": [
+            "wide squat",
+            "plie squat"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "split-squat",
+      "media_key": "ex-6018",
+      "exercise_id": "60000000-0000-4000-8000-000000006018",
+      "release_id": "61000000-0000-4000-8000-000000006018",
+      "media_asset_id": "62000000-0000-4000-8000-000000006018",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "chair-squat"
+        ],
+        "progression": [
+          "bulgarian-split-squat",
+          "reverse-lunge"
+        ],
+        "similar": [
+          "forward-lunge"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load: physio checks the step length and depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات مقسوم",
+          "summary": "تمرين لساق واحدة في وقفة ثابتة بخطوة طويلة، أسهل من الطعنة لأن القدمين لا تتحرّكان.",
+          "instruction_steps": [
+            "الوقوف بخطوة طويلة، قدم في الأمام وقدم في الخلف على أطراف أصابعها.",
+            "إبقاء الجذع مستقيماً واليدين على الوركين أو على حائط للتوازن.",
+            "النزول عمودياً بثني الركبتين حتى تقترب الركبة الخلفية من الأرض.",
+            "الدفع بالقدم الأمامية للصعود، وإنهاء العدد ثم التبديل، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الحركة إلى الأسفل والأعلى لا إلى الأمام",
+            "الركبة الأمامية فوق منتصف القدم"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع للأعلى.",
+          "common_mistakes": [
+            "خطوة قصيرة تدفع الركبة الأمامية بعيداً",
+            "ارتطام الركبة الخلفية بالأرض"
+          ],
+          "search_aliases": [
+            "سبليت سكوات",
+            "طعنة ثابتة"
+          ]
+        },
+        "en": {
+          "name": "Split squat",
+          "summary": "A single-leg exercise in a fixed long stance; easier than a lunge because the feet do not move.",
+          "instruction_steps": [
+            "Stand in a long stride with one foot in front and the back foot on its toes.",
+            "Keep the torso upright with the hands on the hips or a wall for balance.",
+            "Lower straight down by bending both knees until the back knee nears the floor.",
+            "Drive through the front foot to rise, finish the set, then switch; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Move down and up, not forward",
+            "Keep the front knee over the middle of the foot"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you drive up.",
+          "common_mistakes": [
+            "A short stance that pushes the front knee far forward",
+            "Banging the back knee on the floor"
+          ],
+          "search_aliases": [
+            "static lunge",
+            "split squats"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hip-hinge-drill",
+      "media_key": "ex-6019",
+      "exercise_id": "60000000-0000-4000-8000-000000006019",
+      "release_id": "61000000-0000-4000-8000-000000006019",
+      "media_asset_id": "62000000-0000-4000-8000-000000006019",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "single-leg-rdl",
+          "bodyweight-good-morning"
+        ],
+        "similar": [
+          "squat-to-stand"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "تمرين ثني الورك على الحائط",
+          "summary": "تمرين تعليمي يدرّب حركة ثني الورك بلمس الحائط بالأرداف، أساس الرفعة الرومانية.",
+          "instruction_steps": [
+            "الوقوف وظهرك إلى حائط على بعد قدم تقريباً والقدمان بعرض الوركين.",
+            "ثني الركبتين قليلاً ووضع اليدين على أعلى الفخذين.",
+            "دفع الوركين إلى الخلف حتى تلمس الأرداف الحائط مع ميل الصدر إلى الأمام وظهر مستقيم.",
+            "شدّ الأرداف والوقوف بدفع الوركين إلى الأمام."
+          ],
+          "coaching_cues": [
+            "الوركان يذهبان إلى الخلف لا إلى الأسفل",
+            "الظهر مستقيم من الرأس إلى الحوض"
+          ],
+          "breathing_cue": "شهيق مع دفع الوركين إلى الخلف، وزفير مع الوقوف.",
+          "common_mistakes": [
+            "ثني الركبتين كثيراً فيتحوّل إلى سكوات",
+            "تقويس الظهر عند الميل"
+          ],
+          "search_aliases": [
+            "هيب هينج",
+            "ثني الورك"
+          ]
+        },
+        "en": {
+          "name": "Wall hip-hinge drill",
+          "summary": "A teaching drill for the hip hinge, tapping a wall with the glutes; the base of the Romanian deadlift.",
+          "instruction_steps": [
+            "Stand with your back to a wall, about a foot away, feet hip-width apart.",
+            "Soften the knees and rest the hands on the tops of the thighs.",
+            "Push the hips back until the glutes touch the wall, tipping the chest forward with a flat back.",
+            "Squeeze the glutes and stand by driving the hips forward."
+          ],
+          "coaching_cues": [
+            "Send the hips back, not down",
+            "Keep the back straight from head to pelvis"
+          ],
+          "breathing_cue": "Breathe in as the hips go back and out as you stand.",
+          "common_mistakes": [
+            "Bending the knees so much it becomes a squat",
+            "Rounding the back as you tip forward"
+          ],
+          "search_aliases": [
+            "hip hinge",
+            "wall hinge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-hamstring-curl",
+      "media_key": "ex-6020",
+      "exercise_id": "60000000-0000-4000-8000-000000006020",
+      "release_id": "61000000-0000-4000-8000-000000006020",
+      "media_asset_id": "62000000-0000-4000-8000-000000006020",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "banded-hamstring-curl"
+        ],
+        "similar": [
+          "heel-flick-march"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني الركبة للخلف واقفاً",
+          "summary": "تمرين للفخذ الخلفي بثني الركبة وتقريب الكعب من الأرداف ببطء، مع حائط للتوازن.",
+          "instruction_steps": [
+            "الوقوف مقابل حائط ووضع اليدين عليه والقدمان بعرض الوركين.",
+            "نقل الوزن إلى ساق واحدة وإبقاء الركبتين متجاورتين.",
+            "ثني الركبة الأخرى ببطء ورفع الكعب نحو الأرداف ثم الثبات لحظة.",
+            "إنزال القدم بتحكّم دون لمس الأرض بقوة، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الفخذ ثابت والركبة وحدها تتحرّك",
+            "الحركة بطيئة في الاتجاهين"
+          ],
+          "breathing_cue": "زفير مع رفع الكعب، وشهيق مع إنزاله.",
+          "common_mistakes": [
+            "تحريك الفخذ إلى الخلف",
+            "تقويس الظهر لرفع الكعب أعلى"
+          ],
+          "search_aliases": [
+            "هامسترنج كيرل واقف",
+            "ثني الساق"
+          ]
+        },
+        "en": {
+          "name": "Standing hamstring curl",
+          "summary": "A back-of-thigh exercise that bends the knee to bring the heel slowly toward the glutes, with a wall for balance.",
+          "instruction_steps": [
+            "Stand facing a wall with the hands on it and the feet hip-width apart.",
+            "Shift your weight onto one leg and keep the knees side by side.",
+            "Bend the other knee slowly, lifting the heel toward the glutes, and pause.",
+            "Lower the foot with control without stamping; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the thigh still; only the knee moves",
+            "Go slowly both ways"
+          ],
+          "breathing_cue": "Breathe out as the heel lifts and in as it lowers.",
+          "common_mistakes": [
+            "Swinging the thigh back",
+            "Arching the back to lift the heel higher"
+          ],
+          "search_aliases": [
+            "standing leg curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-leg-extension",
+      "media_key": "ex-6021",
+      "exercise_id": "60000000-0000-4000-8000-000000006021",
+      "release_id": "61000000-0000-4000-8000-000000006021",
+      "media_asset_id": "62000000-0000-4000-8000-000000006021",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "chair-squat"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "مدّ الساق جلوساً",
+          "summary": "تمرين لطيف لمقدّمة الفخذ جلوساً على الكنبة بمدّ الركبة ببطء، مناسب للبداية.",
+          "instruction_steps": [
+            "الجلوس على حافة كنبة أو كرسي ثابت والظهر مستقيم والقدمان على الأرض.",
+            "الإمساك بجانبي المقعد ومدّ ركبة واحدة ببطء حتى تستقيم الساق.",
+            "شدّ الفخذ الأمامي والثبات ثانيتين في الأعلى.",
+            "إنزال القدم ببطء إلى الأرض، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الفخذ يبقى على المقعد",
+            "الأصابع متجهة إلى السقف في الأعلى"
+          ],
+          "breathing_cue": "زفير مع مدّ الساق، وشهيق مع إنزالها.",
+          "common_mistakes": [
+            "أرجحة الساق بسرعة",
+            "الميل إلى الخلف ورفع الفخذ"
+          ],
+          "search_aliases": [
+            "ليق اكستنشن",
+            "مد الركبة"
+          ]
+        },
+        "en": {
+          "name": "Seated leg extension",
+          "summary": "A gentle front-thigh exercise, seated on a sofa, straightening the knee slowly; a good starting point.",
+          "instruction_steps": [
+            "Sit on the edge of a sofa or steady chair with a straight back and the feet on the floor.",
+            "Hold the sides of the seat and slowly straighten one knee until the leg is straight.",
+            "Squeeze the front of the thigh and hold for two seconds at the top.",
+            "Lower the foot slowly to the floor; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the thigh on the seat",
+            "Point the toes to the ceiling at the top"
+          ],
+          "breathing_cue": "Breathe out as the leg straightens and in as it lowers.",
+          "common_mistakes": [
+            "Swinging the leg quickly",
+            "Leaning back and lifting the thigh"
+          ],
+          "search_aliases": [
+            "knee extension",
+            "leg extension"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-calf-raise",
+      "media_key": "ex-6022",
+      "exercise_id": "60000000-0000-4000-8000-000000006022",
+      "release_id": "61000000-0000-4000-8000-000000006022",
+      "media_asset_id": "62000000-0000-4000-8000-000000006022",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "calves",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "calf-raise"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع السمانة جلوساً",
+          "summary": "تمرين للسمانة جلوساً برفع الكعبين، ويمكن وضع قارورتي ماء على الفخذين لزيادة الصعوبة.",
+          "instruction_steps": [
+            "الجلوس على كرسي ثابت والقدمان على الأرض والركبتان بزاوية قائمة.",
+            "وضع اليدين أو قارورتي ماء على أعلى الفخذين قرب الركبتين.",
+            "رفع الكعبين إلى أعلى ما يمكن والثبات لحظة.",
+            "إنزال الكعبين ببطء حتى تلامس الأرض."
+          ],
+          "coaching_cues": [
+            "الصعود على أطراف الأصابع كلها",
+            "النزول أبطأ من الصعود"
+          ],
+          "breathing_cue": "زفير مع رفع الكعبين، وشهيق مع إنزالهما.",
+          "common_mistakes": [
+            "الارتداد السريع دون مدى كامل",
+            "ميل القدمين إلى الخارج"
+          ],
+          "search_aliases": [
+            "كاف ريز جلوس",
+            "سمانة جلوس"
+          ]
+        },
+        "en": {
+          "name": "Seated calf raise",
+          "summary": "A seated calf exercise that lifts the heels; two water bottles on the thighs make it harder.",
+          "instruction_steps": [
+            "Sit on a steady chair with the feet flat and the knees at a right angle.",
+            "Rest the hands, or two water bottles, on the thighs near the knees.",
+            "Lift the heels as high as you can and pause.",
+            "Lower the heels slowly back to the floor."
+          ],
+          "coaching_cues": [
+            "Rise over all the toes",
+            "Lower more slowly than you lift"
+          ],
+          "breathing_cue": "Breathe out as the heels lift and in as they lower.",
+          "common_mistakes": [
+            "Bouncing quickly without full range",
+            "Rolling the feet outward"
+          ],
+          "search_aliases": [
+            "seated calf raises"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-lying-adductor-raise",
+      "media_key": "ex-6023",
+      "exercise_id": "60000000-0000-4000-8000-000000006023",
+      "release_id": "61000000-0000-4000-8000-000000006023",
+      "media_asset_id": "62000000-0000-4000-8000-000000006023",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "adductors",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "lateral-lunge"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الفخذ الداخلي على الجنب",
+          "summary": "تمرين للفخذ الداخلي مستلقياً على الجنب برفع الساق السفلية ببطء.",
+          "instruction_steps": [
+            "الاستلقاء على الجنب مع إسناد الرأس على الذراع السفلية.",
+            "ثني الساق العلوية ووضع قدمها على الأرض أمام الركبة السفلية.",
+            "رفع الساق السفلية المستقيمة بضعة سنتيمترات عن الأرض والثبات لحظة.",
+            "إنزالها ببطء دون أن ترتاح على الأرض، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الحركة صغيرة ومن الفخذ الداخلي",
+            "الجسم لا يميل إلى الخلف"
+          ],
+          "breathing_cue": "زفير مع رفع الساق، وشهيق مع إنزالها.",
+          "common_mistakes": [
+            "أرجحة الساق للأعلى",
+            "دوران الحوض إلى الخلف"
+          ],
+          "search_aliases": [
+            "رفع الساق الداخلية",
+            "تمرين الفخذ الداخلي"
+          ]
+        },
+        "en": {
+          "name": "Side-lying adductor raise",
+          "summary": "An inner-thigh exercise lying on your side, lifting the bottom leg slowly.",
+          "instruction_steps": [
+            "Lie on your side with the head resting on the lower arm.",
+            "Bend the top leg and plant its foot on the floor in front of the bottom knee.",
+            "Lift the straight bottom leg a few centimetres off the floor and pause.",
+            "Lower it slowly without resting it on the floor; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the movement small and from the inner thigh",
+            "Do not let the body roll back"
+          ],
+          "breathing_cue": "Breathe out as the leg lifts and in as it lowers.",
+          "common_mistakes": [
+            "Swinging the leg up",
+            "Rolling the pelvis backward"
+          ],
+          "search_aliases": [
+            "inner thigh lift",
+            "adductor lift"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-leg-rdl",
+      "media_key": "ex-6025",
+      "exercise_id": "60000000-0000-4000-8000-000000006025",
+      "release_id": "61000000-0000-4000-8000-000000006025",
+      "media_asset_id": "62000000-0000-4000-8000-000000006025",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "hip-hinge-drill"
+        ],
+        "progression": [
+          "dumbbell-romanian-deadlift"
+        ],
+        "similar": [
+          "bodyweight-good-morning"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "الرفعة الرومانية على ساق واحدة",
+          "summary": "ثني ورك على ساق واحدة دون أوزان يقوّي الفخذ الخلفي والأرداف ويحسّن التوازن.",
+          "instruction_steps": [
+            "الوقوف على ساق واحدة بركبة مرتخية قليلاً، مع لمس حائط بإصبع إن لزم.",
+            "ميل الجذع إلى الأمام من الورك مع مدّ الساق الحرّة إلى الخلف على خط واحد مع الظهر.",
+            "النزول حتى الإحساس بشدّ خلف فخذ الساق الواقفة مع بقاء الحوض مستوياً.",
+            "شدّ الأرداف والعودة إلى الوقوف، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الجسم والساق الخلفية يتحرّكان كلوح واحد",
+            "الحوض مواجه للأرض لا مفتوح"
+          ],
+          "breathing_cue": "شهيق مع الميل، وزفير مع الوقوف.",
+          "common_mistakes": [
+            "فتح الحوض إلى الجانب",
+            "تقويس الظهر للنزول أعمق",
+            "قفل ركبة الساق الواقفة"
+          ],
+          "search_aliases": [
+            "سنقل ليق ار دي ال",
+            "رومانيان ساق واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-leg Romanian deadlift",
+          "summary": "An unloaded single-leg hip hinge that builds the hamstrings and glutes and improves balance.",
+          "instruction_steps": [
+            "Stand on one leg with the knee slightly soft, a fingertip on a wall if needed.",
+            "Tip the torso forward from the hip as the free leg reaches back in line with the back.",
+            "Lower until you feel the back of the standing thigh, keeping the hips level.",
+            "Squeeze the glutes and return to standing; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Move the torso and back leg as one board",
+            "Keep the hips square to the floor"
+          ],
+          "breathing_cue": "Breathe in as you tip forward and out as you stand.",
+          "common_mistakes": [
+            "Opening the hip to the side",
+            "Rounding the back to go lower",
+            "Locking the standing knee"
+          ],
+          "search_aliases": [
+            "single leg deadlift",
+            "single-leg rdl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lateral-lunge",
+      "media_key": "ex-6026",
+      "exercise_id": "60000000-0000-4000-8000-000000006026",
+      "release_id": "61000000-0000-4000-8000-000000006026",
+      "media_asset_id": "62000000-0000-4000-8000-000000006026",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "sumo-squat"
+        ],
+        "progression": [
+          "cossack-squat"
+        ],
+        "similar": [
+          "lateral-squat-walk"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee and hip load in the side step: physio checks the depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "طعنة جانبية",
+          "summary": "طعنة إلى الجانب تقوّي الفخذين وتمدّ الفخذ الداخلي للساق الممدودة.",
+          "instruction_steps": [
+            "الوقوف والقدمان متلاصقتان واليدان متشابكتان أمام الصدر.",
+            "أخذ خطوة واسعة إلى الجانب والأصابع إلى الأمام.",
+            "دفع الوركين إلى الخلف وثني ركبة الساق المتحرّكة مع بقاء الساق الأخرى ممدودة.",
+            "الدفع بالقدم للعودة إلى الوقوف، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الكعبان على الأرض",
+            "الركبة المثنية فوق أصابع القدم"
+          ],
+          "breathing_cue": "شهيق مع الخطوة والنزول، وزفير مع الدفع للعودة.",
+          "common_mistakes": [
+            "دخول الركبة إلى الداخل",
+            "ميل الصدر إلى الأرض",
+            "رفع الكعب"
+          ],
+          "search_aliases": [
+            "لانجز جانبي",
+            "سايد لانج"
+          ]
+        },
+        "en": {
+          "name": "Lateral lunge",
+          "summary": "A lunge to the side that strengthens the thighs and stretches the inner thigh of the straight leg.",
+          "instruction_steps": [
+            "Stand with the feet together and the hands clasped in front of the chest.",
+            "Take a wide step out to the side with the toes pointing forward.",
+            "Push the hips back and bend the stepping knee while the other leg stays straight.",
+            "Push off to return to standing; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep both heels down",
+            "Keep the bent knee over the toes"
+          ],
+          "breathing_cue": "Breathe in as you step and sink, out as you push back.",
+          "common_mistakes": [
+            "Knee caving in",
+            "Chest dropping to the floor",
+            "Heel lifting"
+          ],
+          "search_aliases": [
+            "side lunge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bulgarian-split-squat",
+      "media_key": "ex-6027",
+      "exercise_id": "60000000-0000-4000-8000-000000006027",
+      "release_id": "61000000-0000-4000-8000-000000006027",
+      "media_asset_id": "62000000-0000-4000-8000-000000006027",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "split-squat"
+        ],
+        "progression": [
+          "dumbbell-bulgarian-split-squat",
+          "shrimp-squat"
+        ],
+        "similar": [
+          "reverse-lunge-knee-drive"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load with the rear foot raised: physio checks the stance and sofa height"
+      },
+      "translations": {
+        "ar": {
+          "name": "السكوات البلغاري على الكنبة",
+          "summary": "سكوات مقسوم والقدم الخلفية على الكنبة، يضع معظم الحمل على الساق الأمامية.",
+          "instruction_steps": [
+            "الوقوف أمام كنبة بخطوتين ووضع ظهر القدم الخلفية على حافتها.",
+            "ضبط القدم الأمامية حتى تبقى الركبة فوق منتصف القدم في الأسفل.",
+            "النزول عمودياً بثني الركبة الأمامية حتى يقترب الفخذ من الموازاة.",
+            "الدفع بالقدم الأمامية كاملة للصعود، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الوزن على الساق الأمامية",
+            "الجذع مائل قليلاً إلى الأمام بظهر مستقيم"
+          ],
+          "breathing_cue": "شهيق في النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "القدم الأمامية قريبة جداً من الكنبة",
+            "الدفع بالساق الخلفية",
+            "سقوط الركبة إلى الداخل"
+          ],
+          "search_aliases": [
+            "بلغاري",
+            "بلغارين سبليت سكوات"
+          ]
+        },
+        "en": {
+          "name": "Bulgarian split squat (sofa)",
+          "summary": "A split squat with the back foot on a sofa, which puts most of the load on the front leg.",
+          "instruction_steps": [
+            "Stand two steps in front of a sofa and rest the top of the back foot on its edge.",
+            "Set the front foot so the knee stays over the middle of the foot at the bottom.",
+            "Lower straight down by bending the front knee until the thigh is nearly parallel.",
+            "Drive through the whole front foot to rise; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the weight on the front leg",
+            "Lean the torso slightly forward with a flat back"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you drive up.",
+          "common_mistakes": [
+            "Front foot too close to the sofa",
+            "Pushing with the back leg",
+            "Knee caving in"
+          ],
+          "search_aliases": [
+            "bulgarian squat",
+            "rear foot elevated split squat"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "jump-squat",
+      "media_key": "ex-6028",
+      "exercise_id": "60000000-0000-4000-8000-000000006028",
+      "release_id": "61000000-0000-4000-8000-000000006028",
+      "media_asset_id": "62000000-0000-4000-8000-000000006028",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bodyweight-squat"
+        ],
+        "progression": [],
+        "similar": [
+          "tempo-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "squat-calf-raise"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact on knees and ankles: physio checks the landing advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات بالقفز",
+          "summary": "سكوات ينتهي بقفزة إلى الأعلى وهبوط ليّن، لبناء القوة الانفجارية. البديل الهادئ: سكوات مع رفع الكعبين.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين والنزول إلى سكوات نصفي.",
+            "الدفع بقوة بالقدمين والقفز إلى الأعلى مع مرجحة الذراعين.",
+            "الهبوط بليونة على منتصف القدمين ثم الكعبين مع ثني الركبتين مباشرة.",
+            "التوقّف لحظة في السكوات قبل القفزة التالية."
+          ],
+          "coaching_cues": [
+            "هبوط هادئ كأن الأرض زجاج",
+            "الركبتان تتبعان أصابع القدمين في الهبوط"
+          ],
+          "breathing_cue": "شهيق في النزول، وزفير قوي مع القفزة.",
+          "common_mistakes": [
+            "الهبوط بركبتين مستقيمتين",
+            "دخول الركبتين إلى الداخل عند الهبوط",
+            "القفز المتواصل دون ضبط الوضعية"
+          ],
+          "search_aliases": [
+            "جمب سكوات",
+            "سكوات قفز"
+          ]
+        },
+        "en": {
+          "name": "Jump squat",
+          "summary": "A squat that ends in a jump and a soft landing, to build power. The quiet swap is the squat with calf raise.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart and sink into a half squat.",
+            "Drive hard through the feet and jump up, swinging the arms.",
+            "Land softly on the middle of the feet, then the heels, bending the knees at once.",
+            "Pause in the squat before the next jump."
+          ],
+          "coaching_cues": [
+            "Land quietly, as if the floor were glass",
+            "Let the knees follow the toes on landing"
+          ],
+          "breathing_cue": "Breathe in on the way down and out hard as you jump.",
+          "common_mistakes": [
+            "Landing with straight knees",
+            "Knees caving in on landing",
+            "Jumping nonstop without resetting"
+          ],
+          "search_aliases": [
+            "squat jump",
+            "jumping squat"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-leg-calf-raise",
+      "media_key": "ex-6029",
+      "exercise_id": "60000000-0000-4000-8000-000000006029",
+      "release_id": "61000000-0000-4000-8000-000000006029",
+      "media_asset_id": "62000000-0000-4000-8000-000000006029",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "calves",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "calf-raise"
+        ],
+        "progression": [],
+        "similar": [
+          "squat-calf-raise"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "ankle load on one leg: physio checks the step-edge advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع السمانة على ساق واحدة",
+          "summary": "رفع الكعب على ساق واحدة على حافة درجة، فيضاعف الحمل على السمانة دون أوزان.",
+          "instruction_steps": [
+            "الوقوف على حافة درجة بمقدّمة قدم واحدة ووضع اليد على الحائط أو الدرابزين.",
+            "لفّ القدم الأخرى خلف الكاحل وترك الكعب ينخفض قليلاً تحت مستوى الدرجة.",
+            "رفع الكعب إلى أعلى ما يمكن والثبات لحظة.",
+            "النزول ببطء إلى أسفل المدى، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "النزول في ثلاث ثوانٍ",
+            "الكاحل لا يميل إلى الخارج"
+          ],
+          "breathing_cue": "زفير مع الصعود، وشهيق مع النزول.",
+          "common_mistakes": [
+            "الارتداد في الأسفل",
+            "ثني الركبة للمساعدة"
+          ],
+          "search_aliases": [
+            "كاف ريز ساق واحدة",
+            "سمانة ساق واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-leg calf raise",
+          "summary": "A heel raise on one leg at the edge of a step, which doubles the calf load without weights.",
+          "instruction_steps": [
+            "Stand on the edge of a step on the ball of one foot with a hand on the wall or rail.",
+            "Hook the other foot behind the ankle and let the heel drop a little below the step.",
+            "Rise as high as you can and pause.",
+            "Lower slowly to the bottom of the range; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Take three seconds on the way down",
+            "Do not let the ankle roll out"
+          ],
+          "breathing_cue": "Breathe out as you rise and in as you lower.",
+          "common_mistakes": [
+            "Bouncing at the bottom",
+            "Bending the knee to help"
+          ],
+          "search_aliases": [
+            "one leg calf raise"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "squat-pulse",
+      "media_key": "ex-6030",
+      "exercise_id": "60000000-0000-4000-8000-000000006030",
+      "release_id": "61000000-0000-4000-8000-000000006030",
+      "media_asset_id": "62000000-0000-4000-8000-000000006030",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bodyweight-squat"
+        ],
+        "progression": [],
+        "similar": [
+          "wall-sit"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "sustained knee load at depth: physio checks the depth and duration"
+      },
+      "translations": {
+        "ar": {
+          "name": "نبضات السكوات",
+          "summary": "البقاء في أسفل السكوات مع حركات صغيرة متتابعة لأعلى وأسفل تطيل وقت العمل على الفخذين.",
+          "instruction_steps": [
+            "النزول إلى سكوات والفخذان قريبان من الموازاة والذراعان أمام الصدر.",
+            "الصعود بضعة سنتيمترات ثم العودة إلى العمق نفسه.",
+            "تكرار النبضات الصغيرة بإيقاع ثابت دون الوقوف بين التكرارات.",
+            "الوقوف ببطء في نهاية الوقت."
+          ],
+          "coaching_cues": [
+            "الحركة صغيرة ومتحكّم بها",
+            "الصدر مرفوع والكعبان على الأرض"
+          ],
+          "breathing_cue": "تنفّس قصير منتظم مع النبضات، ولا حبس للنفس.",
+          "common_mistakes": [
+            "الوقوف الكامل بين النبضات",
+            "ارتداد عنيف في الأسفل"
+          ],
+          "search_aliases": [
+            "سكوات بلس",
+            "نبض السكوات"
+          ]
+        },
+        "en": {
+          "name": "Squat pulse",
+          "summary": "Staying low in a squat with small repeated bounces up and down to extend the working time on the thighs.",
+          "instruction_steps": [
+            "Sink into a squat with the thighs near parallel and the arms in front of the chest.",
+            "Rise a few centimetres, then return to the same depth.",
+            "Repeat the small pulses at a steady pace without standing between them.",
+            "Stand slowly at the end of the time."
+          ],
+          "coaching_cues": [
+            "Keep the movement small and controlled",
+            "Keep the chest up and the heels down"
+          ],
+          "breathing_cue": "Take short, even breaths with the pulses; never hold your breath.",
+          "common_mistakes": [
+            "Standing fully between pulses",
+            "Bouncing hard at the bottom"
+          ],
+          "search_aliases": [
+            "pulse squat",
+            "squat pulses"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tempo-squat",
+      "media_key": "ex-6031",
+      "exercise_id": "60000000-0000-4000-8000-000000006031",
+      "release_id": "61000000-0000-4000-8000-000000006031",
+      "media_asset_id": "62000000-0000-4000-8000-000000006031",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bodyweight-squat"
+        ],
+        "progression": [
+          "heel-elevated-squat"
+        ],
+        "similar": [
+          "jump-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load under a slow tempo: physio checks the depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات بطيء الإيقاع",
+          "summary": "سكوات بنزول بطيء لأربع ثوانٍ وتوقّف في الأسفل، يزيد الصعوبة دون أوزان.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين والذراعان أمام الصدر.",
+            "النزول إلى السكوات في أربع ثوانٍ مع العدّ بهدوء.",
+            "التوقّف ثانيتين في الأسفل مع بقاء الشدّ في الفخذين.",
+            "الصعود بقوة متوسطة إلى الوقوف."
+          ],
+          "coaching_cues": [
+            "النزول بطيء والصعود ثابت",
+            "العمق نفسه في كل تكرار"
+          ],
+          "breathing_cue": "شهيق خلال النزول، وزفير مع الصعود، وتنفّس قصير أثناء التوقّف.",
+          "common_mistakes": [
+            "الإسراع في النصف الأخير من النزول",
+            "الارتخاء الكامل في الأسفل"
+          ],
+          "search_aliases": [
+            "تمبو سكوات",
+            "سكوات بطيء"
+          ]
+        },
+        "en": {
+          "name": "Tempo squat",
+          "summary": "A squat with a four-second descent and a pause at the bottom, harder without any weights.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart and the arms in front of the chest.",
+            "Lower into the squat over four seconds, counting calmly.",
+            "Pause for two seconds at the bottom, keeping tension in the thighs.",
+            "Rise with steady effort to standing."
+          ],
+          "coaching_cues": [
+            "Lower slowly, rise steadily",
+            "Reach the same depth every repetition"
+          ],
+          "breathing_cue": "Breathe in on the way down, out on the way up, and take short breaths during the pause.",
+          "common_mistakes": [
+            "Speeding up in the last half of the descent",
+            "Relaxing completely at the bottom"
+          ],
+          "search_aliases": [
+            "slow squat",
+            "paused squat"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-sit-march",
+      "media_key": "ex-6032",
+      "exercise_id": "60000000-0000-4000-8000-000000006032",
+      "release_id": "61000000-0000-4000-8000-000000006032",
+      "media_asset_id": "62000000-0000-4000-8000-000000006032",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "wall-sit"
+        ],
+        "progression": [],
+        "similar": [
+          "squat-pulse"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load in the wall sit with one foot lifting: physio checks the angle"
+      },
+      "translations": {
+        "ar": {
+          "name": "جلسة الحائط مع رفع القدمين",
+          "summary": "جلسة حائط مع رفع قدم ثم الأخرى بالتناوب، فتحمل كل ساق الجسم لحظات.",
+          "instruction_steps": [
+            "إسناد الظهر إلى حائط والنزول حتى تقترب الركبتان من زاوية قائمة.",
+            "رفع قدم واحدة بضعة سنتيمترات عن الأرض والثبات لحظة.",
+            "إنزالها ورفع القدم الأخرى، والتناوب حتى نهاية الوقت."
+          ],
+          "coaching_cues": [
+            "الظهر ملتصق بالحائط",
+            "الحوض لا يميل عند رفع القدم"
+          ],
+          "breathing_cue": "زفير مع رفع كل قدم، وشهيق مع إنزالها.",
+          "common_mistakes": [
+            "الصعود على الحائط عند رفع القدم",
+            "زاوية ركبة أضيق مما يريح"
+          ],
+          "search_aliases": [
+            "وول سيت مارش",
+            "جلسة الحائط بالتناوب"
+          ]
+        },
+        "en": {
+          "name": "Wall sit march",
+          "summary": "A wall sit that lifts one foot, then the other, so each leg briefly holds the body.",
+          "instruction_steps": [
+            "Lean your back on a wall and slide down until the knees are near a right angle.",
+            "Lift one foot a few centimetres off the floor and pause.",
+            "Lower it and lift the other foot, alternating until the time ends."
+          ],
+          "coaching_cues": [
+            "Keep the back flat on the wall",
+            "Keep the pelvis level as the foot lifts"
+          ],
+          "breathing_cue": "Breathe out as each foot lifts and in as it lowers.",
+          "common_mistakes": [
+            "Sliding up the wall as the foot lifts",
+            "Sitting deeper than is comfortable"
+          ],
+          "search_aliases": [
+            "marching wall sit"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "heel-elevated-squat",
+      "media_key": "ex-6033",
+      "exercise_id": "60000000-0000-4000-8000-000000006033",
+      "release_id": "61000000-0000-4000-8000-000000006033",
+      "media_asset_id": "62000000-0000-4000-8000-000000006033",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bodyweight-squat"
+        ],
+        "progression": [
+          "sissy-squat"
+        ],
+        "similar": [
+          "dumbbell-goblet-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load with raised heels: physio checks the depth and lift height"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات بكعبين مرفوعين",
+          "summary": "سكوات والكعبان على كتاب سميك أو منشفة ملفوفة، فيستقيم الجذع ويعمل الفخذ الأمامي أكثر.",
+          "instruction_steps": [
+            "وضع الكعبين على كتاب سميك أو منشفة ملفوفة والقدمان بعرض الوركين.",
+            "شبك اليدين أمام الصدر وإبقاء الجذع مستقيماً.",
+            "النزول بثني الركبتين إلى الأمام فوق الأصابع حتى أعمق نقطة مريحة.",
+            "الدفع بالقدمين للعودة إلى الوقوف."
+          ],
+          "coaching_cues": [
+            "الجذع عمودي قدر الإمكان",
+            "الركبتان تتقدّمان فوق الأصابع بتحكّم"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود.",
+          "common_mistakes": [
+            "سطح غير ثابت تحت الكعبين",
+            "انهيار الصدر إلى الأمام"
+          ],
+          "search_aliases": [
+            "سكوات الكعب المرفوع",
+            "هيل اليفيتد سكوات"
+          ]
+        },
+        "en": {
+          "name": "Heel-elevated squat",
+          "summary": "A squat with the heels on a thick book or rolled towel, keeping the torso upright so the front thigh works harder.",
+          "instruction_steps": [
+            "Rest the heels on a thick book or rolled towel with the feet hip-width apart.",
+            "Clasp the hands in front of the chest and keep the torso upright.",
+            "Bend the knees forward over the toes and lower to your deepest comfortable point.",
+            "Drive through the feet to stand."
+          ],
+          "coaching_cues": [
+            "Keep the torso as upright as you can",
+            "Let the knees travel over the toes with control"
+          ],
+          "breathing_cue": "Breathe in on the way down and out on the way up.",
+          "common_mistakes": [
+            "An unsteady surface under the heels",
+            "Letting the chest collapse forward"
+          ],
+          "search_aliases": [
+            "raised heel squat"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "squat-calf-raise",
+      "media_key": "ex-6034",
+      "exercise_id": "60000000-0000-4000-8000-000000006034",
+      "release_id": "61000000-0000-4000-8000-000000006034",
+      "media_asset_id": "62000000-0000-4000-8000-000000006034",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "calves",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bodyweight-squat",
+          "calf-raise"
+        ],
+        "progression": [],
+        "similar": [
+          "single-leg-calf-raise"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load in the squat: physio checks the depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات مع رفع الكعبين",
+          "summary": "سكوات ينتهي بالصعود على أطراف الأصابع، ويصلح بديلاً هادئاً لسكوات القفز.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين والنزول إلى السكوات.",
+            "الدفع للوقوف بسرعة متوسطة ومدّ الذراعين نحو السقف.",
+            "الصعود على أطراف الأصابع في الأعلى والثبات لحظة.",
+            "إنزال الكعبين بهدوء ثم بدء السكوات التالي."
+          ],
+          "coaching_cues": [
+            "الحركة متصلة من الكعب إلى الأصابع",
+            "الهبوط على الكعبين بلا صوت"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير طويل مع الصعود إلى الأصابع.",
+          "common_mistakes": [
+            "الصعود على الأصابع قبل الوقوف الكامل",
+            "فقدان التوازن إلى الأمام"
+          ],
+          "search_aliases": [
+            "سكوات وكاف",
+            "سكوات مع سمانة"
+          ]
+        },
+        "en": {
+          "name": "Squat with calf raise",
+          "summary": "A squat that finishes high on the toes; also the quiet swap for the jump squat.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart and lower into the squat.",
+            "Drive up at a moderate speed, reaching the arms toward the ceiling.",
+            "Rise onto the toes at the top and pause.",
+            "Lower the heels quietly, then start the next squat."
+          ],
+          "coaching_cues": [
+            "Flow from the heel to the toes",
+            "Lower the heels without a sound"
+          ],
+          "breathing_cue": "Breathe in on the way down and take a long breath out as you rise onto the toes.",
+          "common_mistakes": [
+            "Rising onto the toes before standing fully",
+            "Tipping forward off balance"
+          ],
+          "search_aliases": [
+            "squat to calf raise"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "reverse-lunge-knee-drive",
+      "media_key": "ex-6035",
+      "exercise_id": "60000000-0000-4000-8000-000000006035",
+      "release_id": "61000000-0000-4000-8000-000000006035",
+      "media_asset_id": "62000000-0000-4000-8000-000000006035",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-lunge"
+        ],
+        "progression": [],
+        "similar": [
+          "step-up",
+          "bulgarian-split-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load in the lunge and balance on one leg: physio checks the depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "طعنة خلفية مع رفع الركبة",
+          "summary": "طعنة خلفية تنتهي برفع الركبة نفسها إلى الأمام، فتضيف توازناً وعمل الجذع.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين.",
+            "إرجاع قدم إلى الخلف والنزول حتى تقترب الركبة الخلفية من الأرض.",
+            "الدفع بالقدم الأمامية ورفع الساق الخلفية مباشرة إلى الأمام حتى يصل الفخذ إلى مستوى الورك.",
+            "الثبات لحظة على ساق واحدة ثم العودة إلى الطعنة، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الوقوف طويل على الساق الداعمة",
+            "الذراعان تتأرجحان عكس الساقين"
+          ],
+          "breathing_cue": "شهيق مع الرجوع إلى الطعنة، وزفير مع رفع الركبة.",
+          "common_mistakes": [
+            "ضرب الركبة الخلفية بالأرض",
+            "ميل الجذع إلى الخلف عند رفع الركبة"
+          ],
+          "search_aliases": [
+            "لانجز مع ركبة",
+            "طعنة وركبة"
+          ]
+        },
+        "en": {
+          "name": "Reverse lunge with knee drive",
+          "summary": "A reverse lunge that finishes by driving the same knee forward, adding balance and core work.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart.",
+            "Step one foot back and lower until the back knee nears the floor.",
+            "Push through the front foot and drive the back leg straight up in front until the thigh reaches hip height.",
+            "Pause on one leg, then step back into the lunge; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Stand tall on the supporting leg",
+            "Let the arms swing opposite the legs"
+          ],
+          "breathing_cue": "Breathe in as you step back into the lunge and out as the knee drives up.",
+          "common_mistakes": [
+            "Hitting the back knee on the floor",
+            "Leaning back as the knee lifts"
+          ],
+          "search_aliases": [
+            "lunge knee up"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lateral-squat-walk",
+      "media_key": "ex-6036",
+      "exercise_id": "60000000-0000-4000-8000-000000006036",
+      "release_id": "61000000-0000-4000-8000-000000006036",
+      "media_asset_id": "62000000-0000-4000-8000-000000006036",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bodyweight-squat"
+        ],
+        "progression": [],
+        "similar": [
+          "lateral-lunge"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load while stepping in a half squat: physio checks the depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "المشي الجانبي في وضع السكوات",
+          "summary": "خطوات جانبية والجسم منخفض في نصف سكوات، تعمل على الفخذين وجانب الورك.",
+          "instruction_steps": [
+            "النزول إلى نصف سكوات والقدمان بعرض الوركين واليدان أمام الصدر.",
+            "أخذ خطوة إلى الجانب بقدم ثم إلحاقها بالقدم الأخرى مع بقاء الجسم منخفضاً.",
+            "أخذ عدد الخطوات في اتجاه ثم العودة بالعدد نفسه في الاتجاه الآخر."
+          ],
+          "coaching_cues": [
+            "الارتفاع ثابت طوال المشي",
+            "القدمان لا تتلامسان"
+          ],
+          "breathing_cue": "تنفّس منتظم مع الخطوات دون حبس النفس.",
+          "common_mistakes": [
+            "الصعود والنزول مع كل خطوة",
+            "جرّ القدمين على الأرض"
+          ],
+          "search_aliases": [
+            "سكوات ووك",
+            "مشي البطة الجانبي"
+          ]
+        },
+        "en": {
+          "name": "Lateral squat walk",
+          "summary": "Side steps while staying low in a half squat, working the thighs and the side of the hip.",
+          "instruction_steps": [
+            "Sink into a half squat with the feet hip-width apart and the hands in front of the chest.",
+            "Step one foot out to the side, then follow with the other, staying low.",
+            "Take the set number of steps one way, then the same number back."
+          ],
+          "coaching_cues": [
+            "Keep the same height throughout",
+            "Do not let the feet touch"
+          ],
+          "breathing_cue": "Breathe evenly with the steps without holding your breath.",
+          "common_mistakes": [
+            "Bobbing up and down with each step",
+            "Dragging the feet"
+          ],
+          "search_aliases": [
+            "side squat walk",
+            "squat side step"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-sumo-squat",
+      "media_key": "ex-6037",
+      "exercise_id": "60000000-0000-4000-8000-000000006037",
+      "release_id": "61000000-0000-4000-8000-000000006037",
+      "media_asset_id": "62000000-0000-4000-8000-000000006037",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "sumo-squat"
+        ],
+        "progression": [],
+        "similar": [
+          "dumbbell-goblet-squat"
+        ],
+        "no_equipment_swap": [
+          "sumo-squat"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded knee and hip in a wide stance: physio checks the stance width"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات سومو بالدمبل",
+          "summary": "سكوات سومو مع دمبل واحد يتدلّى بين الساقين، لزيادة الحمل على الفخذ الداخلي والأرداف.",
+          "instruction_steps": [
+            "الوقوف بقدمين متباعدتين والأصابع إلى الخارج والإمساك بدمبل واحد من رأسه بين الساقين.",
+            "إبقاء الصدر مرفوعاً والذراعين مسترخيتين ممدودتين.",
+            "النزول بثني الركبتين في اتجاه الأصابع حتى يقترب الدمبل من الأرض دون لمسها.",
+            "الدفع بالكعبين للوقوف وشدّ الأرداف في الأعلى."
+          ],
+          "coaching_cues": [
+            "الدمبل يتحرّك عمودياً",
+            "الركبتان مفتوحتان فوق الأصابع"
+          ],
+          "breathing_cue": "شهيق في النزول، وزفير مع الدفع للأعلى.",
+          "common_mistakes": [
+            "رفع الدمبل بالذراعين",
+            "تقويس الظهر في الأسفل"
+          ],
+          "search_aliases": [
+            "سومو بالدمبل",
+            "دمبل سومو"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell sumo squat",
+          "summary": "A sumo squat holding one dumbbell between the legs, to load the inner thighs and glutes.",
+          "instruction_steps": [
+            "Stand wide with the toes turned out, holding one dumbbell by its end between the legs.",
+            "Keep the chest up and the arms long and relaxed.",
+            "Bend the knees toward the toes and lower until the dumbbell nears, but does not touch, the floor.",
+            "Push through the heels to stand and squeeze the glutes at the top."
+          ],
+          "coaching_cues": [
+            "Move the dumbbell straight up and down",
+            "Keep the knees open over the toes"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you drive up.",
+          "common_mistakes": [
+            "Lifting the dumbbell with the arms",
+            "Rounding the back at the bottom"
+          ],
+          "search_aliases": [
+            "dumbbell plie squat"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-split-squat",
+      "media_key": "ex-6038",
+      "exercise_id": "60000000-0000-4000-8000-000000006038",
+      "release_id": "61000000-0000-4000-8000-000000006038",
+      "media_asset_id": "62000000-0000-4000-8000-000000006038",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "split-squat"
+        ],
+        "progression": [
+          "dumbbell-bulgarian-split-squat"
+        ],
+        "similar": [],
+        "no_equipment_swap": [
+          "split-squat"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded knee in a split stance: physio checks the step length"
+      },
+      "translations": {
+        "ar": {
+          "name": "السكوات المقسوم بالدمبل",
+          "summary": "سكوات مقسوم مع دمبل في كل يد، لزيادة الحمل بعد إتقان الحركة بوزن الجسم.",
+          "instruction_steps": [
+            "الإمساك بدمبل في كل يد والذراعان بجانب الجسم.",
+            "الوقوف بخطوة طويلة، قدم أمامية وقدم خلفية على أطراف أصابعها.",
+            "النزول عمودياً حتى تقترب الركبة الخلفية من الأرض.",
+            "الدفع بالقدم الأمامية للصعود، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الكتفان إلى الخلف والدمبل ثابت",
+            "الحركة عمودية"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "ميل الجذع إلى الأمام بسبب الوزن",
+            "خطوة قصيرة جداً"
+          ],
+          "search_aliases": [
+            "سبليت سكوات بالدمبل"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell split squat",
+          "summary": "A split squat with a dumbbell in each hand, to add load once the bodyweight version is solid.",
+          "instruction_steps": [
+            "Hold a dumbbell in each hand with the arms by your sides.",
+            "Stand in a long stride with the front foot flat and the back foot on its toes.",
+            "Lower straight down until the back knee nears the floor.",
+            "Drive through the front foot to rise; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders back and the dumbbells still",
+            "Move straight up and down"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you drive up.",
+          "common_mistakes": [
+            "Leaning forward under the weight",
+            "Taking too short a stride"
+          ],
+          "search_aliases": [
+            "weighted split squat"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "banded-hamstring-curl",
+      "media_key": "ex-6039",
+      "exercise_id": "60000000-0000-4000-8000-000000006039",
+      "release_id": "61000000-0000-4000-8000-000000006039",
+      "media_asset_id": "62000000-0000-4000-8000-000000006039",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        },
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "standing-hamstring-curl"
+        ],
+        "progression": [
+          "nordic-hamstring-lower"
+        ],
+        "similar": [],
+        "no_equipment_swap": [
+          "standing-hamstring-curl"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني الركبة بالمطاط على البطن",
+          "summary": "ثني الركبة مستلقياً على البطن ضد مطاط مثبّت، لتقوية الفخذ الخلفي دون أجهزة.",
+          "instruction_steps": [
+            "تثبيت المطاط في رجل كنبة ثقيلة ولفّ طرفه حول كاحل واحد.",
+            "الاستلقاء على البطن بعيداً عن الكنبة حتى يشتدّ المطاط قليلاً.",
+            "ثني الركبة وسحب الكعب نحو الأرداف مع بقاء الوركين على الأرض.",
+            "مدّ الساق ببطء ضد شدّ المطاط، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الوركان ملتصقان بالأرض",
+            "العودة أبطأ من السحب"
+          ],
+          "breathing_cue": "زفير مع سحب الكعب، وشهيق مع مدّ الساق.",
+          "common_mistakes": [
+            "رفع الوركين للسحب",
+            "ترك المطاط يشدّ الساق بسرعة"
+          ],
+          "search_aliases": [
+            "ليق كيرل بالمطاط",
+            "هامسترنج بالمطاط"
+          ]
+        },
+        "en": {
+          "name": "Banded hamstring curl",
+          "summary": "A lying knee curl against an anchored band, to strengthen the hamstrings without machines.",
+          "instruction_steps": [
+            "Anchor the band to the leg of a heavy sofa and loop the other end around one ankle.",
+            "Lie on your front far enough from the sofa that the band is slightly taut.",
+            "Bend the knee and pull the heel toward the glutes, keeping the hips on the floor.",
+            "Straighten the leg slowly against the band; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the hips pressed to the floor",
+            "Return more slowly than you pull"
+          ],
+          "breathing_cue": "Breathe out as the heel pulls in and in as the leg straightens.",
+          "common_mistakes": [
+            "Lifting the hips to pull",
+            "Letting the band snap the leg back"
+          ],
+          "search_aliases": [
+            "band leg curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cossack-squat",
+      "media_key": "ex-6040",
+      "exercise_id": "60000000-0000-4000-8000-000000006040",
+      "release_id": "61000000-0000-4000-8000-000000006040",
+      "media_asset_id": "62000000-0000-4000-8000-000000006040",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "adductors",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "lateral-lunge"
+        ],
+        "progression": [],
+        "similar": [
+          "frog-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "deep knee and hip range: physio checks the depth and heel advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات القوزاق",
+          "summary": "نزول عميق على ساق واحدة إلى الجانب والساق الأخرى ممدودة وأصابعها للأعلى، يجمع القوة والمرونة.",
+          "instruction_steps": [
+            "الوقوف بقدمين متباعدتين جداً والأصابع للخارج قليلاً واليدان أمام الصدر.",
+            "نقل الوزن إلى ساق وثني ركبتها للنزول عميقاً بينما تبقى الساق الأخرى ممدودة.",
+            "رفع أصابع الساق الممدودة نحو السقف والكعب على الأرض في الأسفل.",
+            "الدفع للعودة إلى المنتصف ثم الجهة الأخرى، والعدد لكل جهة."
+          ],
+          "coaching_cues": [
+            "كعب الساق المثنية على الأرض",
+            "الصدر مرفوع والظهر مستقيم"
+          ],
+          "breathing_cue": "شهيق مع النزول إلى الجانب، وزفير مع العودة إلى المنتصف.",
+          "common_mistakes": [
+            "رفع كعب الساق المثنية",
+            "النزول أعمق مما تسمح به المرونة"
+          ],
+          "search_aliases": [
+            "كوزاك سكوات",
+            "قوزاق"
+          ]
+        },
+        "en": {
+          "name": "Cossack squat",
+          "summary": "A deep side squat on one leg with the other leg straight and its toes up, combining strength and mobility.",
+          "instruction_steps": [
+            "Stand with the feet very wide, the toes slightly out and the hands in front of the chest.",
+            "Shift onto one leg and bend that knee to sink deep while the other leg stays straight.",
+            "At the bottom, point the toes of the straight leg to the ceiling with the heel down.",
+            "Push back to the middle, then go to the other side; the count is per side."
+          ],
+          "coaching_cues": [
+            "Keep the heel of the bent leg down",
+            "Keep the chest up and the back straight"
+          ],
+          "breathing_cue": "Breathe in as you sink to the side and out as you return to the middle.",
+          "common_mistakes": [
+            "Lifting the heel of the bent leg",
+            "Sinking deeper than your mobility allows"
+          ],
+          "search_aliases": [
+            "cossack squats"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-leg-sofa-squat",
+      "media_key": "ex-6041",
+      "exercise_id": "60000000-0000-4000-8000-000000006041",
+      "release_id": "61000000-0000-4000-8000-000000006041",
+      "media_asset_id": "62000000-0000-4000-8000-000000006041",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bulgarian-split-squat",
+          "chair-squat"
+        ],
+        "progression": [],
+        "similar": [
+          "shrimp-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "single-leg knee load: physio checks the seat height"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات ساق واحدة إلى الكنبة",
+          "summary": "الجلوس على كنبة والوقوف على ساق واحدة، خطوة نحو السكوات الكامل على ساق واحدة.",
+          "instruction_steps": [
+            "الوقوف أمام كنبة ثابتة ورفع قدم واحدة قليلاً إلى الأمام.",
+            "مدّ الذراعين إلى الأمام للتوازن والنزول ببطء على الساق الواقفة.",
+            "لمس الكنبة بالأرداف بخفة دون إنزال القدم المرفوعة.",
+            "الدفع بالقدم الواقفة للوقوف دون أرجحة، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "النزول في ثلاث ثوانٍ",
+            "الركبة فوق منتصف القدم"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير قوي مع الوقوف.",
+          "common_mistakes": [
+            "السقوط على الكنبة في النصف الأخير",
+            "أرجحة الجسم للوقوف",
+            "دخول الركبة إلى الداخل"
+          ],
+          "search_aliases": [
+            "بستل سكوات للكنبة",
+            "سكوات ساق واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-leg sofa squat",
+          "summary": "Sitting to a sofa and standing on one leg; a step toward the full single-leg squat.",
+          "instruction_steps": [
+            "Stand in front of a steady sofa and lift one foot slightly forward.",
+            "Reach the arms forward for balance and lower slowly on the standing leg.",
+            "Touch the sofa lightly with the glutes without putting the lifted foot down.",
+            "Drive through the standing foot to stand without rocking; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Take three seconds on the way down",
+            "Keep the knee over the middle of the foot"
+          ],
+          "breathing_cue": "Breathe in on the way down and out hard as you stand.",
+          "common_mistakes": [
+            "Dropping onto the sofa in the last half",
+            "Rocking to stand",
+            "Knee caving in"
+          ],
+          "search_aliases": [
+            "single leg box squat",
+            "pistol to box"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "shrimp-squat",
+      "media_key": "ex-6042",
+      "exercise_id": "60000000-0000-4000-8000-000000006042",
+      "release_id": "61000000-0000-4000-8000-000000006042",
+      "media_asset_id": "62000000-0000-4000-8000-000000006042",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bulgarian-split-squat"
+        ],
+        "progression": [],
+        "similar": [
+          "single-leg-sofa-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "deep single-leg knee flexion: physio checks the depth and padding"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات الروبيان",
+          "summary": "سكوات على ساق واحدة والساق الأخرى مثنية خلف الجسم، تنزل ركبتها نحو وسادة على الأرض.",
+          "instruction_steps": [
+            "وضع وسادة على الأرض والوقوف على ساق واحدة بجانب حائط.",
+            "ثني الساق الحرّة خلف الجسم والإمساك بالقدم باليد، أو تركها حرّة للنسخة الأصعب.",
+            "النزول ببطء على الساق الواقفة حتى تلمس الركبة الخلفية الوسادة بخفة.",
+            "الدفع بالقدم الواقفة للصعود، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الجذع يميل إلى الأمام قليلاً للتوازن",
+            "لمسة خفيفة للوسادة لا ارتطام"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود.",
+          "common_mistakes": [
+            "ارتطام الركبة بالأرض",
+            "الدفع بالقدم الخلفية"
+          ],
+          "search_aliases": [
+            "شرمب سكوات",
+            "سكوات الجمبري"
+          ]
+        },
+        "en": {
+          "name": "Shrimp squat",
+          "summary": "A single-leg squat with the other leg bent behind you, lowering its knee to a cushion on the floor.",
+          "instruction_steps": [
+            "Put a cushion on the floor and stand on one leg beside a wall.",
+            "Bend the free leg behind you and hold the foot, or let it hang for the harder version.",
+            "Lower slowly on the standing leg until the back knee lightly touches the cushion.",
+            "Drive through the standing foot to rise; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Lean the torso slightly forward for balance",
+            "Touch the cushion softly, never bang it"
+          ],
+          "breathing_cue": "Breathe in on the way down and out on the way up.",
+          "common_mistakes": [
+            "Banging the knee on the floor",
+            "Pushing off with the back foot"
+          ],
+          "search_aliases": [
+            "shrimp squats"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "nordic-hamstring-lower",
+      "media_key": "ex-6043",
+      "exercise_id": "60000000-0000-4000-8000-000000006043",
+      "release_id": "61000000-0000-4000-8000-000000006043",
+      "media_asset_id": "62000000-0000-4000-8000-000000006043",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "banded-hamstring-curl",
+          "standing-hamstring-curl"
+        ],
+        "progression": [],
+        "similar": [
+          "single-leg-rdl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "heavy eccentric hamstring and knee load: physio checks the entry advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "النزول النوردي للفخذ الخلفي",
+          "summary": "نزول بطيء للجسم إلى الأمام من الركوع والكعبان مثبّتان تحت الكنبة، من أصعب تمارين الفخذ الخلفي.",
+          "instruction_steps": [
+            "الركوع على وسادة وتثبيت الكعبين تحت كنبة ثقيلة أو بمساعدة شخص.",
+            "شدّ الأرداف والبطن حتى يصبح الجسم خطاً واحداً من الركبتين إلى الرأس.",
+            "الميل إلى الأمام ببطء شديد بمقاومة الفخذين الخلفيين، واليدان جاهزتان أمام الصدر.",
+            "التقاط الجسم باليدين عند عدم القدرة على الإبطاء، ثم الدفع للعودة إلى الركوع."
+          ],
+          "coaching_cues": [
+            "الوركان لا ينثنيان",
+            "النزول أبطأ ما يمكن"
+          ],
+          "breathing_cue": "زفير بطيء ومتصل طوال النزول، وشهيق عند العودة.",
+          "common_mistakes": [
+            "ثني الوركين لتقصير الرافعة",
+            "السقوط دون التقاط باليدين"
+          ],
+          "search_aliases": [
+            "نورديك كيرل",
+            "نورديك"
+          ]
+        },
+        "en": {
+          "name": "Nordic hamstring lower",
+          "summary": "A very slow forward lower from kneeling with the heels anchored under a sofa; one of the hardest hamstring exercises.",
+          "instruction_steps": [
+            "Kneel on a cushion with the heels anchored under a heavy sofa or held by a partner.",
+            "Squeeze the glutes and abs so the body forms one line from the knees to the head.",
+            "Lean forward very slowly, resisting with the hamstrings, the hands ready in front of the chest.",
+            "Catch yourself with the hands when you can no longer slow down, then push back to kneeling."
+          ],
+          "coaching_cues": [
+            "Keep the hips straight",
+            "Lower as slowly as you can"
+          ],
+          "breathing_cue": "Breathe out slowly and steadily all the way down and breathe in as you return.",
+          "common_mistakes": [
+            "Bending at the hips to shorten the lever",
+            "Falling without catching yourself"
+          ],
+          "search_aliases": [
+            "nordic curl",
+            "nordic hamstring curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sissy-squat",
+      "media_key": "ex-6044",
+      "exercise_id": "60000000-0000-4000-8000-000000006044",
+      "release_id": "61000000-0000-4000-8000-000000006044",
+      "media_asset_id": "62000000-0000-4000-8000-000000006044",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "heel-elevated-squat"
+        ],
+        "progression": [],
+        "similar": [
+          "shrimp-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high knee shear with the knees far forward: physio checks the range and support advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات سيسي على الحائط",
+          "summary": "ثني الركبتين إلى الأمام مع ميل الجسم المستقيم إلى الخلف، ممسكاً بإطار باب أو حائط، يعزل الفخذ الأمامي.",
+          "instruction_steps": [
+            "الوقوف بجانب إطار باب والإمساك به بيد واحدة والقدمان بعرض الوركين.",
+            "الصعود على أطراف الأصابع ودفع الركبتين إلى الأمام مع ميل الجسم المستقيم إلى الخلف.",
+            "النزول إلى العمق المريح مع بقاء الوركين ممدودين على خط الجسم.",
+            "شدّ الفخذين للعودة إلى الوقوف ببطء."
+          ],
+          "coaching_cues": [
+            "خط مستقيم من الركبتين إلى الكتفين",
+            "المدى يزيد تدريجياً عبر الأسابيع"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع العودة.",
+          "common_mistakes": [
+            "ثني الوركين فيتحوّل إلى سكوات عادي",
+            "ترك الإطار والنزول بسرعة"
+          ],
+          "search_aliases": [
+            "سيسي سكوات"
+          ]
+        },
+        "en": {
+          "name": "Sissy squat (wall-assisted)",
+          "summary": "Bending the knees forward as the straight body leans back, holding a doorframe, to isolate the front thighs.",
+          "instruction_steps": [
+            "Stand beside a doorframe holding it with one hand, feet hip-width apart.",
+            "Rise onto the toes and push the knees forward as the straight body leans back.",
+            "Lower to a comfortable depth, keeping the hips extended in line with the body.",
+            "Squeeze the thighs to return slowly to standing."
+          ],
+          "coaching_cues": [
+            "Keep a straight line from the knees to the shoulders",
+            "Build the range gradually over weeks"
+          ],
+          "breathing_cue": "Breathe in on the way down and out on the way back up.",
+          "common_mistakes": [
+            "Bending at the hips so it becomes a normal squat",
+            "Letting go of the frame and dropping fast"
+          ],
+          "search_aliases": [
+            "sissy squats"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "jump-lunge",
+      "media_key": "ex-6045",
+      "exercise_id": "60000000-0000-4000-8000-000000006045",
+      "release_id": "61000000-0000-4000-8000-000000006045",
+      "media_asset_id": "62000000-0000-4000-8000-000000006045",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-lunge"
+        ],
+        "progression": [],
+        "similar": [
+          "jump-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "reverse-lunge-knee-drive"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact on knees and ankles in a split stance: physio checks the landing advice"
+      },
+      "translations": {
+        "ar": {
+          "name": "الطعنة بالقفز",
+          "summary": "تبديل الساقين في الهواء من طعنة إلى طعنة، تمرين قوة وتحمّل. البديل الهادئ: طعنة خلفية مع رفع الركبة.",
+          "instruction_steps": [
+            "البدء في طعنة والركبتان مثنيتان والجذع مستقيم.",
+            "الدفع بالقدمين والقفز إلى الأعلى وتبديل الساقين في الهواء.",
+            "الهبوط بليونة في طعنة بالساق الأخرى في الأمام مع ثني الركبتين مباشرة.",
+            "متابعة التبديل بإيقاع ثابت، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "هبوط هادئ على منتصف القدم الأمامية",
+            "الجذع عمودي في الهواء وعند الهبوط"
+          ],
+          "breathing_cue": "زفير مع كل قفزة، وشهيق قصير عند الهبوط.",
+          "common_mistakes": [
+            "الهبوط بركبة مستقيمة",
+            "ارتطام الركبة الخلفية بالأرض",
+            "خطوة قصيرة تدفع الركبة بعيداً"
+          ],
+          "search_aliases": [
+            "جمب لانجز",
+            "لانجز بالقفز"
+          ]
+        },
+        "en": {
+          "name": "Jump lunge",
+          "summary": "Switching legs in the air from lunge to lunge for power and conditioning. The quiet swap is the reverse lunge with knee drive.",
+          "instruction_steps": [
+            "Start in a lunge with both knees bent and the torso upright.",
+            "Push through both feet, jump up and switch the legs in the air.",
+            "Land softly in a lunge with the other leg in front, bending the knees at once.",
+            "Keep switching at a steady rhythm; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Land quietly on the middle of the front foot",
+            "Keep the torso upright in the air and on landing"
+          ],
+          "breathing_cue": "Breathe out with each jump and take a short breath in as you land.",
+          "common_mistakes": [
+            "Landing on a straight knee",
+            "Hitting the back knee on the floor",
+            "A short stance that pushes the knee far forward"
+          ],
+          "search_aliases": [
+            "jumping lunge",
+            "split jump"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-bulgarian-split-squat",
+      "media_key": "ex-6046",
+      "exercise_id": "60000000-0000-4000-8000-000000006046",
+      "release_id": "61000000-0000-4000-8000-000000006046",
+      "media_asset_id": "62000000-0000-4000-8000-000000006046",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bulgarian-split-squat",
+          "dumbbell-split-squat"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "bulgarian-split-squat"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded knee with the rear foot raised: physio checks the stance and load"
+      },
+      "translations": {
+        "ar": {
+          "name": "السكوات البلغاري بالدمبل",
+          "summary": "السكوات البلغاري على الكنبة مع دمبل في كل يد، لأقصى حمل على ساق واحدة في البيت.",
+          "instruction_steps": [
+            "الإمساك بدمبل في كل يد والوقوف أمام كنبة بخطوتين.",
+            "وضع ظهر القدم الخلفية على حافة الكنبة وضبط القدم الأمامية.",
+            "النزول عمودياً حتى يقترب الفخذ الأمامي من الموازاة والدمبل بجانب الجسم.",
+            "الدفع بالقدم الأمامية للصعود، والعدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الكتفان إلى الخلف والذراعان مسترخيتان",
+            "التوازن قبل زيادة الوزن"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "وزن يكسر وضعية الظهر",
+            "القدم الأمامية قريبة جداً من الكنبة"
+          ],
+          "search_aliases": [
+            "بلغاري بالدمبل"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell Bulgarian split squat",
+          "summary": "The sofa Bulgarian split squat with a dumbbell in each hand, for the heaviest single-leg load at home.",
+          "instruction_steps": [
+            "Hold a dumbbell in each hand and stand two steps in front of a sofa.",
+            "Rest the top of the back foot on the sofa edge and set the front foot.",
+            "Lower straight down until the front thigh is nearly parallel, dumbbells by your sides.",
+            "Drive through the front foot to rise; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders back and the arms relaxed",
+            "Own the balance before adding weight"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you drive up.",
+          "common_mistakes": [
+            "A weight that breaks the back position",
+            "Front foot too close to the sofa"
+          ],
+          "search_aliases": [
+            "weighted bulgarian split squat"
+          ]
+        }
+      }
+    }
+  ]
+}

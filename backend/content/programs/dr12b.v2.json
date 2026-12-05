@@ -1,0 +1,1169 @@
+{
+  "format": 2,
+  "shard": "dr12b",
+  "row": "DR12",
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "staged": false,
+  "map_rules": "rfc-0011",
+  "id_block": {
+    "pattern": "7x/8x000000-0000-4000-8000-000d12NNNNNN",
+    "note": "DR12 suffix 000d12; NNNNNN counts per prefix across dr12a and dr12b (71 workout release, 72 block, 73 item, 81 programme release, 82 day). Workout and programme ids are the published ones: every entry here is a new release of an existing slug."
+  },
+  "review": {
+    "status": "unapproved",
+    "coach_reviewed_by": null,
+    "physio_reviewed_by": null,
+    "physio_required": false
+  },
+  "change_note": "DR12 (RFC-0011 §E.3, Q-8, D-061): the six 30-day lists over 30 numbered days, retitled «٣٠ يوماً» / \"30 days\": 26 training days and numbered rest on days 4, 11, 18 and 25, with a two-day fifth week. New releases only; unapproved. Importable since DR13 (migration 20261105200001) accepts a short last week for day-list programmes.",
+  "notes": [
+    "Un-staged by DR13 and imported by the DR12I import row (DR12-F02) after DR6 merged, with AZM_IMPORT_ALLOW_NEW_RELEASE=1 (RFC-0011 §H). A shard with staged: true is validated by programs.mjs but kept out of seeds 020-060.",
+    "map_rules: rfc-0011 applies the RFC-0011 §E.3 rules to every programme here. light_days and rest_days are JSON-only ordinals ((week - 1) * 7 + day) that the import ignores; every empty slot in a programme's span must be a declared rest day.",
+    "Published content is immutable: rereleases and program_rereleases keep the slug and id and carry a new release_id, so the import retires the published release and publishes release n+1. Enrolled users keep their release (RFC-0011 §E.5) and may use Restart plan (DR7).",
+    "AZM wrote every title, note and description; nothing is copied from the design reference. AI-drafted; unapproved until the coach signs.",
+    "Days 1-28 keep the published sessions and their order; days 29 and 30 take the last two week-5 sessions, so each plan still ends on its final session. The coach may place the four rest days elsewhere (keep rest_days in step) or drop different week-5 sessions.",
+    "Short last week (DR12-F01, fixed by DR13): these programmes are listed as day_list, so private.import_program_catalog() (migration 20261105200001) and programs.mjs accept the two-day fifth week when the last week holds a day and sessions_per_week = days / duration_weeks rounded (RFC-0011 §E.3 rule 3). A week_grid programme still needs equal weeks."
+  ],
+  "entries": [],
+  "rereleases": [],
+  "program_rereleases": [
+    {
+      "slug": "core-30-beginner",
+      "program_id": "80000000-0000-4000-8000-00005b000003",
+      "release_id": "81000000-0000-4000-8000-000d12000012",
+      "goal": "general_fitness",
+      "difficulty": "beginner",
+      "duration_weeks": 5,
+      "sessions_per_week": 5,
+      "translations": {
+        "ar": {
+          "title": "تحدي الجذع: ٣٠ يوماً",
+          "description": "ثلاثون يوماً مرقّمة، منها ٢٦ يوم تدريب، والراحة في الأيام ٤ و١١ و١٨ و٢٥. ثلاث جلسات تتكرر مرتين في الأسبوع وتوزّع العمل بالتساوي: مقاومة تقوّس الظهر، ومقاومة الميل الجانبي، ومقاومة الدوران، وثني الجذع. يزيد الثبات خمس ثوانٍ كل أسبوع، والأسبوع الثاني يضيف جولة، والثالث يقصّر الراحة وينتقل إلى البلانك الكامل، والرابع أخف للتعافي، واليومان ٢٩ و٣٠ يرفعان الدورة خطوة ويختمان البرنامج. اختبار البلانك والبلانك الجانبي في الجلسة الأولى والخامسة عشرة والأخيرة. لا قفز في أي جلسة. تمارين البطن لا تذيب دهون البطن وحدها، ومع برنامج للجسم كاملاً تساعد على خسارة الوزن. عند ألم في أسفل الظهر أو الرقبة يستمر، التوقف ومراجعة مختص."
+        },
+        "en": {
+          "title": "Core challenge: 30 days",
+          "description": "Thirty numbered days, 26 of them training days, with rest on days 4, 11, 18 and 25. Three sessions repeat twice a week and share the work evenly: resisting the back arching, resisting side bending, resisting rotation, and curling the trunk. Holds grow by five seconds a week; week 2 adds a round, week 3 shortens the rests and moves up to the full plank, week 4 is lighter for recovery, and days 29 and 30 take the cycle one step higher to finish. Plank and side-plank tests fall on the first, the fifteenth and the last session. Nothing in it jumps. Ab exercises do not melt belly fat on their own; paired with a full-body programme they support weight loss. If lower-back or neck pain persists, stop and see a clinician."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000309",
+          "week": 1,
+          "day": 1,
+          "workout": "core-30-b-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000310",
+          "week": 1,
+          "day": 2,
+          "workout": "core-30-b-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000311",
+          "week": 1,
+          "day": 3,
+          "workout": "core-30-b-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000312",
+          "week": 1,
+          "day": 5,
+          "workout": "core-30-b-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000313",
+          "week": 1,
+          "day": 6,
+          "workout": "core-30-b-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000314",
+          "week": 1,
+          "day": 7,
+          "workout": "core-30-b-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000315",
+          "week": 2,
+          "day": 1,
+          "workout": "core-30-b-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000316",
+          "week": 2,
+          "day": 2,
+          "workout": "core-30-b-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000317",
+          "week": 2,
+          "day": 3,
+          "workout": "core-30-b-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000318",
+          "week": 2,
+          "day": 5,
+          "workout": "core-30-b-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000319",
+          "week": 2,
+          "day": 6,
+          "workout": "core-30-b-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000320",
+          "week": 2,
+          "day": 7,
+          "workout": "core-30-b-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000321",
+          "week": 3,
+          "day": 1,
+          "workout": "core-30-b-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000322",
+          "week": 3,
+          "day": 2,
+          "workout": "core-30-b-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000323",
+          "week": 3,
+          "day": 3,
+          "workout": "core-30-b-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000324",
+          "week": 3,
+          "day": 5,
+          "workout": "core-30-b-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000325",
+          "week": 3,
+          "day": 6,
+          "workout": "core-30-b-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000326",
+          "week": 3,
+          "day": 7,
+          "workout": "core-30-b-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000327",
+          "week": 4,
+          "day": 1,
+          "workout": "core-30-b-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000328",
+          "week": 4,
+          "day": 2,
+          "workout": "core-30-b-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000329",
+          "week": 4,
+          "day": 3,
+          "workout": "core-30-b-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000330",
+          "week": 4,
+          "day": 5,
+          "workout": "core-30-b-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000331",
+          "week": 4,
+          "day": 6,
+          "workout": "core-30-b-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000332",
+          "week": 4,
+          "day": 7,
+          "workout": "core-30-b-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000333",
+          "week": 5,
+          "day": 1,
+          "workout": "core-30-b-w5-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000334",
+          "week": 5,
+          "day": 2,
+          "workout": "core-30-b-w5-c"
+        }
+      ],
+      "light_days": [],
+      "rest_days": [
+        4,
+        11,
+        18,
+        25
+      ],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "core-30-intermediate",
+      "program_id": "80000000-0000-4000-8000-00005b000004",
+      "release_id": "81000000-0000-4000-8000-000d12000013",
+      "goal": "general_fitness",
+      "difficulty": "intermediate",
+      "duration_weeks": 5,
+      "sessions_per_week": 5,
+      "translations": {
+        "ar": {
+          "title": "تحدي الجذع: ٣٠ يوماً",
+          "description": "ثلاثون يوماً مرقّمة للمستوى المتوسط، منها ٢٦ يوم تدريب، والراحة في الأيام ٤ و١١ و١٨ و٢٥. ثلاث جلسات تتكرر مرتين في الأسبوع وتوزّع العمل بالتساوي: مقاومة تقوّس الظهر، ومقاومة الميل الجانبي، ومقاومة الدوران، وثني الجذع. يزيد الثبات خمس ثوانٍ كل أسبوع حتى ٤٥ ثانية، والأسبوع الثاني يضيف جولة، والثالث يقصّر الراحة ويأخذ خطوة أصعب، والرابع أخف للتعافي، واليومان ٢٩ و٣٠ يرفعان الدورة خطوة ويختمان البرنامج. اختبار البلانك والبلانك الجانبي في الجلسة الأولى والخامسة عشرة والأخيرة. لا قفز في أي جلسة. تمارين البطن لا تذيب دهون البطن وحدها، ومع برنامج للجسم كاملاً تساعد على خسارة الوزن. عند ألم في أسفل الظهر أو الرقبة يستمر، التوقف ومراجعة مختص."
+        },
+        "en": {
+          "title": "Core challenge: 30 days",
+          "description": "Thirty numbered days at intermediate level, 26 of them training days, with rest on days 4, 11, 18 and 25. Three sessions repeat twice a week and share the work evenly: resisting the back arching, resisting side bending, resisting rotation, and curling the trunk. Holds grow by five seconds a week up to 45 seconds; week 2 adds a round, week 3 shortens the rests and takes a harder step, week 4 is lighter for recovery, and days 29 and 30 take the cycle one step higher to finish. Plank and side-plank tests fall on the first, the fifteenth and the last session. Nothing in it jumps. Ab exercises do not melt belly fat on their own; paired with a full-body programme they support weight loss. If lower-back or neck pain persists, stop and see a clinician."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000335",
+          "week": 1,
+          "day": 1,
+          "workout": "core-30-i-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000336",
+          "week": 1,
+          "day": 2,
+          "workout": "core-30-i-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000337",
+          "week": 1,
+          "day": 3,
+          "workout": "core-30-i-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000338",
+          "week": 1,
+          "day": 5,
+          "workout": "core-30-i-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000339",
+          "week": 1,
+          "day": 6,
+          "workout": "core-30-i-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000340",
+          "week": 1,
+          "day": 7,
+          "workout": "core-30-i-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000341",
+          "week": 2,
+          "day": 1,
+          "workout": "core-30-i-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000342",
+          "week": 2,
+          "day": 2,
+          "workout": "core-30-i-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000343",
+          "week": 2,
+          "day": 3,
+          "workout": "core-30-i-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000344",
+          "week": 2,
+          "day": 5,
+          "workout": "core-30-i-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000345",
+          "week": 2,
+          "day": 6,
+          "workout": "core-30-i-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000346",
+          "week": 2,
+          "day": 7,
+          "workout": "core-30-i-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000347",
+          "week": 3,
+          "day": 1,
+          "workout": "core-30-i-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000348",
+          "week": 3,
+          "day": 2,
+          "workout": "core-30-i-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000349",
+          "week": 3,
+          "day": 3,
+          "workout": "core-30-i-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000350",
+          "week": 3,
+          "day": 5,
+          "workout": "core-30-i-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000351",
+          "week": 3,
+          "day": 6,
+          "workout": "core-30-i-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000352",
+          "week": 3,
+          "day": 7,
+          "workout": "core-30-i-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000353",
+          "week": 4,
+          "day": 1,
+          "workout": "core-30-i-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000354",
+          "week": 4,
+          "day": 2,
+          "workout": "core-30-i-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000355",
+          "week": 4,
+          "day": 3,
+          "workout": "core-30-i-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000356",
+          "week": 4,
+          "day": 5,
+          "workout": "core-30-i-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000357",
+          "week": 4,
+          "day": 6,
+          "workout": "core-30-i-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000358",
+          "week": 4,
+          "day": 7,
+          "workout": "core-30-i-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000359",
+          "week": 5,
+          "day": 1,
+          "workout": "core-30-i-w5-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000360",
+          "week": 5,
+          "day": 2,
+          "workout": "core-30-i-w5-c"
+        }
+      ],
+      "light_days": [],
+      "rest_days": [
+        4,
+        11,
+        18,
+        25
+      ],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "dumbbell-30-beginner",
+      "program_id": "80000000-0000-4000-8000-00005b000005",
+      "release_id": "81000000-0000-4000-8000-000d12000014",
+      "goal": "muscle_gain",
+      "difficulty": "beginner",
+      "duration_weeks": 5,
+      "sessions_per_week": 5,
+      "translations": {
+        "ar": {
+          "title": "٣٠ يوماً بالدمبل",
+          "description": "ثلاثون يوماً مرقّمة، منها ٢٦ يوم تدريب، والراحة في الأيام ٤ و١١ و١٨ و٢٥. يلزم زوج من الدمبل فقط، دون مقعد أو كرسي. ثلاث جلسات تتكرر مرتين في الأسبوع: الجزء العلوي بدفع وسحب متساويين، ثم الجزء السفلي مع الجذع، ثم الجسم كاملاً. اختيار وزن يمكن رفعه ١٢ مرة والتوقف عند ١٠؛ وعندما تصل كل الجولات إلى أعلى المدى بجهد مريح، زيادة الوزن قليلاً. الأسبوع الثاني يضيف جولة، والثالث يقصّر الراحة ويأخذ خطوة أصعب، والرابع أخف وينتهي باختبار، واليومان ٢٩ و٣٠ يرفعان الدورة خطوة وينتهيان بالاختبار نفسه. لا قفز في أي جلسة. عند ألم حاد في مفصل، التوقف واختيار البديل."
+        },
+        "en": {
+          "title": "30 days with dumbbells",
+          "description": "Thirty numbered days, 26 of them training days, with rest on days 4, 11, 18 and 25. You need one pair of dumbbells; no bench or chair is required. Three sessions repeat twice a week: the upper body with equal pushing and pulling, then the lower body with core, then the full body. Pick a weight you could lift 12 times and stop at 10; when every round reaches the top of the range at a comfortable effort, go a little heavier. Week 2 adds a round, week 3 shortens the rests and takes a harder step, week 4 is lighter and ends with a test, and days 29 and 30 take the cycle one step higher and end with the same test. Nothing in it jumps. If a joint hurts sharply, stop and choose the alternative."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000361",
+          "week": 1,
+          "day": 1,
+          "workout": "dumbbell-30-b-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000362",
+          "week": 1,
+          "day": 2,
+          "workout": "dumbbell-30-b-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000363",
+          "week": 1,
+          "day": 3,
+          "workout": "dumbbell-30-b-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000364",
+          "week": 1,
+          "day": 5,
+          "workout": "dumbbell-30-b-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000365",
+          "week": 1,
+          "day": 6,
+          "workout": "dumbbell-30-b-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000366",
+          "week": 1,
+          "day": 7,
+          "workout": "dumbbell-30-b-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000367",
+          "week": 2,
+          "day": 1,
+          "workout": "dumbbell-30-b-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000368",
+          "week": 2,
+          "day": 2,
+          "workout": "dumbbell-30-b-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000369",
+          "week": 2,
+          "day": 3,
+          "workout": "dumbbell-30-b-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000370",
+          "week": 2,
+          "day": 5,
+          "workout": "dumbbell-30-b-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000371",
+          "week": 2,
+          "day": 6,
+          "workout": "dumbbell-30-b-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000372",
+          "week": 2,
+          "day": 7,
+          "workout": "dumbbell-30-b-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000373",
+          "week": 3,
+          "day": 1,
+          "workout": "dumbbell-30-b-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000374",
+          "week": 3,
+          "day": 2,
+          "workout": "dumbbell-30-b-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000375",
+          "week": 3,
+          "day": 3,
+          "workout": "dumbbell-30-b-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000376",
+          "week": 3,
+          "day": 5,
+          "workout": "dumbbell-30-b-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000377",
+          "week": 3,
+          "day": 6,
+          "workout": "dumbbell-30-b-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000378",
+          "week": 3,
+          "day": 7,
+          "workout": "dumbbell-30-b-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000379",
+          "week": 4,
+          "day": 1,
+          "workout": "dumbbell-30-b-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000380",
+          "week": 4,
+          "day": 2,
+          "workout": "dumbbell-30-b-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000381",
+          "week": 4,
+          "day": 3,
+          "workout": "dumbbell-30-b-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000382",
+          "week": 4,
+          "day": 5,
+          "workout": "dumbbell-30-b-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000383",
+          "week": 4,
+          "day": 6,
+          "workout": "dumbbell-30-b-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000384",
+          "week": 4,
+          "day": 7,
+          "workout": "dumbbell-30-b-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000385",
+          "week": 5,
+          "day": 1,
+          "workout": "dumbbell-30-b-w5-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000386",
+          "week": 5,
+          "day": 2,
+          "workout": "dumbbell-30-b-w5-c"
+        }
+      ],
+      "light_days": [],
+      "rest_days": [
+        4,
+        11,
+        18,
+        25
+      ],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "dumbbell-30-intermediate",
+      "program_id": "80000000-0000-4000-8000-00005b000006",
+      "release_id": "81000000-0000-4000-8000-000d12000015",
+      "goal": "muscle_gain",
+      "difficulty": "intermediate",
+      "duration_weeks": 5,
+      "sessions_per_week": 5,
+      "translations": {
+        "ar": {
+          "title": "٣٠ يوماً بالدمبل",
+          "description": "ثلاثون يوماً مرقّمة للمستوى المتوسط، منها ٢٦ يوم تدريب، والراحة في الأيام ٤ و١١ و١٨ و٢٥. يلزم زوج من الدمبل فقط، دون مقعد أو كرسي. ثلاث جلسات تتكرر مرتين في الأسبوع: الجزء العلوي بدفع وسحب متساويين، ثم الجزء السفلي مع الجذع، ثم الجسم كاملاً. اختيار وزن يمكن رفعه ١٢ مرة والتوقف عند ١٠؛ وعندما تصل كل الجولات إلى أعلى المدى بجهد مريح، زيادة الوزن قليلاً. الأسبوع الثاني يضيف جولة، والثالث يقصّر الراحة ويأخذ خطوة أصعب، والرابع أخف وينتهي باختبار، واليومان ٢٩ و٣٠ يرفعان الدورة خطوة وينتهيان بالاختبار نفسه. لا قفز في أي جلسة. عند ألم حاد في مفصل، التوقف واختيار البديل."
+        },
+        "en": {
+          "title": "30 days with dumbbells",
+          "description": "Thirty numbered days at intermediate level, 26 of them training days, with rest on days 4, 11, 18 and 25. You need one pair of dumbbells; no bench or chair is required. Three sessions repeat twice a week: the upper body with equal pushing and pulling, then the lower body with core, then the full body. Pick a weight you could lift 12 times and stop at 10; when every round reaches the top of the range at a comfortable effort, go a little heavier. Week 2 adds a round, week 3 shortens the rests and takes a harder step, week 4 is lighter and ends with a test, and days 29 and 30 take the cycle one step higher and end with the same test. Nothing in it jumps. If a joint hurts sharply, stop and choose the alternative."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000387",
+          "week": 1,
+          "day": 1,
+          "workout": "dumbbell-30-i-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000388",
+          "week": 1,
+          "day": 2,
+          "workout": "dumbbell-30-i-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000389",
+          "week": 1,
+          "day": 3,
+          "workout": "dumbbell-30-i-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000390",
+          "week": 1,
+          "day": 5,
+          "workout": "dumbbell-30-i-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000391",
+          "week": 1,
+          "day": 6,
+          "workout": "dumbbell-30-i-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000392",
+          "week": 1,
+          "day": 7,
+          "workout": "dumbbell-30-i-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000393",
+          "week": 2,
+          "day": 1,
+          "workout": "dumbbell-30-i-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000394",
+          "week": 2,
+          "day": 2,
+          "workout": "dumbbell-30-i-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000395",
+          "week": 2,
+          "day": 3,
+          "workout": "dumbbell-30-i-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000396",
+          "week": 2,
+          "day": 5,
+          "workout": "dumbbell-30-i-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000397",
+          "week": 2,
+          "day": 6,
+          "workout": "dumbbell-30-i-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000398",
+          "week": 2,
+          "day": 7,
+          "workout": "dumbbell-30-i-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000399",
+          "week": 3,
+          "day": 1,
+          "workout": "dumbbell-30-i-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000400",
+          "week": 3,
+          "day": 2,
+          "workout": "dumbbell-30-i-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000401",
+          "week": 3,
+          "day": 3,
+          "workout": "dumbbell-30-i-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000402",
+          "week": 3,
+          "day": 5,
+          "workout": "dumbbell-30-i-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000403",
+          "week": 3,
+          "day": 6,
+          "workout": "dumbbell-30-i-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000404",
+          "week": 3,
+          "day": 7,
+          "workout": "dumbbell-30-i-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000405",
+          "week": 4,
+          "day": 1,
+          "workout": "dumbbell-30-i-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000406",
+          "week": 4,
+          "day": 2,
+          "workout": "dumbbell-30-i-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000407",
+          "week": 4,
+          "day": 3,
+          "workout": "dumbbell-30-i-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000408",
+          "week": 4,
+          "day": 5,
+          "workout": "dumbbell-30-i-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000409",
+          "week": 4,
+          "day": 6,
+          "workout": "dumbbell-30-i-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000410",
+          "week": 4,
+          "day": 7,
+          "workout": "dumbbell-30-i-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000411",
+          "week": 5,
+          "day": 1,
+          "workout": "dumbbell-30-i-w5-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000412",
+          "week": 5,
+          "day": 2,
+          "workout": "dumbbell-30-i-w5-c"
+        }
+      ],
+      "light_days": [],
+      "rest_days": [
+        4,
+        11,
+        18,
+        25
+      ],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "fat-loss-men-30-beginner",
+      "program_id": "80000000-0000-4000-8000-0005c0000003",
+      "release_id": "81000000-0000-4000-8000-000d12000016",
+      "goal": "fat_loss",
+      "difficulty": "beginner",
+      "duration_weeks": 5,
+      "sessions_per_week": 5,
+      "translations": {
+        "ar": {
+          "title": "خسارة الوزن للرجال ٣٠ يوماً",
+          "description": "ثلاثون يوماً مرقّمة بلا معدات، منها ٢٦ يوم تدريب، والراحة في الأيام ٤ و١١ و١٨ و٢٥. ثلاث دوائر قصيرة تتناوب بين الساقين والدفع، والسحب والجذع، والجسم كله، مع كارديو بلا قفز. التمرين يرفع ما يحرقه الجسم ويحافظ على العضلات، أما نزول الوزن فيعتمد أيضاً على الأكل والنوم، ولا يذيب الدهون من موضع بعينه. البرنامج مناسب لأي شخص مهما كان جنسه."
+        },
+        "en": {
+          "title": "30-day weight loss for men",
+          "description": "Thirty numbered days with no equipment: 26 training days, with rest on days 4, 11, 18 and 25. Three short circuits rotate between legs and pushing, pulling and core, and the whole body, with cardio that never jumps. Training raises the energy you use and keeps muscle; weight loss also depends on food and sleep, and no exercise burns fat from one spot. Anyone can follow this programme."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000413",
+          "week": 1,
+          "day": 1,
+          "workout": "fat-loss-men-30-beginner-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000414",
+          "week": 1,
+          "day": 2,
+          "workout": "fat-loss-men-30-beginner-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000415",
+          "week": 1,
+          "day": 3,
+          "workout": "fat-loss-men-30-beginner-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000416",
+          "week": 1,
+          "day": 5,
+          "workout": "fat-loss-men-30-beginner-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000417",
+          "week": 1,
+          "day": 6,
+          "workout": "fat-loss-men-30-beginner-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000418",
+          "week": 1,
+          "day": 7,
+          "workout": "fat-loss-men-30-beginner-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000419",
+          "week": 2,
+          "day": 1,
+          "workout": "fat-loss-men-30-beginner-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000420",
+          "week": 2,
+          "day": 2,
+          "workout": "fat-loss-men-30-beginner-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000421",
+          "week": 2,
+          "day": 3,
+          "workout": "fat-loss-men-30-beginner-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000422",
+          "week": 2,
+          "day": 5,
+          "workout": "fat-loss-men-30-beginner-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000423",
+          "week": 2,
+          "day": 6,
+          "workout": "fat-loss-men-30-beginner-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000424",
+          "week": 2,
+          "day": 7,
+          "workout": "fat-loss-men-30-beginner-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000425",
+          "week": 3,
+          "day": 1,
+          "workout": "fat-loss-men-30-beginner-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000426",
+          "week": 3,
+          "day": 2,
+          "workout": "fat-loss-men-30-beginner-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000427",
+          "week": 3,
+          "day": 3,
+          "workout": "fat-loss-men-30-beginner-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000428",
+          "week": 3,
+          "day": 5,
+          "workout": "fat-loss-men-30-beginner-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000429",
+          "week": 3,
+          "day": 6,
+          "workout": "fat-loss-men-30-beginner-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000430",
+          "week": 3,
+          "day": 7,
+          "workout": "fat-loss-men-30-beginner-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000431",
+          "week": 4,
+          "day": 1,
+          "workout": "fat-loss-men-30-beginner-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000432",
+          "week": 4,
+          "day": 2,
+          "workout": "fat-loss-men-30-beginner-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000433",
+          "week": 4,
+          "day": 3,
+          "workout": "fat-loss-men-30-beginner-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000434",
+          "week": 4,
+          "day": 5,
+          "workout": "fat-loss-men-30-beginner-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000435",
+          "week": 4,
+          "day": 6,
+          "workout": "fat-loss-men-30-beginner-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000436",
+          "week": 4,
+          "day": 7,
+          "workout": "fat-loss-men-30-beginner-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000437",
+          "week": 5,
+          "day": 1,
+          "workout": "fat-loss-men-30-beginner-w5-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000438",
+          "week": 5,
+          "day": 2,
+          "workout": "fat-loss-men-30-beginner-w5-c"
+        }
+      ],
+      "light_days": [],
+      "rest_days": [
+        4,
+        11,
+        18,
+        25
+      ],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "fat-loss-men-30-intermediate",
+      "program_id": "80000000-0000-4000-8000-0005c0000004",
+      "release_id": "81000000-0000-4000-8000-000d12000017",
+      "goal": "fat_loss",
+      "difficulty": "intermediate",
+      "duration_weeks": 5,
+      "sessions_per_week": 5,
+      "translations": {
+        "ar": {
+          "title": "خسارة الوزن للرجال ٣٠ يوماً",
+          "description": "ثلاثون يوماً مرقّمة بلا معدات، منها ٢٦ يوم تدريب، والراحة في الأيام ٤ و١١ و١٨ و٢٥. ثلاث دوائر قصيرة تتناوب بين الساقين والدفع، والسحب والجذع، والجسم كله، مع كارديو يمكن استبدال القفز فيه ببديل هادئ. التمرين يرفع ما يحرقه الجسم ويحافظ على العضلات، أما نزول الوزن فيعتمد أيضاً على الأكل والنوم، ولا يذيب الدهون من موضع بعينه. البرنامج مناسب لأي شخص مهما كان جنسه."
+        },
+        "en": {
+          "title": "30-day weight loss for men",
+          "description": "Thirty numbered days with no equipment: 26 training days, with rest on days 4, 11, 18 and 25. Three short circuits rotate between legs and pushing, pulling and core, and the whole body, with cardio whose jumps can be swapped for a quiet option. Training raises the energy you use and keeps muscle; weight loss also depends on food and sleep, and no exercise burns fat from one spot. Anyone can follow this programme."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000439",
+          "week": 1,
+          "day": 1,
+          "workout": "fat-loss-men-30-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000440",
+          "week": 1,
+          "day": 2,
+          "workout": "fat-loss-men-30-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000441",
+          "week": 1,
+          "day": 3,
+          "workout": "fat-loss-men-30-intermediate-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000442",
+          "week": 1,
+          "day": 5,
+          "workout": "fat-loss-men-30-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000443",
+          "week": 1,
+          "day": 6,
+          "workout": "fat-loss-men-30-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000444",
+          "week": 1,
+          "day": 7,
+          "workout": "fat-loss-men-30-intermediate-w1-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000445",
+          "week": 2,
+          "day": 1,
+          "workout": "fat-loss-men-30-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000446",
+          "week": 2,
+          "day": 2,
+          "workout": "fat-loss-men-30-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000447",
+          "week": 2,
+          "day": 3,
+          "workout": "fat-loss-men-30-intermediate-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000448",
+          "week": 2,
+          "day": 5,
+          "workout": "fat-loss-men-30-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000449",
+          "week": 2,
+          "day": 6,
+          "workout": "fat-loss-men-30-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000450",
+          "week": 2,
+          "day": 7,
+          "workout": "fat-loss-men-30-intermediate-w2-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000451",
+          "week": 3,
+          "day": 1,
+          "workout": "fat-loss-men-30-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000452",
+          "week": 3,
+          "day": 2,
+          "workout": "fat-loss-men-30-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000453",
+          "week": 3,
+          "day": 3,
+          "workout": "fat-loss-men-30-intermediate-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000454",
+          "week": 3,
+          "day": 5,
+          "workout": "fat-loss-men-30-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000455",
+          "week": 3,
+          "day": 6,
+          "workout": "fat-loss-men-30-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000456",
+          "week": 3,
+          "day": 7,
+          "workout": "fat-loss-men-30-intermediate-w3-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000457",
+          "week": 4,
+          "day": 1,
+          "workout": "fat-loss-men-30-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000458",
+          "week": 4,
+          "day": 2,
+          "workout": "fat-loss-men-30-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000459",
+          "week": 4,
+          "day": 3,
+          "workout": "fat-loss-men-30-intermediate-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000460",
+          "week": 4,
+          "day": 5,
+          "workout": "fat-loss-men-30-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000461",
+          "week": 4,
+          "day": 6,
+          "workout": "fat-loss-men-30-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000462",
+          "week": 4,
+          "day": 7,
+          "workout": "fat-loss-men-30-intermediate-w4-c"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000463",
+          "week": 5,
+          "day": 1,
+          "workout": "fat-loss-men-30-intermediate-w5-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000464",
+          "week": 5,
+          "day": 2,
+          "workout": "fat-loss-men-30-intermediate-w5-c"
+        }
+      ],
+      "light_days": [],
+      "rest_days": [
+        4,
+        11,
+        18,
+        25
+      ],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    }
+  ]
+}

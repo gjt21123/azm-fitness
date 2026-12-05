@@ -1,0 +1,1081 @@
+{
+  "bodyweight-squat__female-uncovered": {
+    "mp4": "bodyweight-squat__female-uncovered__primary_video__v01.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 124446,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "background_corner_rgb": [
+      250,
+      250,
+      250
+    ],
+    "background_delta_e00": 0.0,
+    "poster_bytes": 3058,
+    "poster_vs_frame0_mad": 0.3,
+    "loop_seam_mad": 0.3,
+    "mean_frame_step_mad": 1.03,
+    "render": {
+      "frames": 60,
+      "seconds": 731.6,
+      "per_frame_s": 12.19
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS"
+  },
+  "push-up__female-uncovered": {
+    "mp4": "push-up__female-uncovered__primary_video__v01.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 88046,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "background_corner_rgb": [
+      250,
+      250,
+      250
+    ],
+    "background_delta_e00": 0.0,
+    "poster_bytes": 3556,
+    "poster_vs_frame0_mad": 0.36,
+    "loop_seam_mad": 0.24,
+    "mean_frame_step_mad": 0.43,
+    "render": {
+      "frames": 60,
+      "seconds": 777.3,
+      "per_frame_s": 12.95
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS"
+  },
+  "bodyweight-squat__male": {
+    "mp4": "bodyweight-squat__male__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 123068,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 60,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 7351,
+    "thumbnail_bytes": 1884,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 3288,
+    "poster_vs_frame0_mad": 2.11,
+    "loop_seam_mad": 0.38,
+    "mean_frame_step_mad": 1.0,
+    "render": {
+      "frames": 60,
+      "seconds": 344.1,
+      "per_frame_s": 5.74
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.65,
+    "figure_width_fill_frame0": 0.122,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.125,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.398,
+      "limited_by_envelope": false,
+      "distance_m": 3.889,
+      "camera_height_m": 0.95,
+      "shift": [
+        -0.0915,
+        -0.0108
+      ],
+      "mode": "key"
+    },
+    "cloth": null
+  },
+  "bodyweight-squat__female": {
+    "mp4": "bodyweight-squat__female__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 117241,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 60,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 6684,
+    "thumbnail_bytes": 1760,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 2890,
+    "poster_vs_frame0_mad": 2.1,
+    "loop_seam_mad": 0.28,
+    "mean_frame_step_mad": 0.78,
+    "render": {
+      "frames": 60,
+      "seconds": 361.5,
+      "per_frame_s": 6.02
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.596,
+    "figure_width_fill_frame0": 0.121,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.125,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.398,
+      "limited_by_envelope": false,
+      "distance_m": 3.889,
+      "camera_height_m": 0.95,
+      "shift": [
+        -0.0915,
+        -0.0108
+      ],
+      "mode": "key"
+    },
+    "cloth": {
+      "bake_s": 19.7,
+      "from_cache": true,
+      "frames_simulated": 181,
+      "periods": 3,
+      "goal": 0.5,
+      "blend_frames": 12,
+      "seam_residual_simulated": {
+        "max_m": 0.0183,
+        "mean_m": 0.0007
+      },
+      "seam_residual_rendered": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      }
+    }
+  },
+  "push-up__male": {
+    "mp4": "push-up__male__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 137542,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 60,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 10545,
+    "thumbnail_bytes": 2212,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 4660,
+    "poster_vs_frame0_mad": 2.17,
+    "loop_seam_mad": 0.39,
+    "mean_frame_step_mad": 0.85,
+    "render": {
+      "frames": 60,
+      "seconds": 396.9,
+      "per_frame_s": 6.61
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.369,
+    "figure_width_fill_frame0": 0.939,
+    "framing": {
+      "key_height_fill": 0.405,
+      "key_width_fill": 0.802,
+      "envelope_height_fill": 0.405,
+      "envelope_width_fill": 0.84,
+      "limited_by_envelope": true,
+      "distance_m": 3.003,
+      "camera_height_m": 0.42,
+      "shift": [
+        -0.0124,
+        -0.0095
+      ],
+      "mode": "key"
+    },
+    "cloth": null
+  },
+  "push-up__female": {
+    "mp4": "push-up__female__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 111315,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 60,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 10266,
+    "thumbnail_bytes": 2054,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 4534,
+    "poster_vs_frame0_mad": 2.16,
+    "loop_seam_mad": 0.34,
+    "mean_frame_step_mad": 0.61,
+    "render": {
+      "frames": 60,
+      "seconds": 369.4,
+      "per_frame_s": 6.16
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.324,
+    "figure_width_fill_frame0": 0.939,
+    "framing": {
+      "key_height_fill": 0.405,
+      "key_width_fill": 0.802,
+      "envelope_height_fill": 0.405,
+      "envelope_width_fill": 0.84,
+      "limited_by_envelope": true,
+      "distance_m": 3.003,
+      "camera_height_m": 0.42,
+      "shift": [
+        -0.0124,
+        -0.0095
+      ],
+      "mode": "key"
+    },
+    "cloth": {
+      "bake_s": 11.1,
+      "from_cache": false,
+      "frames_simulated": 181,
+      "periods": 3,
+      "goal": 0.3,
+      "blend_frames": 12,
+      "seam_residual_simulated": {
+        "max_m": 0.0001,
+        "mean_m": 0.0
+      },
+      "seam_residual_rendered": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      }
+    }
+  },
+  "dead-bug__male": {
+    "mp4": "dead-bug__male__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 109549,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 120,
+    "repeats": 1,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 9060,
+    "thumbnail_bytes": 1670,
+    "grounding_m": 0.2439,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 3688,
+    "poster_vs_frame0_mad": 2.16,
+    "loop_seam_mad": 0.27,
+    "mean_frame_step_mad": 0.73,
+    "render": {
+      "frames": 120,
+      "seconds": 701.5,
+      "per_frame_s": 5.85
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.34,
+    "figure_width_fill_frame0": 0.983,
+    "framing": {
+      "key_height_fill": 0.334,
+      "key_width_fill": 0.544,
+      "envelope_height_fill": 0.336,
+      "envelope_width_fill": 0.84,
+      "limited_by_envelope": true,
+      "distance_m": 3.624,
+      "camera_height_m": 0.42,
+      "shift": [
+        0.0038,
+        0.0035
+      ],
+      "mode": "key"
+    },
+    "cloth": null
+  },
+  "dead-bug__female": {
+    "mp4": "dead-bug__female__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 113759,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 120,
+    "repeats": 1,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 9500,
+    "thumbnail_bytes": 1656,
+    "grounding_m": 0.2399,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 3572,
+    "poster_vs_frame0_mad": 2.16,
+    "loop_seam_mad": 0.28,
+    "mean_frame_step_mad": 0.64,
+    "render": {
+      "frames": 120,
+      "seconds": 704.3,
+      "per_frame_s": 5.87
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.303,
+    "figure_width_fill_frame0": 0.983,
+    "framing": {
+      "key_height_fill": 0.334,
+      "key_width_fill": 0.544,
+      "envelope_height_fill": 0.336,
+      "envelope_width_fill": 0.84,
+      "limited_by_envelope": true,
+      "distance_m": 3.624,
+      "camera_height_m": 0.42,
+      "shift": [
+        0.0038,
+        0.0035
+      ],
+      "mode": "key"
+    },
+    "cloth": {
+      "bake_s": 59.6,
+      "from_cache": false,
+      "frames_simulated": 361,
+      "periods": 3,
+      "goal": 0.08,
+      "blend_frames": 12,
+      "seam_residual_simulated": {
+        "max_m": 0.0475,
+        "mean_m": 0.0022
+      },
+      "seam_residual_rendered": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      }
+    }
+  },
+  "reverse-lunge__male": {
+    "mp4": "reverse-lunge__male__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "150",
+      "duration": 5.0,
+      "size": 142275,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 75,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 7308,
+    "thumbnail_bytes": 1804,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 3178,
+    "poster_vs_frame0_mad": 2.09,
+    "loop_seam_mad": 0.27,
+    "mean_frame_step_mad": 1.01,
+    "render": {
+      "frames": 75,
+      "seconds": 708.6,
+      "per_frame_s": 9.45
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.65,
+    "figure_width_fill_frame0": 0.147,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.15,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.415,
+      "limited_by_envelope": false,
+      "distance_m": 3.853,
+      "camera_height_m": 0.95,
+      "shift": [
+        0.1382,
+        0.0051
+      ],
+      "mode": "key"
+    },
+    "cloth": null
+  },
+  "reverse-lunge__female": {
+    "mp4": "reverse-lunge__female__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "150",
+      "duration": 5.0,
+      "size": 142810,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 75,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 6735,
+    "thumbnail_bytes": 1798,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 2898,
+    "poster_vs_frame0_mad": 2.08,
+    "loop_seam_mad": 0.23,
+    "mean_frame_step_mad": 0.86,
+    "render": {
+      "frames": 75,
+      "seconds": 713.4,
+      "per_frame_s": 9.51
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.599,
+    "figure_width_fill_frame0": 0.133,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.15,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.415,
+      "limited_by_envelope": false,
+      "distance_m": 3.853,
+      "camera_height_m": 0.95,
+      "shift": [
+        0.1382,
+        0.0051
+      ],
+      "mode": "key"
+    },
+    "cloth": {
+      "bake_s": 22.7,
+      "frames_simulated": 226,
+      "periods": 3,
+      "goal": 0.3,
+      "blend_frames": 12,
+      "seam_residual_simulated": {
+        "max_m": 0.0026,
+        "mean_m": 0.0003
+      },
+      "seam_residual_rendered": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      }
+    }
+  },
+  "resistance-band-lateral-raise__male": {
+    "mp4": "resistance-band-lateral-raise__male__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "132",
+      "duration": 4.4,
+      "size": 135351,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 66,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 10188,
+    "thumbnail_bytes": 2682,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 4608,
+    "poster_vs_frame0_mad": 2.19,
+    "loop_seam_mad": 0.36,
+    "mean_frame_step_mad": 0.62,
+    "render": {
+      "frames": 66,
+      "seconds": 459.3,
+      "per_frame_s": 6.96
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.649,
+    "figure_width_fill_frame0": 0.203,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.204,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.587,
+      "limited_by_envelope": false,
+      "distance_m": 3.743,
+      "camera_height_m": 1.3,
+      "shift": [
+        -0.0001,
+        0.002
+      ],
+      "mode": "key"
+    },
+    "cloth": null
+  },
+  "resistance-band-lateral-raise__female": {
+    "mp4": "resistance-band-lateral-raise__female__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "132",
+      "duration": 4.4,
+      "size": 123390,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 66,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 8466,
+    "thumbnail_bytes": 2346,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 3872,
+    "poster_vs_frame0_mad": 2.15,
+    "loop_seam_mad": 0.3,
+    "mean_frame_step_mad": 0.48,
+    "render": {
+      "frames": 66,
+      "seconds": 447.0,
+      "per_frame_s": 6.77
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.599,
+    "figure_width_fill_frame0": 0.175,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.204,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.587,
+      "limited_by_envelope": false,
+      "distance_m": 3.743,
+      "camera_height_m": 1.3,
+      "shift": [
+        -0.0001,
+        0.002
+      ],
+      "mode": "key"
+    },
+    "cloth": {
+      "bake_s": 7.8,
+      "from_cache": false,
+      "frames_simulated": 199,
+      "periods": 3,
+      "goal": 0.3,
+      "blend_frames": 12,
+      "seam_residual_simulated": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      },
+      "seam_residual_rendered": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      }
+    }
+  },
+  "kneeling-hip-flexor-stretch__male": {
+    "mp4": "kneeling-hip-flexor-stretch__male__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 83543,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 120,
+    "repeats": 1,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 12055,
+    "thumbnail_bytes": 2538,
+    "grounding_m": 0.0655,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 5438,
+    "poster_vs_frame0_mad": 2.18,
+    "loop_seam_mad": 0.36,
+    "mean_frame_step_mad": 0.09,
+    "render": {
+      "frames": 120,
+      "seconds": 728.9,
+      "per_frame_s": 6.07
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.679,
+    "figure_width_fill_frame0": 0.978,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.678,
+      "envelope_height_fill": 0.653,
+      "envelope_width_fill": 0.678,
+      "limited_by_envelope": false,
+      "distance_m": 2.806,
+      "camera_height_m": 0.65,
+      "shift": [
+        -0.0128,
+        -0.0086
+      ],
+      "mode": "key"
+    },
+    "cloth": null
+  },
+  "kneeling-hip-flexor-stretch__female": {
+    "mp4": "kneeling-hip-flexor-stretch__female__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "120",
+      "duration": 4.0,
+      "size": 92381,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 120,
+    "repeats": 1,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 11431,
+    "thumbnail_bytes": 2532,
+    "grounding_m": 0.0709,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 5148,
+    "poster_vs_frame0_mad": 2.18,
+    "loop_seam_mad": 0.38,
+    "mean_frame_step_mad": 0.12,
+    "render": {
+      "frames": 120,
+      "seconds": 719.2,
+      "per_frame_s": 5.99
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.643,
+    "figure_width_fill_frame0": 0.978,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.678,
+      "envelope_height_fill": 0.653,
+      "envelope_width_fill": 0.678,
+      "limited_by_envelope": false,
+      "distance_m": 2.806,
+      "camera_height_m": 0.65,
+      "shift": [
+        -0.0128,
+        -0.0086
+      ],
+      "mode": "key"
+    },
+    "cloth": {
+      "bake_s": 27.8,
+      "from_cache": false,
+      "frames_simulated": 361,
+      "periods": 3,
+      "goal": 0.3,
+      "blend_frames": 12,
+      "seam_residual_simulated": {
+        "max_m": 0.0326,
+        "mean_m": 0.0014
+      },
+      "seam_residual_rendered": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      }
+    }
+  },
+  "dumbbell-biceps-curl__male": {
+    "mp4": "dumbbell-biceps-curl__male__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "144",
+      "duration": 4.8,
+      "size": 111098,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 72,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 8351,
+    "thumbnail_bytes": 2326,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 4014,
+    "poster_vs_frame0_mad": 2.13,
+    "loop_seam_mad": 0.23,
+    "mean_frame_step_mad": 0.49,
+    "render": {
+      "frames": 72,
+      "seconds": 707.6,
+      "per_frame_s": 9.83
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.65,
+    "figure_width_fill_frame0": 0.232,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.232,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.296,
+      "limited_by_envelope": false,
+      "distance_m": 3.763,
+      "camera_height_m": 0.95,
+      "shift": [
+        -0.0207,
+        -0.0074
+      ],
+      "mode": "key"
+    },
+    "cloth": null
+  },
+  "dumbbell-biceps-curl__female": {
+    "mp4": "dumbbell-biceps-curl__female__primary_video__v02.mp4",
+    "crf": 20,
+    "ffprobe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 720,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "nb_frames": "144",
+      "duration": 4.8,
+      "size": 106138,
+      "audio_streams": 0,
+      "faststart": true
+    },
+    "unique_frames": 72,
+    "repeats": 2,
+    "background_hex": "#F4F0E8",
+    "poster_jpg_bytes": 7598,
+    "thumbnail_bytes": 2208,
+    "grounding_m": null,
+    "background_corner_rgb": [
+      242,
+      237,
+      230
+    ],
+    "background_delta_e00": 0.98,
+    "poster_bytes": 3528,
+    "poster_vs_frame0_mad": 2.1,
+    "loop_seam_mad": 0.19,
+    "mean_frame_step_mad": 0.37,
+    "render": {
+      "frames": 72,
+      "seconds": 657.0,
+      "per_frame_s": 9.13
+    },
+    "samples": 32,
+    "blender": "5.2.3 LTS",
+    "device": "CPU (4 threads)",
+    "figure_height_fill_frame0": 0.6,
+    "figure_width_fill_frame0": 0.207,
+    "framing": {
+      "key_height_fill": 0.65,
+      "key_width_fill": 0.232,
+      "envelope_height_fill": 0.65,
+      "envelope_width_fill": 0.296,
+      "limited_by_envelope": false,
+      "distance_m": 3.763,
+      "camera_height_m": 0.95,
+      "shift": [
+        -0.0207,
+        -0.0074
+      ],
+      "mode": "key"
+    },
+    "cloth": {
+      "bake_s": 8.4,
+      "frames_simulated": 217,
+      "periods": 3,
+      "goal": 0.3,
+      "blend_frames": 12,
+      "seam_residual_simulated": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      },
+      "seam_residual_rendered": {
+        "max_m": 0.0,
+        "mean_m": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "rule": "E.3-3",
+  "also": [
+    "schedule"
+  ],
+  "expect": "sessions_per_week is 6 but 28 workout days over 4 weeks round to 7",
+  "why": "sessions_per_week that is not workout days divided by weeks",
+  "patch": [
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "sessions_per_week"
+      ],
+      "value": 6
+    }
+  ]
+}

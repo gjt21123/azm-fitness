@@ -1,0 +1,18 @@
+{
+  "import_id": "24112400-0000-4000-8000-000000000001",
+  "request": {
+    "mode": "merge",
+    "approval": {
+      "approved_by": "AZM product owner (D-062)",
+      "evidence": "https://github.com/gjt21123/azm/issues/24#issuecomment-6765860643",
+      "revision": "D-062 / accepted B49 p057 delta"
+    },
+    "programs": [
+      {
+        "program": "personal-plan-beginner-full-body",
+        "expected_hash": "88a72422c037890d219f0fe84dddf36bf445f942240f86e01ea875f900f4b025",
+        "decisions": [{ "tab": "muscle_building", "decision": "include" }]
+      }
+    ]
+  }
+}

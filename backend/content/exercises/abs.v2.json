@@ -1,0 +1,5258 @@
+{
+  "format": 2,
+  "shard": "abs",
+  "row": "CNT4a",
+  "id_block": {
+    "from": 1001,
+    "to": 1999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "CNT4a (RFC-0009 §B.1, §D.1): 50 new abs and core exercises, ex-1001 ... ex-1050: 5 warm-ups, 10 stretches and breathing drills, 35 training moves; 21 beginner, 20 intermediate and 9 advanced; 46 equipment-free. AZM wrote every name, step, cue, breathing cue, mistake and alias; nothing is copied from the design reference or any other app. AI-drafted; unapproved until the coach (and the physiotherapist where flagged) sign (§E). CNT7 (CNT5c-F01) adds ex-1051 pelvic-floor-contraction, AZM-authored, physiotherapist review required.",
+  "notes": [
+    "Includes the CONTENT_PLAN_V2 §3.2 abs and core slugs (knee-plank, knee-side-plank, reverse-crunch, bicycle-crunch, plank-shoulder-taps), the advanced core moves CNT1 asked for (hollow-body-hold, v-up), torso-twist, standing-knee-to-elbow, sphinx-stretch and diaphragmatic-breathing (§B.1: the abs row includes diaphragmatic breathing). Other rows must not author these slugs.",
+    "Every high-impact entry (cross-body-mountain-climber, plank-jack) has a no-jump swap in this shard.",
+    "Abs content makes no spot-reduction promise (CONTENT_PLAN_V2 rule 8).",
+    "CNT7 (CNT5c-F01): pelvic-floor-contraction (ex-1051) is the library's pelvic-floor contraction; counted in repetitions of a five-second squeeze and release, so hold is false."
+  ],
+  "entries": [
+    {
+      "slug": "torso-twist",
+      "media_key": "ex-1001",
+      "exercise_id": "60000000-0000-4000-8000-000000001001",
+      "release_id": "61000000-0000-4000-8000-000000001001",
+      "media_asset_id": "62000000-0000-4000-8000-000000001001",
+      "area": "abs",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-side-bend"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "لفّ الجذع واقفاً",
+          "summary": "إحماء يحرّك العمود الفقري بالدوران ويهيّئ عضلات الخصر قبل التمرين.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والذراعان مثنيتان أمام الصدر.",
+            "لفّ الصدر والكتفين نحو جهة مع بقاء الحوض متجهاً للأمام.",
+            "العودة عبر المنتصف واللف نحو الجهة الأخرى بإيقاع مريح."
+          ],
+          "coaching_cues": [
+            "الدوران من الصدر لا من الركبتين",
+            "زيادة المدى تدريجياً مع كل تكرار"
+          ],
+          "breathing_cue": "تنفّس بشكل طبيعي مع إيقاع الدوران.",
+          "common_mistakes": [
+            "لفّ الحوض والركبتين مع الجذع.",
+            "الدوران بقوة وسرعة من البداية."
+          ],
+          "search_aliases": [
+            "تويست واقف",
+            "لف الخصر"
+          ]
+        },
+        "en": {
+          "name": "Standing torso twist",
+          "summary": "A warm-up that rotates the spine and wakes up the waist muscles before training.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the arms bent in front of the chest.",
+            "Turn the chest and shoulders to one side while the hips keep facing forward.",
+            "Come back through the middle and turn to the other side at an easy pace."
+          ],
+          "coaching_cues": [
+            "Turn from the chest, not the knees",
+            "Let the range grow a little with each rep"
+          ],
+          "breathing_cue": "Breathe normally with the rhythm of the turns.",
+          "common_mistakes": [
+            "Turning the hips and knees with the trunk.",
+            "Twisting hard and fast from the first rep."
+          ],
+          "search_aliases": [
+            "standing twist",
+            "trunk rotation"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-side-bend",
+      "media_key": "ex-1002",
+      "exercise_id": "60000000-0000-4000-8000-000000001002",
+      "release_id": "61000000-0000-4000-8000-000000001002",
+      "media_asset_id": "62000000-0000-4000-8000-000000001002",
+      "area": "abs",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "torso-twist"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "الميل الجانبي واقفاً",
+          "summary": "حركة إحماء تمدّ جانبي الجذع بالتناوب وتهيّئ عضلات الخصر.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين وإحدى الذراعين ممدودة فوق الرأس.",
+            "الميل نحو الجهة المقابلة كأن الذراع ترسم قوساً فوق الرأس.",
+            "العودة إلى المنتصف وتبديل الذراع والميل إلى الجهة الأخرى."
+          ],
+          "coaching_cues": [
+            "الميل إلى الجانب لا إلى الأمام",
+            "إبقاء الوركين فوق القدمين"
+          ],
+          "breathing_cue": "زفير مع الميل، وشهيق مع العودة إلى المنتصف.",
+          "common_mistakes": [
+            "دوران الصدر نحو الأرض أثناء الميل.",
+            "دفع الحوض بعيداً إلى الجانب."
+          ],
+          "search_aliases": [
+            "ميل الخصر",
+            "سايد بند"
+          ]
+        },
+        "en": {
+          "name": "Standing side bend",
+          "summary": "A warm-up that lengthens each side of the trunk in turn and readies the waist muscles.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and one arm reaching overhead.",
+            "Lean toward the opposite side as if the arm draws an arc over the head.",
+            "Return to the middle, switch arms and lean to the other side."
+          ],
+          "coaching_cues": [
+            "Lean sideways, not forward",
+            "Keep the hips stacked over the feet"
+          ],
+          "breathing_cue": "Breathe out as you lean and in as you return to the middle.",
+          "common_mistakes": [
+            "Rolling the chest toward the floor as you lean.",
+            "Pushing the hips far out to the side."
+          ],
+          "search_aliases": [
+            "side bends",
+            "standing lateral bend"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-knee-to-elbow",
+      "media_key": "ex-1003",
+      "exercise_id": "60000000-0000-4000-8000-000000001003",
+      "release_id": "61000000-0000-4000-8000-000000001003",
+      "media_asset_id": "62000000-0000-4000-8000-000000001003",
+      "area": "abs",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "low",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "obliques",
+          "role": "secondary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 16,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "mountain-climber"
+        ],
+        "similar": [
+          "standing-oblique-crunch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "الركبة إلى المرفق واقفاً",
+          "summary": "إحماء قليل الصدمة يرفع النبض ويشغّل الجذع بتقريب الركبة من المرفق المقابل.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين واليدان خلف الرأس بخفة.",
+            "رفع ركبة نحو المرفق المقابل مع لفّ بسيط للجذع.",
+            "إنزال القدم بهدوء والتبديل إلى الجهة الأخرى بإيقاع ثابت."
+          ],
+          "coaching_cues": [
+            "القدم تهبط بهدوء دون قفز",
+            "الصدر مرفوع والظهر طويل"
+          ],
+          "breathing_cue": "زفير عند تقريب الركبة من المرفق، وشهيق عند إنزالها.",
+          "common_mistakes": [
+            "سحب الرقبة باليدين.",
+            "انحناء الظهر لملاقاة الركبة."
+          ],
+          "search_aliases": [
+            "ني تو البو",
+            "ركبة لكوع"
+          ]
+        },
+        "en": {
+          "name": "Standing knee-to-elbow",
+          "summary": "A low-impact warm-up that raises the heart rate and works the trunk by bringing a knee toward the opposite elbow.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the hands resting lightly behind the head.",
+            "Lift one knee toward the opposite elbow with a small turn of the trunk.",
+            "Lower the foot softly and switch sides at a steady rhythm."
+          ],
+          "coaching_cues": [
+            "Land softly without jumping",
+            "Keep the chest up and the back long"
+          ],
+          "breathing_cue": "Breathe out as knee and elbow meet and in as you lower.",
+          "common_mistakes": [
+            "Pulling on the neck with the hands.",
+            "Hunching the back to reach the knee."
+          ],
+          "search_aliases": [
+            "standing cross crunch",
+            "knee to elbow"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pelvic-tilt",
+      "media_key": "ex-1004",
+      "exercise_id": "60000000-0000-4000-8000-000000001004",
+      "release_id": "61000000-0000-4000-8000-000000001004",
+      "media_asset_id": "62000000-0000-4000-8000-000000001004",
+      "area": "abs",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "dead-bug"
+        ],
+        "similar": [
+          "diaphragmatic-breathing"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back mobility: the physiotherapist checks the cue on range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إمالة الحوض مستلقياً",
+          "summary": "حركة صغيرة تعلّم التحكم بالحوض وأسفل الظهر وتهيّئ الجذع للتمرين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والقدمان على الأرض.",
+            "شدّ البطن بلطف وتسطيح أسفل الظهر على الأرض بإمالة الحوض.",
+            "إرخاء الحوض للعودة إلى الوضع الطبيعي دون رفع الظهر بقوة."
+          ],
+          "coaching_cues": [
+            "الحركة صغيرة وبطيئة",
+            "الأرداف مرتاحة والبطن يعمل"
+          ],
+          "breathing_cue": "زفير مع تسطيح الظهر، وشهيق مع الإرخاء.",
+          "common_mistakes": [
+            "رفع الحوض عن الأرض كأنه جسر.",
+            "دفع الأرض بالقدمين بدل شد البطن."
+          ],
+          "search_aliases": [
+            "بلفك تلت",
+            "تحريك الحوض"
+          ]
+        },
+        "en": {
+          "name": "Lying pelvic tilt",
+          "summary": "A small movement that teaches control of the pelvis and lower back and readies the trunk for training.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the feet on the floor.",
+            "Gently brace the abs and flatten the lower back into the floor by tilting the pelvis.",
+            "Relax the pelvis back to neutral without arching hard."
+          ],
+          "coaching_cues": [
+            "Keep it small and slow",
+            "Relax the glutes and let the abs do the work"
+          ],
+          "breathing_cue": "Breathe out as the back flattens and in as you relax.",
+          "common_mistakes": [
+            "Lifting the hips off the floor like a bridge.",
+            "Pushing through the feet instead of using the abs."
+          ],
+          "search_aliases": [
+            "pelvic tilts",
+            "posterior tilt"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "alternating-toe-touch",
+      "media_key": "ex-1005",
+      "exercise_id": "60000000-0000-4000-8000-000000001005",
+      "release_id": "61000000-0000-4000-8000-000000001005",
+      "media_asset_id": "62000000-0000-4000-8000-000000001005",
+      "area": "abs",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "torso-twist"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded hinge with rotation: the physiotherapist checks the depth cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "لمس القدم المقابلة بالتناوب",
+          "summary": "إحماء يجمع ثني الورك مع الدوران ليهيّئ الخصر والفخذ الخلفي.",
+          "instruction_steps": [
+            "الوقوف والقدمان أوسع من الكتفين والذراعان ممدودتان إلى الجانبين.",
+            "ثني الورك ولفّ الجذع لمدّ اليد نحو القدم المقابلة بقدر مريح.",
+            "العودة إلى الوقوف ثم التبديل إلى الجهة الأخرى."
+          ],
+          "coaching_cues": [
+            "ثني الركبتين قليلاً إن شدّ الفخذ الخلفي",
+            "النزول بقدر ما يسمح الظهر المستقيم"
+          ],
+          "breathing_cue": "زفير مع النزول، وشهيق مع العودة.",
+          "common_mistakes": [
+            "تقويس الظهر للوصول إلى القدم بأي ثمن.",
+            "الحركة السريعة المرتدة."
+          ],
+          "search_aliases": [
+            "ويندميل",
+            "لمس أصابع القدم"
+          ]
+        },
+        "en": {
+          "name": "Alternating toe touch",
+          "summary": "A warm-up that pairs a hip hinge with a twist to ready the waist and the hamstrings.",
+          "instruction_steps": [
+            "Stand with the feet wider than the shoulders and the arms out to the sides.",
+            "Hinge at the hips and turn to reach one hand toward the opposite foot as far as is comfortable.",
+            "Return to standing, then switch sides."
+          ],
+          "coaching_cues": [
+            "Soften the knees if the hamstrings pull",
+            "Go only as low as a long back allows"
+          ],
+          "breathing_cue": "Breathe out as you reach down and in as you rise.",
+          "common_mistakes": [
+            "Rounding the back to touch the foot at any cost.",
+            "Bouncing quickly at the bottom."
+          ],
+          "search_aliases": [
+            "windmill",
+            "cross toe touch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "diaphragmatic-breathing",
+      "media_key": "ex-1006",
+      "exercise_id": "60000000-0000-4000-8000-000000001006",
+      "release_id": "61000000-0000-4000-8000-000000001006",
+      "media_asset_id": "62000000-0000-4000-8000-000000001006",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 60
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "crocodile-breathing"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "تنفّس بطني (حجابي)",
+          "summary": "تنفّس بطيء يحرّك البطن بدل الكتفين ويساعد الجسم على الهدوء بعد التمرين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان، ويد على الصدر وأخرى على البطن.",
+            "شهيق بطيء من الأنف يرفع اليد التي على البطن بينما تبقى يد الصدر شبه ثابتة.",
+            "زفير أطول من الفم ببطء مع ترك البطن ينخفض."
+          ],
+          "coaching_cues": [
+            "الكتفان مرتاحتان",
+            "الزفير أطول من الشهيق"
+          ],
+          "breathing_cue": "شهيق نحو أربع عدّات وزفير نحو ست عدّات.",
+          "common_mistakes": [
+            "رفع الكتفين مع كل شهيق.",
+            "التنفس بسرعة لإنهاء المدة."
+          ],
+          "search_aliases": [
+            "تنفس عميق",
+            "تنفس حجابي"
+          ]
+        },
+        "en": {
+          "name": "Diaphragmatic breathing",
+          "summary": "Slow breathing that moves the belly rather than the shoulders and helps the body settle after training.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent, one hand on the chest and one on the belly.",
+            "Breathe in slowly through the nose so the belly hand rises while the chest hand stays almost still.",
+            "Breathe out longer through the mouth and let the belly fall."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders relaxed",
+            "Make the out-breath longer than the in-breath"
+          ],
+          "breathing_cue": "In for about four counts, out for about six.",
+          "common_mistakes": [
+            "Lifting the shoulders on every breath in.",
+            "Breathing fast to get through the time."
+          ],
+          "search_aliases": [
+            "belly breathing",
+            "deep breathing"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "crocodile-breathing",
+      "media_key": "ex-1007",
+      "exercise_id": "60000000-0000-4000-8000-000000001007",
+      "release_id": "61000000-0000-4000-8000-000000001007",
+      "media_asset_id": "62000000-0000-4000-8000-000000001007",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 60
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "diaphragmatic-breathing"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "التنفس على البطن",
+          "summary": "تنفّس هادئ على البطن يوجّه الهواء نحو جانبي الجذع وأسفل الظهر لإرخائهما.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والجبهة مسنودة على ظهر الكفين.",
+            "شهيق بطيء من الأنف مع الإحساس بتمدد أسفل الظهر وجانبي الخصر.",
+            "زفير طويل مع ترك الجسم يرتخي على الأرض."
+          ],
+          "coaching_cues": [
+            "الرقبة مرتاحة على الكفين",
+            "الإحساس بالبطن يضغط الأرض مع الشهيق"
+          ],
+          "breathing_cue": "شهيق هادئ من الأنف، وزفير أطول منه.",
+          "common_mistakes": [
+            "حبس النفس بين الشهيق والزفير.",
+            "رفع الرأس عن الكفين."
+          ],
+          "search_aliases": [
+            "تنفس التمساح",
+            "تنفس منبطح"
+          ]
+        },
+        "en": {
+          "name": "Prone belly breathing",
+          "summary": "Calm breathing lying face down that sends the air into the sides of the trunk and the lower back to relax them.",
+          "instruction_steps": [
+            "Lie on your front with the forehead resting on the backs of the hands.",
+            "Breathe in slowly through the nose and feel the lower back and the sides of the waist expand.",
+            "Breathe out long and let the body sink into the floor."
+          ],
+          "coaching_cues": [
+            "Let the neck rest on the hands",
+            "Feel the belly press into the floor as you breathe in"
+          ],
+          "breathing_cue": "Breathe in gently through the nose and out for longer.",
+          "common_mistakes": [
+            "Holding the breath between in and out.",
+            "Lifting the head off the hands."
+          ],
+          "search_aliases": [
+            "crocodile breathing",
+            "prone breathing"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sphinx-stretch",
+      "media_key": "ex-1008",
+      "exercise_id": "60000000-0000-4000-8000-000000001008",
+      "release_id": "61000000-0000-4000-8000-000000001008",
+      "media_asset_id": "62000000-0000-4000-8000-000000001008",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "cobra-stretch"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "spinal extension: the physiotherapist checks who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة أبو الهول",
+          "summary": "إطالة لطيفة لعضلات البطن الأمامية بالاستناد على الساعدين على البطن.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والمرفقان تحت الكتفين والساعدان على الأرض.",
+            "رفع الصدر بلطف بالاستناد على الساعدين مع بقاء الحوض على الأرض.",
+            "إرخاء الأرداف والثبات مع تنفس هادئ ثم النزول ببطء."
+          ],
+          "coaching_cues": [
+            "الكتفان بعيدتان عن الأذنين",
+            "التوقف إن ظهر ألم في أسفل الظهر"
+          ],
+          "breathing_cue": "تنفّس ببطء وعمق طوال الثبات.",
+          "common_mistakes": [
+            "رفع الحوض عن الأرض.",
+            "رمي الرأس إلى الخلف."
+          ],
+          "search_aliases": [
+            "سفنكس",
+            "إطالة البطن على الساعدين"
+          ]
+        },
+        "en": {
+          "name": "Sphinx stretch",
+          "summary": "A gentle stretch for the front of the trunk, resting on the forearms while lying face down.",
+          "instruction_steps": [
+            "Lie on your front with the elbows under the shoulders and the forearms on the floor.",
+            "Lift the chest gently onto the forearms while the hips stay on the floor.",
+            "Relax the glutes, hold with calm breathing, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders away from the ears",
+            "Stop if the lower back hurts"
+          ],
+          "breathing_cue": "Breathe slowly and deeply through the hold.",
+          "common_mistakes": [
+            "Lifting the hips off the floor.",
+            "Throwing the head back."
+          ],
+          "search_aliases": [
+            "sphinx pose",
+            "forearm ab stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cobra-stretch",
+      "media_key": "ex-1009",
+      "exercise_id": "60000000-0000-4000-8000-000000001009",
+      "release_id": "61000000-0000-4000-8000-000000001009",
+      "media_asset_id": "62000000-0000-4000-8000-000000001009",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "sphinx-stretch"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "deeper spinal extension: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الكوبرا",
+          "summary": "إطالة أعمق لعضلات البطن بدفع الصدر للأعلى بالكفين مع بقاء الحوض على الأرض.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والكفان على الأرض بجانب الصدر.",
+            "دفع الأرض بالكفين لرفع الصدر بقدر مريح مع بقاء الحوض ملامساً للأرض.",
+            "الثبات مع تنفس هادئ ثم النزول ببطء."
+          ],
+          "coaching_cues": [
+            "المرفقان مثنيان قليلاً إن ضغط أسفل الظهر",
+            "النظر إلى الأمام لا إلى السقف"
+          ],
+          "breathing_cue": "شهيق مع الرفع، ثم تنفّس هادئ طوال الثبات.",
+          "common_mistakes": [
+            "قفل المرفقين والارتفاع أكثر من اللازم.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "كوبرا",
+            "إطالة الثعبان"
+          ]
+        },
+        "en": {
+          "name": "Cobra stretch",
+          "summary": "A deeper stretch for the front of the trunk, pressing the chest up with the hands while the hips stay down.",
+          "instruction_steps": [
+            "Lie on your front with the palms on the floor beside the chest.",
+            "Press the floor away to lift the chest as far as is comfortable while the hips stay on the floor.",
+            "Hold with calm breathing, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Keep the elbows soft if the lower back pinches",
+            "Look ahead, not at the ceiling"
+          ],
+          "breathing_cue": "Breathe in as you lift, then calmly through the hold.",
+          "common_mistakes": [
+            "Locking the elbows and lifting too high.",
+            "Shrugging the shoulders to the ears."
+          ],
+          "search_aliases": [
+            "cobra",
+            "prone press-up stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "supine-spinal-twist",
+      "media_key": "ex-1010",
+      "exercise_id": "60000000-0000-4000-8000-000000001010",
+      "release_id": "61000000-0000-4000-8000-000000001010",
+      "media_asset_id": "62000000-0000-4000-8000-000000001010",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "seated-spinal-twist"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "rotation under gravity: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "لفّ العمود الفقري مستلقياً",
+          "summary": "إطالة هادئة لجانبي الخصر وأسفل الظهر بإسقاط الركبتين إلى جهة.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والذراعان ممدودتان إلى الجانبين.",
+            "إسقاط الركبتين معاً نحو جهة مع بقاء الكتفين على الأرض.",
+            "الثبات مع تنفس هادئ ثم العودة إلى المنتصف؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الكتفان تبقيان على الأرض",
+            "وسادة تحت الركبتين إن لم تصلا إلى الأرض"
+          ],
+          "breathing_cue": "زفير طويل يساعد الركبتين على النزول أكثر.",
+          "common_mistakes": [
+            "دفع الركبتين نحو الأرض باليد بقوة.",
+            "رفع الكتف المقابل عن الأرض."
+          ],
+          "search_aliases": [
+            "تويست مستلقي",
+            "لف الظهر على الأرض"
+          ]
+        },
+        "en": {
+          "name": "Supine spinal twist",
+          "summary": "A calm stretch for the sides of the waist and the lower back, letting both knees fall to one side.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the arms out to the sides.",
+            "Let both knees fall to one side while the shoulders stay on the floor.",
+            "Hold with calm breathing, then return to the middle; the time is per side."
+          ],
+          "coaching_cues": [
+            "Keep both shoulders down",
+            "Rest the knees on a cushion if they do not reach the floor"
+          ],
+          "breathing_cue": "A long breath out helps the knees sink a little further.",
+          "common_mistakes": [
+            "Forcing the knees down with the hand.",
+            "Lifting the opposite shoulder off the floor."
+          ],
+          "search_aliases": [
+            "lying twist",
+            "supine twist"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-spinal-twist",
+      "media_key": "ex-1011",
+      "exercise_id": "60000000-0000-4000-8000-000000001011",
+      "release_id": "61000000-0000-4000-8000-000000001011",
+      "media_asset_id": "62000000-0000-4000-8000-000000001011",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "supine-spinal-twist"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "لفّ الجذع جلوساً",
+          "summary": "إطالة للخصر وأعلى الظهر في الجلوس بلفّ الصدر نحو الركبة المثنية.",
+          "instruction_steps": [
+            "الجلوس على الأرض والساقان ممدودتان، ثم ثني ركبة ووضع القدم بجانب الركبة الأخرى.",
+            "لفّ الصدر نحو الركبة المثنية مع وضع اليد خلف الحوض للدعم.",
+            "الثبات والظهر طويل ثم العودة ببطء؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الطول أولاً ثم الدوران",
+            "الرأس يتبع الصدر بلطف"
+          ],
+          "breathing_cue": "شهيق للطول، وزفير للدوران قليلاً أكثر.",
+          "common_mistakes": [
+            "انحناء الظهر أثناء الدوران.",
+            "سحب الركبة بقوة لزيادة اللف."
+          ],
+          "search_aliases": [
+            "تويست جلوس",
+            "لف جالس"
+          ]
+        },
+        "en": {
+          "name": "Seated spinal twist",
+          "summary": "A seated stretch for the waist and upper back, turning the chest toward the bent knee.",
+          "instruction_steps": [
+            "Sit with the legs long, then bend one knee and place that foot beside the other knee.",
+            "Turn the chest toward the bent knee with the hand behind the hips for support.",
+            "Hold with a long back, then unwind slowly; the time is per side."
+          ],
+          "coaching_cues": [
+            "Lengthen first, then turn",
+            "Let the head follow the chest gently"
+          ],
+          "breathing_cue": "Breathe in to lengthen and out to turn a little further.",
+          "common_mistakes": [
+            "Slumping the back while turning.",
+            "Yanking the knee to force the twist."
+          ],
+          "search_aliases": [
+            "seated twist",
+            "sitting twist stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-side-stretch",
+      "media_key": "ex-1012",
+      "exercise_id": "60000000-0000-4000-8000-000000001012",
+      "release_id": "61000000-0000-4000-8000-000000001012",
+      "media_asset_id": "62000000-0000-4000-8000-000000001012",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-side-bend"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الجانب واقفاً",
+          "summary": "إطالة ثابتة لجانب الجذع والظهر العريض بمدّ الذراع فوق الرأس.",
+          "instruction_steps": [
+            "الوقوف والقدمان متقاربتان ورفع ذراع فوق الرأس.",
+            "الميل بلطف نحو الجهة المقابلة حتى الإحساس بشدّ على طول الجانب.",
+            "الثبات مع تنفس هادئ ثم العودة ببطء؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الوصول للأعلى قبل الميل",
+            "الصدر يبقى متجهاً للأمام"
+          ],
+          "breathing_cue": "شهيق نحو الجانب الممدود، وزفير مع الإرخاء.",
+          "common_mistakes": [
+            "الميل إلى الأمام بدل الجانب.",
+            "حبس النفس أثناء الثبات."
+          ],
+          "search_aliases": [
+            "إطالة الخصر",
+            "إطالة جانبية"
+          ]
+        },
+        "en": {
+          "name": "Standing side stretch",
+          "summary": "A held stretch for the side of the trunk and the lats, reaching one arm overhead.",
+          "instruction_steps": [
+            "Stand with the feet close together and raise one arm overhead.",
+            "Lean gently toward the opposite side until you feel a stretch along that side.",
+            "Hold with calm breathing, then come back slowly; the time is per side."
+          ],
+          "coaching_cues": [
+            "Reach up before you lean",
+            "Keep the chest facing forward"
+          ],
+          "breathing_cue": "Breathe into the long side and out to soften.",
+          "common_mistakes": [
+            "Leaning forward instead of sideways.",
+            "Holding the breath during the hold."
+          ],
+          "search_aliases": [
+            "side stretch",
+            "overhead side reach"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-reach-childs-pose",
+      "media_key": "ex-1013",
+      "exercise_id": "60000000-0000-4000-8000-000000001013",
+      "release_id": "61000000-0000-4000-8000-000000001013",
+      "media_asset_id": "62000000-0000-4000-8000-000000001013",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "obliques",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-side-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "kneeling: the physiotherapist checks the knee cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "وضعية الطفل مع الميل الجانبي",
+          "summary": "إطالة لجانب الجذع وعضلات الظهر العريضة من وضعية الجلوس على الكعبين.",
+          "instruction_steps": [
+            "الجلوس على الكعبين ومدّ الذراعين أمام الجسم على الأرض.",
+            "نقل اليدين معاً نحو جهة حتى الإحساس بشدّ في الجانب المقابل.",
+            "الثبات مع تنفس هادئ ثم العودة إلى المنتصف؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الأرداف قريبة من الكعبين",
+            "وسادة تحت الركبتين إن ضغطتا"
+          ],
+          "breathing_cue": "تنفّس نحو الجانب الممدود ببطء.",
+          "common_mistakes": [
+            "رفع الأرداف عن الكعبين.",
+            "نقل اليدين بعيداً بقوة."
+          ],
+          "search_aliases": [
+            "وضعية الطفل الجانبية",
+            "إطالة الجانب على الركب"
+          ]
+        },
+        "en": {
+          "name": "Side-reach child's pose",
+          "summary": "A stretch for the side of the trunk and the lats from a kneeling sit on the heels.",
+          "instruction_steps": [
+            "Sit back on the heels and reach the arms forward on the floor.",
+            "Walk both hands toward one side until the opposite side stretches.",
+            "Hold with calm breathing, then return to the middle; the time is per side."
+          ],
+          "coaching_cues": [
+            "Keep the hips close to the heels",
+            "Pad the knees if they press"
+          ],
+          "breathing_cue": "Breathe slowly into the long side.",
+          "common_mistakes": [
+            "Lifting the hips off the heels.",
+            "Walking the hands too far too fast."
+          ],
+          "search_aliases": [
+            "side child pose",
+            "kneeling side stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "supine-full-body-reach",
+      "media_key": "ex-1014",
+      "exercise_id": "60000000-0000-4000-8000-000000001014",
+      "release_id": "61000000-0000-4000-8000-000000001014",
+      "media_asset_id": "62000000-0000-4000-8000-000000001014",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "diaphragmatic-breathing"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "التمدد الكامل مستلقياً",
+          "summary": "إطالة بسيطة تمدّ الجسم من اليدين إلى القدمين وتريح البطن والظهر.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والساقان ممدودتان.",
+            "مدّ الذراعين فوق الرأس على الأرض ومدّ القدمين في الاتجاه المعاكس.",
+            "الثبات مع تنفس هادئ ثم إرخاء الجسم بالكامل."
+          ],
+          "coaching_cues": [
+            "الإطالة طولية لا تقوّس",
+            "الأضلاع تبقى منخفضة"
+          ],
+          "breathing_cue": "شهيق طويل مع المد، وزفير مع الإرخاء.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر عن الأرض.",
+            "شدّ القدمين حتى التشنج."
+          ],
+          "search_aliases": [
+            "تمطط",
+            "إطالة الجسم كامل"
+          ]
+        },
+        "en": {
+          "name": "Supine full-body reach",
+          "summary": "A simple stretch that lengthens the body from hands to feet and relaxes the abs and the back.",
+          "instruction_steps": [
+            "Lie on your back with the legs long.",
+            "Reach the arms overhead along the floor and the feet the opposite way.",
+            "Hold with calm breathing, then let the whole body relax."
+          ],
+          "coaching_cues": [
+            "Stretch long, not arched",
+            "Keep the ribs down"
+          ],
+          "breathing_cue": "Breathe in long as you reach and out as you relax.",
+          "common_mistakes": [
+            "Arching the lower back off the floor.",
+            "Pointing the feet until they cramp."
+          ],
+          "search_aliases": [
+            "lying full body stretch",
+            "long reach"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-backbend-stretch",
+      "media_key": "ex-1015",
+      "exercise_id": "60000000-0000-4000-8000-000000001015",
+      "release_id": "61000000-0000-4000-8000-000000001015",
+      "media_asset_id": "62000000-0000-4000-8000-000000001015",
+      "area": "abs",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 3,
+        "seconds": 15
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "sphinx-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "spinal extension standing: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "الميل للخلف واقفاً",
+          "summary": "إطالة قصيرة لمقدمة الجذع بعد الجلوس الطويل، بالميل للخلف مع سند اليدين.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والكفان على أسفل الظهر.",
+            "دفع الحوض قليلاً للأمام والميل بالصدر للخلف بقدر صغير مريح.",
+            "الثبات بضع ثوانٍ ثم العودة إلى الوقوف ببطء."
+          ],
+          "coaching_cues": [
+            "المدى صغير والحركة بطيئة",
+            "الرقبة تتبع الظهر دون رمي الرأس"
+          ],
+          "breathing_cue": "شهيق مع الميل، وزفير مع العودة.",
+          "common_mistakes": [
+            "رمي الرأس بقوة للخلف.",
+            "الميل العميق حتى الألم."
+          ],
+          "search_aliases": [
+            "إطالة الظهر للخلف",
+            "باك بند"
+          ]
+        },
+        "en": {
+          "name": "Standing backbend stretch",
+          "summary": "A short stretch for the front of the trunk after long sitting, leaning back with the hands for support.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the palms on the lower back.",
+            "Ease the hips slightly forward and lean the chest back a small, comfortable amount.",
+            "Hold for a few seconds, then return slowly to standing."
+          ],
+          "coaching_cues": [
+            "Keep the range small and slow",
+            "Let the neck follow the back without throwing the head"
+          ],
+          "breathing_cue": "Breathe in as you lean and out as you return.",
+          "common_mistakes": [
+            "Throwing the head back hard.",
+            "Leaning deep into pain."
+          ],
+          "search_aliases": [
+            "standing back extension",
+            "back bend"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "knee-plank",
+      "media_key": "ex-1016",
+      "exercise_id": "60000000-0000-4000-8000-000000001016",
+      "release_id": "61000000-0000-4000-8000-000000001016",
+      "media_asset_id": "62000000-0000-4000-8000-000000001016",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "plank"
+        ],
+        "similar": [
+          "dead-bug"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "بلانك على الركبتين",
+          "summary": "أسهل نسخة من البلانك تبني ثبات الجذع بالاستناد على الساعدين والركبتين.",
+          "instruction_steps": [
+            "الاستناد على الساعدين والركبتين والمرفقان تحت الكتفين.",
+            "تقدّم الركبتين للخلف حتى يصبح الجسم خطاً مستقيماً من الركبتين إلى الرأس.",
+            "شدّ البطن والأرداف والثبات للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "خط مستقيم من الركبتين إلى الرأس",
+            "دفع الأرض بالساعدين"
+          ],
+          "breathing_cue": "تنفّس بهدوء دون حبس النفس.",
+          "common_mistakes": [
+            "ثني الوركين ورفع الأرداف.",
+            "هبوط الصدر بين الكتفين."
+          ],
+          "search_aliases": [
+            "بلانك ركب",
+            "بلانك سهل"
+          ]
+        },
+        "en": {
+          "name": "Knee plank",
+          "summary": "The easiest plank, building trunk stability on the forearms and knees.",
+          "instruction_steps": [
+            "Rest on the forearms and knees with the elbows under the shoulders.",
+            "Walk the knees back until the body makes a straight line from knees to head.",
+            "Brace the abs and glutes and hold for the set time."
+          ],
+          "coaching_cues": [
+            "Keep a straight line from knees to head",
+            "Push the floor away with the forearms"
+          ],
+          "breathing_cue": "Breathe calmly without holding your breath.",
+          "common_mistakes": [
+            "Bending at the hips and lifting the seat.",
+            "Letting the chest sink between the shoulders."
+          ],
+          "search_aliases": [
+            "kneeling plank",
+            "modified plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "knee-side-plank",
+      "media_key": "ex-1017",
+      "exercise_id": "60000000-0000-4000-8000-000000001017",
+      "release_id": "61000000-0000-4000-8000-000000001017",
+      "media_asset_id": "62000000-0000-4000-8000-000000001017",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 15
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "side-plank"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load on the floor arm"
+      },
+      "translations": {
+        "ar": {
+          "name": "بلانك جانبي على الركبتين",
+          "summary": "نسخة أسهل من البلانك الجانبي تقوّي جانبي الخصر بالاستناد على الركبة.",
+          "instruction_steps": [
+            "الاستلقاء على الجانب والمرفق تحت الكتف والركبتان مثنيتان للخلف.",
+            "رفع الحوض عن الأرض حتى يستقيم الجسم من الركبتين إلى الرأس.",
+            "الثبات للمدة المطلوبة ثم النزول وتبديل الجهة؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الحوض مرفوع إلى الأمام قليلاً",
+            "الكتف بعيدة عن الأذن"
+          ],
+          "breathing_cue": "تنفّس بهدوء طوال الثبات.",
+          "common_mistakes": [
+            "هبوط الحوض نحو الأرض.",
+            "وضع المرفق بعيداً عن خط الكتف."
+          ],
+          "search_aliases": [
+            "سايد بلانك ركب",
+            "بلانك جانبي سهل"
+          ]
+        },
+        "en": {
+          "name": "Knee side plank",
+          "summary": "An easier side plank that strengthens the sides of the waist with the knees down.",
+          "instruction_steps": [
+            "Lie on your side with the elbow under the shoulder and the knees bent behind you.",
+            "Lift the hips off the floor until the body is straight from knees to head.",
+            "Hold for the set time, then lower and switch; the time is per side."
+          ],
+          "coaching_cues": [
+            "Lift the hips slightly forward",
+            "Keep the shoulder away from the ear"
+          ],
+          "breathing_cue": "Breathe calmly through the hold.",
+          "common_mistakes": [
+            "Letting the hips drop toward the floor.",
+            "Placing the elbow out of line with the shoulder."
+          ],
+          "search_aliases": [
+            "kneeling side plank",
+            "modified side plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "crunch",
+      "media_key": "ex-1018",
+      "exercise_id": "60000000-0000-4000-8000-000000001018",
+      "release_id": "61000000-0000-4000-8000-000000001018",
+      "media_asset_id": "62000000-0000-4000-8000-000000001018",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "toe-reach-crunch"
+        ],
+        "similar": [
+          "reverse-crunch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck load: the physiotherapist checks the hand position cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "طحن البطن",
+          "summary": "تمرين أساسي لعضلات البطن الأمامية برفع الكتفين عن الأرض بتحكّم.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والقدمان على الأرض وأطراف الأصابع خلف الأذنين.",
+            "شدّ البطن ورفع الرأس والكتفين قليلاً عن الأرض.",
+            "النزول ببطء حتى تلامس الكتفان الأرض."
+          ],
+          "coaching_cues": [
+            "مسافة قبضة بين الذقن والصدر",
+            "اليدان تسندان الرأس ولا تسحبانه"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع النزول.",
+          "common_mistakes": [
+            "سحب الرقبة باليدين.",
+            "الارتفاع بزخم إلى الجلوس الكامل."
+          ],
+          "search_aliases": [
+            "كرنش",
+            "تمرين البطن"
+          ]
+        },
+        "en": {
+          "name": "Crunch",
+          "summary": "A basic exercise for the front abs, curling the shoulders off the floor under control.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent, the feet down and the fingertips behind the ears.",
+            "Brace the abs and curl the head and shoulders a little off the floor.",
+            "Lower slowly until the shoulders touch the floor."
+          ],
+          "coaching_cues": [
+            "Keep a fist of space between chin and chest",
+            "Let the hands support the head, not pull it"
+          ],
+          "breathing_cue": "Breathe out as you curl up and in as you lower.",
+          "common_mistakes": [
+            "Pulling on the neck with the hands.",
+            "Swinging up into a full sit-up."
+          ],
+          "search_aliases": [
+            "crunches",
+            "ab crunch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "alternating-heel-touch",
+      "media_key": "ex-1019",
+      "exercise_id": "60000000-0000-4000-8000-000000001019",
+      "release_id": "61000000-0000-4000-8000-000000001019",
+      "media_asset_id": "62000000-0000-4000-8000-000000001019",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 16,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "russian-twist"
+        ],
+        "similar": [
+          "crunch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "held neck flexion: the physiotherapist checks the head cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "لمس الكعبين بالتناوب",
+          "summary": "تمرين لجانبي الخصر بثني الجذع جانبياً لملامسة الكعب من وضع الاستلقاء.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والقدمان أبعد قليلاً عن الحوض.",
+            "رفع الكتفين قليلاً عن الأرض ومدّ الذراعين نحو القدمين.",
+            "ثني الجذع إلى جهة لملامسة الكعب ثم إلى الجهة الأخرى بالتناوب."
+          ],
+          "coaching_cues": [
+            "الكتفان مرفوعتان طوال المجموعة",
+            "الحركة جانبية لا دورانية"
+          ],
+          "breathing_cue": "زفير قصير مع كل لمسة.",
+          "common_mistakes": [
+            "إنزال الرأس إلى الأرض بين التكرارات.",
+            "شدّ الرقبة إلى الأمام."
+          ],
+          "search_aliases": [
+            "هيل تاتش",
+            "لمس الكعب"
+          ]
+        },
+        "en": {
+          "name": "Alternating heel touch",
+          "summary": "A waist exercise that bends the trunk sideways to touch each heel from a lying position.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the feet a little further from the hips.",
+            "Lift the shoulders slightly off the floor and reach the arms toward the feet.",
+            "Bend to one side to touch that heel, then to the other side in turn."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders up for the whole set",
+            "Bend sideways rather than twisting"
+          ],
+          "breathing_cue": "A short breath out with each touch.",
+          "common_mistakes": [
+            "Dropping the head to the floor between reps.",
+            "Craning the neck forward."
+          ],
+          "search_aliases": [
+            "heel touches",
+            "heel taps"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "supine-heel-tap",
+      "media_key": "ex-1020",
+      "exercise_id": "60000000-0000-4000-8000-000000001020",
+      "release_id": "61000000-0000-4000-8000-000000001020",
+      "media_asset_id": "62000000-0000-4000-8000-000000001020",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "dead-bug"
+        ],
+        "similar": [
+          "pelvic-tilt"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "نقر الكعب مستلقياً",
+          "summary": "تمرين سهل لأسفل البطن بإنزال قدم واحدة بالتناوب مع ثبات الظهر.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر ورفع الساقين والركبتان مثنيتان بزاوية قائمة فوق الوركين.",
+            "إنزال قدم ببطء حتى يلمس الكعب الأرض مع بقاء الركبة مثنية.",
+            "إعادتها إلى الأعلى ثم تبديل القدم بالتناوب."
+          ],
+          "coaching_cues": [
+            "أسفل الظهر يبقى ملاصقاً للأرض",
+            "الحركة من الورك لا من الركبة"
+          ],
+          "breathing_cue": "زفير مع إنزال الكعب، وشهيق مع إعادته.",
+          "common_mistakes": [
+            "تقوّس أسفل الظهر عند إنزال القدم.",
+            "إسقاط القدم بسرعة."
+          ],
+          "search_aliases": [
+            "هيل تاب",
+            "تمرين أسفل البطن"
+          ]
+        },
+        "en": {
+          "name": "Supine heel tap",
+          "summary": "An easy lower-ab exercise that lowers one foot at a time while the back stays still.",
+          "instruction_steps": [
+            "Lie on your back and lift the legs with the knees bent at a right angle over the hips.",
+            "Lower one foot slowly until the heel taps the floor, keeping the knee bent.",
+            "Bring it back up, then switch feet in turn."
+          ],
+          "coaching_cues": [
+            "Keep the lower back on the floor",
+            "Move from the hip, not the knee"
+          ],
+          "breathing_cue": "Breathe out as the heel lowers and in as it returns.",
+          "common_mistakes": [
+            "Arching the lower back as the foot lowers.",
+            "Dropping the foot fast."
+          ],
+          "search_aliases": [
+            "heel taps",
+            "toe taps"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-oblique-crunch",
+      "media_key": "ex-1021",
+      "exercise_id": "60000000-0000-4000-8000-000000001021",
+      "release_id": "61000000-0000-4000-8000-000000001021",
+      "media_asset_id": "62000000-0000-4000-8000-000000001021",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-knee-to-elbow"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "طحن الخصر واقفاً",
+          "summary": "تمرين واقف لجانبي الخصر بتقريب الركبة والمرفق من الجهة نفسها.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين واليدان خلف الرأس بخفة.",
+            "رفع الركبة جانبياً وإنزال المرفق من الجهة نفسها حتى يقتربا.",
+            "العودة إلى الوقوف بتحكّم؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الانقباض من جانب الخصر",
+            "الوقوف طويلاً بين التكرارات"
+          ],
+          "breathing_cue": "زفير مع تقريب الركبة والمرفق.",
+          "common_mistakes": [
+            "الميل إلى الأمام بدل الجانب.",
+            "سحب الرأس باليدين."
+          ],
+          "search_aliases": [
+            "كرنش واقف",
+            "طحن جانبي"
+          ]
+        },
+        "en": {
+          "name": "Standing oblique crunch",
+          "summary": "A standing waist exercise that brings the knee and the elbow of the same side together.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the hands resting lightly behind the head.",
+            "Lift the knee out to the side and bring the elbow of the same side down to meet it.",
+            "Return to standing with control; the target is per side."
+          ],
+          "coaching_cues": [
+            "Squeeze from the side of the waist",
+            "Stand tall between reps"
+          ],
+          "breathing_cue": "Breathe out as knee and elbow meet.",
+          "common_mistakes": [
+            "Bending forward instead of sideways.",
+            "Pulling on the head with the hands."
+          ],
+          "search_aliases": [
+            "standing side crunch",
+            "standing crunch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "plank-step-out",
+      "media_key": "ex-1022",
+      "exercise_id": "60000000-0000-4000-8000-000000001022",
+      "release_id": "61000000-0000-4000-8000-000000001022",
+      "media_asset_id": "62000000-0000-4000-8000-000000001022",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "low",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "plank-jack"
+        ],
+        "similar": [
+          "plank"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load in a high plank"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك مع خطوة جانبية",
+          "summary": "بديل بلا قفز لقفزات البلانك: خطوة جانبية بالقدمين مع ثبات الجذع.",
+          "instruction_steps": [
+            "البدء في وضع البلانك على الكفين والكفان تحت الكتفين.",
+            "نقل قدم إلى الجانب ثم إعادتها مع بقاء الحوض ثابتاً.",
+            "تكرار الخطوة بالقدم الأخرى بالتناوب للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "الحوض لا يتمايل",
+            "خطوات هادئة بلا قفز"
+          ],
+          "breathing_cue": "تنفّس بإيقاع منتظم مع الخطوات.",
+          "common_mistakes": [
+            "رفع الحوض عالياً.",
+            "هبوط الصدر بين الكتفين."
+          ],
+          "search_aliases": [
+            "بلانك ستيب",
+            "بلانك خطوة"
+          ]
+        },
+        "en": {
+          "name": "Plank step-out",
+          "summary": "A no-jump option for plank jacks: step the feet out to the side while the trunk stays still.",
+          "instruction_steps": [
+            "Start in a high plank with the hands under the shoulders.",
+            "Step one foot out to the side and back while the hips stay level.",
+            "Repeat with the other foot in turn for the set time."
+          ],
+          "coaching_cues": [
+            "Keep the hips from rocking",
+            "Step quietly, no jumping"
+          ],
+          "breathing_cue": "Breathe at an even rhythm with the steps.",
+          "common_mistakes": [
+            "Piking the hips high.",
+            "Letting the chest sink between the shoulders."
+          ],
+          "search_aliases": [
+            "plank step out",
+            "low impact plank jack"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-knee-tuck",
+      "media_key": "ex-1023",
+      "exercise_id": "60000000-0000-4000-8000-000000001023",
+      "release_id": "61000000-0000-4000-8000-000000001023",
+      "media_asset_id": "62000000-0000-4000-8000-000000001023",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "supine-heel-tap"
+        ],
+        "progression": [
+          "v-up"
+        ],
+        "similar": [
+          "reverse-crunch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load in the lean-back"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضمّ الركبتين جلوساً",
+          "summary": "تمرين للبطن من الجلوس المائل بسحب الركبتين نحو الصدر ثم مدّهما.",
+          "instruction_steps": [
+            "الجلوس والميل للخلف قليلاً والكفان على الأرض خلف الحوض والقدمان مرفوعتان.",
+            "سحب الركبتين نحو الصدر مع تقريب الصدر منهما.",
+            "مدّ الساقين إلى الأمام دون لمس الأرض ثم التكرار."
+          ],
+          "coaching_cues": [
+            "الظهر طويل لا مقوّس",
+            "الحركة بطيئة في المدّ"
+          ],
+          "breathing_cue": "زفير مع ضمّ الركبتين، وشهيق مع المدّ.",
+          "common_mistakes": [
+            "انهيار الظهر إلى الخلف.",
+            "إسقاط القدمين على الأرض بين التكرارات."
+          ],
+          "search_aliases": [
+            "ني تك",
+            "ضم الركب"
+          ]
+        },
+        "en": {
+          "name": "Seated knee tuck",
+          "summary": "An ab exercise from a leaning sit that pulls the knees to the chest and pushes them out again.",
+          "instruction_steps": [
+            "Sit leaning back a little with the hands on the floor behind the hips and the feet lifted.",
+            "Pull the knees toward the chest as the chest comes toward them.",
+            "Push the legs out without touching the floor, then repeat."
+          ],
+          "coaching_cues": [
+            "Keep the back long, not slumped",
+            "Slow down on the way out"
+          ],
+          "breathing_cue": "Breathe out as you tuck and in as you extend.",
+          "common_mistakes": [
+            "Collapsing back onto the hands.",
+            "Dropping the feet to the floor between reps."
+          ],
+          "search_aliases": [
+            "knee tucks",
+            "seated in and out"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "reverse-crunch",
+      "media_key": "ex-1024",
+      "exercise_id": "60000000-0000-4000-8000-000000001024",
+      "release_id": "61000000-0000-4000-8000-000000001024",
+      "media_asset_id": "62000000-0000-4000-8000-000000001024",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dead-bug"
+        ],
+        "progression": [
+          "lying-leg-raise"
+        ],
+        "similar": [
+          "bicycle-crunch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "dead-bug"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "الطحن العكسي",
+          "summary": "تمرين لأسفل البطن يرفع الحوض نحو الصدر بتحكّم بدل أرجحة الساقين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان فوق الوركين والذراعان على الأرض بجانب الجسم.",
+            "شدّ البطن ورفع الحوض قليلاً عن الأرض بتقريب الركبتين من الصدر.",
+            "إنزال الحوض ببطء حتى يلامس الأرض دون أن تسقط الساقان."
+          ],
+          "coaching_cues": [
+            "الحركة صغيرة ومن الحوض لا من الساقين",
+            "أسفل الظهر يعود إلى الأرض بهدوء"
+          ],
+          "breathing_cue": "زفير مع رفع الحوض، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "أرجحة الساقين لرفع الحوض.",
+            "دفع الأرض بالكفين بقوة."
+          ],
+          "search_aliases": [
+            "ريفيرس كرنش",
+            "كرنش عكسي"
+          ]
+        },
+        "en": {
+          "name": "Reverse crunch",
+          "summary": "A core exercise that curls the pelvis toward the chest under control instead of swinging the legs.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent over the hips and the arms on the floor beside you.",
+            "Brace the abs and curl the pelvis a little off the floor, bringing the knees toward the chest.",
+            "Lower the pelvis slowly to the floor without letting the legs drop."
+          ],
+          "coaching_cues": [
+            "Keep the movement small and from the pelvis, not the legs",
+            "Let the lower back return softly"
+          ],
+          "breathing_cue": "Breathe out as the pelvis lifts and in as it lowers.",
+          "common_mistakes": [
+            "Swinging the legs to lift the pelvis.",
+            "Pushing hard into the floor with the hands."
+          ],
+          "search_aliases": [
+            "reverse crunches"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bicycle-crunch",
+      "media_key": "ex-1025",
+      "exercise_id": "60000000-0000-4000-8000-000000001025",
+      "release_id": "61000000-0000-4000-8000-000000001025",
+      "media_asset_id": "62000000-0000-4000-8000-000000001025",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 16,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dead-bug"
+        ],
+        "progression": [],
+        "similar": [
+          "reverse-crunch",
+          "russian-twist"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck and lower-back load: the physiotherapist checks both cues"
+      },
+      "translations": {
+        "ar": {
+          "name": "طحن الدراجة",
+          "summary": "تمرين للبطن والخصر يقرّب المرفق من الركبة المقابلة مع مدّ الساق الأخرى.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر وأطراف الأصابع خلف الأذنين والساقان مرفوعتان والركبتان مثنيتان.",
+            "لفّ الجذع لتقريب المرفق من الركبة المقابلة مع مدّ الساق الأخرى.",
+            "التبديل إلى الجهة الأخرى ببطء كأنها حركة دراجة."
+          ],
+          "coaching_cues": [
+            "الدوران من الأضلاع لا من المرفق",
+            "الساق الممدودة أعلى إن تقوّس الظهر"
+          ],
+          "breathing_cue": "زفير مع كل دوران.",
+          "common_mistakes": [
+            "سحب الرأس باليدين.",
+            "تحريك المرفقين فقط دون لفّ الجذع.",
+            "السرعة على حساب التحكم."
+          ],
+          "search_aliases": [
+            "بايسكل كرنش",
+            "الدراجة"
+          ]
+        },
+        "en": {
+          "name": "Bicycle crunch",
+          "summary": "An ab and waist exercise that brings an elbow toward the opposite knee while the other leg extends.",
+          "instruction_steps": [
+            "Lie on your back with the fingertips behind the ears and the legs lifted with the knees bent.",
+            "Turn the trunk to bring one elbow toward the opposite knee as the other leg extends.",
+            "Switch sides slowly in a pedalling motion."
+          ],
+          "coaching_cues": [
+            "Turn from the ribs, not the elbow",
+            "Raise the long leg if the back arches"
+          ],
+          "breathing_cue": "Breathe out on every turn.",
+          "common_mistakes": [
+            "Pulling the head with the hands.",
+            "Moving only the elbows without turning the trunk.",
+            "Rushing at the cost of control."
+          ],
+          "search_aliases": [
+            "bicycle crunches",
+            "bicycles"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "plank-shoulder-taps",
+      "media_key": "ex-1026",
+      "exercise_id": "60000000-0000-4000-8000-000000001026",
+      "release_id": "61000000-0000-4000-8000-000000001026",
+      "media_asset_id": "62000000-0000-4000-8000-000000001026",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "obliques",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 16,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [
+          "plank-up-down"
+        ],
+        "similar": [
+          "bird-dog"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load"
+      },
+      "translations": {
+        "ar": {
+          "name": "بلانك مع لمس الكتف",
+          "summary": "تمرين ضد الدوران يلمس فيه كل كف الكتف المقابل مع ثبات الحوض.",
+          "instruction_steps": [
+            "البدء في وضع البلانك على الكفين والقدمان أوسع قليلاً من الوركين.",
+            "رفع كف للمس الكتف المقابل مع بقاء الحوض ثابتاً.",
+            "إعادة الكف إلى الأرض والتبديل بالتناوب."
+          ],
+          "coaching_cues": [
+            "الحوض لا يتمايل",
+            "توسيع القدمين يسهّل الثبات"
+          ],
+          "breathing_cue": "زفير مع كل لمسة.",
+          "common_mistakes": [
+            "تمايل الحوض مع كل لمسة.",
+            "رفع الأرداف للأعلى."
+          ],
+          "search_aliases": [
+            "شولدر تاب",
+            "لمس الكتف"
+          ]
+        },
+        "en": {
+          "name": "Plank shoulder taps",
+          "summary": "An anti-rotation exercise: each hand taps the opposite shoulder while the hips stay still.",
+          "instruction_steps": [
+            "Start in a high plank with the feet a little wider than the hips.",
+            "Lift one hand to tap the opposite shoulder while the hips stay level.",
+            "Return the hand to the floor and switch in turn."
+          ],
+          "coaching_cues": [
+            "Keep the hips from rocking",
+            "A wider stance makes it steadier"
+          ],
+          "breathing_cue": "Breathe out with each tap.",
+          "common_mistakes": [
+            "Swaying the hips with each tap.",
+            "Lifting the seat high."
+          ],
+          "search_aliases": [
+            "shoulder taps",
+            "plank taps"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "toe-reach-crunch",
+      "media_key": "ex-1027",
+      "exercise_id": "60000000-0000-4000-8000-000000001027",
+      "release_id": "61000000-0000-4000-8000-000000001027",
+      "media_asset_id": "62000000-0000-4000-8000-000000001027",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "neck"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "crunch"
+        ],
+        "progression": [
+          "v-up"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "neck load"
+      },
+      "translations": {
+        "ar": {
+          "name": "طحن الوصول إلى القدمين",
+          "summary": "تمرين لأعلى البطن بمدّ اليدين نحو القدمين المرفوعتين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر ورفع الساقين نحو السقف مع ثني بسيط في الركبتين.",
+            "رفع الكتفين عن الأرض ومدّ اليدين نحو أصابع القدمين.",
+            "النزول ببطء حتى تلامس الكتفان الأرض."
+          ],
+          "coaching_cues": [
+            "الساقان ثابتتان فوق الوركين",
+            "الوصول بالصدر لا بالرقبة"
+          ],
+          "breathing_cue": "زفير مع الوصول، وشهيق مع النزول.",
+          "common_mistakes": [
+            "أرجحة الساقين نحو الوجه.",
+            "دفع الذقن إلى الأمام."
+          ],
+          "search_aliases": [
+            "تو تاتش",
+            "كرنش القدمين"
+          ]
+        },
+        "en": {
+          "name": "Toe-reach crunch",
+          "summary": "An upper-ab exercise reaching the hands toward lifted feet.",
+          "instruction_steps": [
+            "Lie on your back and lift the legs toward the ceiling with a slight knee bend.",
+            "Curl the shoulders off the floor and reach the hands toward the toes.",
+            "Lower slowly until the shoulders touch the floor."
+          ],
+          "coaching_cues": [
+            "Keep the legs still over the hips",
+            "Reach with the chest, not the neck"
+          ],
+          "breathing_cue": "Breathe out as you reach and in as you lower.",
+          "common_mistakes": [
+            "Swinging the legs toward the face.",
+            "Jutting the chin forward."
+          ],
+          "search_aliases": [
+            "toe touches",
+            "toe touch crunch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "flutter-kick",
+      "media_key": "ex-1028",
+      "exercise_id": "60000000-0000-4000-8000-000000001028",
+      "release_id": "61000000-0000-4000-8000-000000001028",
+      "media_asset_id": "62000000-0000-4000-8000-000000001028",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "supine-heel-tap"
+        ],
+        "progression": [],
+        "similar": [
+          "scissor-kick"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load: the physiotherapist checks the leg height"
+      },
+      "translations": {
+        "ar": {
+          "name": "الركلات المتناوبة",
+          "summary": "تمرين لأسفل البطن بحركة صغيرة متناوبة للساقين الممدودتين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والكفان تحت الحوض أو بجانبه والساقان ممدودتان.",
+            "رفع القدمين قليلاً عن الأرض مع بقاء أسفل الظهر ملاصقاً لها.",
+            "تحريك الساقين صعوداً وهبوطاً بالتناوب بحركة صغيرة للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "رفع الساقين أعلى إن ارتفع الظهر",
+            "حركة صغيرة وسريعة"
+          ],
+          "breathing_cue": "تنفّس بإيقاع منتظم مع الركلات.",
+          "common_mistakes": [
+            "تقوّس أسفل الظهر.",
+            "ثني الركبتين كثيراً."
+          ],
+          "search_aliases": [
+            "فلاتر كيك",
+            "ركلات الرفرفة"
+          ]
+        },
+        "en": {
+          "name": "Flutter kick",
+          "summary": "A lower-ab exercise with small alternating movements of the straight legs.",
+          "instruction_steps": [
+            "Lie on your back with the hands under or beside the hips and the legs long.",
+            "Lift the feet a little off the floor while the lower back stays down.",
+            "Move the legs up and down in turn with small kicks for the set time."
+          ],
+          "coaching_cues": [
+            "Raise the legs higher if the back lifts",
+            "Keep the kicks small and quick"
+          ],
+          "breathing_cue": "Breathe at an even rhythm with the kicks.",
+          "common_mistakes": [
+            "Arching the lower back.",
+            "Bending the knees a lot."
+          ],
+          "search_aliases": [
+            "flutter kicks"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "scissor-kick",
+      "media_key": "ex-1029",
+      "exercise_id": "60000000-0000-4000-8000-000000001029",
+      "release_id": "61000000-0000-4000-8000-000000001029",
+      "media_asset_id": "62000000-0000-4000-8000-000000001029",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "supine-heel-tap"
+        ],
+        "progression": [],
+        "similar": [
+          "flutter-kick"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load: the physiotherapist checks the leg height"
+      },
+      "translations": {
+        "ar": {
+          "name": "المقص الأفقي",
+          "summary": "تمرين لأسفل البطن بتقاطع الساقين الممدودتين فوق بعضهما.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والكفان بجانب الحوض والساقان ممدودتان ومرفوعتان قليلاً.",
+            "فتح الساقين إلى الجانبين ثم تقاطعهما فوق بعضهما.",
+            "تبديل الساق العليا في كل تقاطع للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "أسفل الظهر ملاصق للأرض",
+            "الحركة من الوركين"
+          ],
+          "breathing_cue": "تنفّس بإيقاع ثابت دون حبس النفس.",
+          "common_mistakes": [
+            "تقوّس الظهر عند خفض الساقين.",
+            "إرخاء البطن في منتصف المجموعة."
+          ],
+          "search_aliases": [
+            "سيزر كيك",
+            "المقص"
+          ]
+        },
+        "en": {
+          "name": "Scissor kick",
+          "summary": "A lower-ab exercise crossing the straight legs over each other.",
+          "instruction_steps": [
+            "Lie on your back with the hands beside the hips and the legs long and slightly lifted.",
+            "Open the legs to the sides, then cross them over each other.",
+            "Change the top leg on every cross for the set time."
+          ],
+          "coaching_cues": [
+            "Keep the lower back on the floor",
+            "Move from the hips"
+          ],
+          "breathing_cue": "Breathe at a steady rhythm without holding your breath.",
+          "common_mistakes": [
+            "Arching the back as the legs lower.",
+            "Letting the abs switch off halfway through."
+          ],
+          "search_aliases": [
+            "scissors",
+            "cross kicks"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lying-leg-raise",
+      "media_key": "ex-1030",
+      "exercise_id": "60000000-0000-4000-8000-000000001030",
+      "release_id": "61000000-0000-4000-8000-000000001030",
+      "media_asset_id": "62000000-0000-4000-8000-000000001030",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-crunch"
+        ],
+        "progression": [
+          "hanging-leg-raise"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الساقين مستلقياً",
+          "summary": "تمرين لأسفل البطن برفع الساقين الممدودتين وإنزالهما ببطء.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والكفان بجانب الحوض والساقان ممدودتان.",
+            "رفع الساقين معاً حتى تتجها نحو السقف.",
+            "إنزالهما ببطء حتى ما قبل الأرض مع بقاء أسفل الظهر ملاصقاً لها."
+          ],
+          "coaching_cues": [
+            "النزول بقدر ما يبقى الظهر على الأرض",
+            "ثني الركبتين قليلاً يسهّل التمرين"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "إسقاط الساقين بسرعة.",
+            "ارتفاع أسفل الظهر في أسفل الحركة."
+          ],
+          "search_aliases": [
+            "ليق ريز",
+            "رفع الأرجل"
+          ]
+        },
+        "en": {
+          "name": "Lying leg raise",
+          "summary": "A lower-ab exercise raising the straight legs and lowering them slowly.",
+          "instruction_steps": [
+            "Lie on your back with the hands beside the hips and the legs long.",
+            "Raise both legs together until they point at the ceiling.",
+            "Lower them slowly to just above the floor while the lower back stays down."
+          ],
+          "coaching_cues": [
+            "Lower only as far as the back stays down",
+            "A slight knee bend makes it easier"
+          ],
+          "breathing_cue": "Breathe out as you raise and in as you lower.",
+          "common_mistakes": [
+            "Dropping the legs fast.",
+            "Letting the lower back lift at the bottom."
+          ],
+          "search_aliases": [
+            "leg raises",
+            "lying leg lifts"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-plank-hip-dip",
+      "media_key": "ex-1031",
+      "exercise_id": "60000000-0000-4000-8000-000000001031",
+      "release_id": "61000000-0000-4000-8000-000000001031",
+      "media_asset_id": "62000000-0000-4000-8000-000000001031",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "side-plank"
+        ],
+        "progression": [
+          "star-side-plank"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load on the floor arm"
+      },
+      "translations": {
+        "ar": {
+          "name": "بلانك جانبي مع خفض الحوض",
+          "summary": "تمرين لجانبي الخصر بخفض الحوض ورفعه من وضع البلانك الجانبي.",
+          "instruction_steps": [
+            "البدء في البلانك الجانبي على الساعد والقدمان فوق بعضهما.",
+            "خفض الحوض ببطء حتى يقترب من الأرض.",
+            "رفعه بشدّ الخصر إلى ما فوق خط الجسم قليلاً؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الكتف فوق المرفق مباشرة",
+            "الحركة من الخصر لا من الكتف"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الخفض.",
+          "common_mistakes": [
+            "دوران الصدر نحو الأرض.",
+            "هبوط الكتف نحو الأذن."
+          ],
+          "search_aliases": [
+            "هيب دب",
+            "سايد بلانك دب"
+          ]
+        },
+        "en": {
+          "name": "Side plank hip dip",
+          "summary": "A waist exercise that lowers and lifts the hips from a side plank.",
+          "instruction_steps": [
+            "Start in a forearm side plank with the feet stacked.",
+            "Lower the hips slowly toward the floor.",
+            "Lift them by squeezing the waist to just above the line of the body; the target is per side."
+          ],
+          "coaching_cues": [
+            "Keep the shoulder right over the elbow",
+            "Move from the waist, not the shoulder"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you dip.",
+          "common_mistakes": [
+            "Rolling the chest toward the floor.",
+            "Sinking the shoulder toward the ear."
+          ],
+          "search_aliases": [
+            "side plank dips",
+            "hip dips"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "russian-twist",
+      "media_key": "ex-1032",
+      "exercise_id": "60000000-0000-4000-8000-000000001032",
+      "release_id": "61000000-0000-4000-8000-000000001032",
+      "media_asset_id": "62000000-0000-4000-8000-000000001032",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 16,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "alternating-heel-touch"
+        ],
+        "progression": [
+          "dumbbell-russian-twist"
+        ],
+        "similar": [
+          "bicycle-crunch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded spinal rotation: the physiotherapist checks the feet-down option"
+      },
+      "translations": {
+        "ar": {
+          "name": "الدوران الروسي",
+          "summary": "تمرين لجانبي الخصر بلفّ الجذع من جهة إلى أخرى في الجلوس المائل.",
+          "instruction_steps": [
+            "الجلوس والركبتان مثنيتان والقدمان على الأرض والميل للخلف قليلاً بظهر طويل.",
+            "ضمّ الكفين أمام الصدر ولفّ الجذع لتقريبهما من الأرض بجانب الورك.",
+            "العودة عبر المنتصف واللف إلى الجهة الأخرى بالتناوب."
+          ],
+          "coaching_cues": [
+            "الدوران من الصدر والكتفين",
+            "رفع القدمين فقط عند إتقان الحركة"
+          ],
+          "breathing_cue": "زفير مع كل دوران.",
+          "common_mistakes": [
+            "انحناء الظهر.",
+            "تحريك الذراعين وحدهما دون الجذع."
+          ],
+          "search_aliases": [
+            "رشن تويست",
+            "لف روسي"
+          ]
+        },
+        "en": {
+          "name": "Russian twist",
+          "summary": "A waist exercise turning the trunk from side to side in a leaning sit.",
+          "instruction_steps": [
+            "Sit with the knees bent, the feet on the floor and the back long as you lean back a little.",
+            "Clasp the hands in front of the chest and turn to bring them toward the floor beside the hip.",
+            "Come back through the middle and turn to the other side in turn."
+          ],
+          "coaching_cues": [
+            "Turn with the chest and shoulders",
+            "Lift the feet only once the movement is solid"
+          ],
+          "breathing_cue": "Breathe out on every turn.",
+          "common_mistakes": [
+            "Slumping the back.",
+            "Moving only the arms and not the trunk."
+          ],
+          "search_aliases": [
+            "russian twists",
+            "seated twist"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "plank-up-down",
+      "media_key": "ex-1033",
+      "exercise_id": "60000000-0000-4000-8000-000000001033",
+      "release_id": "61000000-0000-4000-8000-000000001033",
+      "media_asset_id": "62000000-0000-4000-8000-000000001033",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [],
+        "similar": [
+          "plank-shoulder-taps"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك صعوداً ونزولاً",
+          "summary": "تمرين للجذع والذراعين بالانتقال بين البلانك على الساعدين والبلانك على الكفين.",
+          "instruction_steps": [
+            "البدء في البلانك على الساعدين والقدمان أوسع قليلاً من الوركين.",
+            "وضع كف ثم الأخرى على الأرض للصعود إلى البلانك على الكفين.",
+            "النزول إلى الساعدين واحداً بعد الآخر وتبديل الذراع التي تبدأ."
+          ],
+          "coaching_cues": [
+            "الحوض ثابت دون تمايل",
+            "الكفان تحت الكتفين"
+          ],
+          "breathing_cue": "تنفّس بإيقاع منتظم مع كل انتقال.",
+          "common_mistakes": [
+            "تمايل الحوض من جهة إلى أخرى.",
+            "رفع الأرداف للأعلى لتسهيل الانتقال."
+          ],
+          "search_aliases": [
+            "أب داون بلانك",
+            "بلانك صعود ونزول"
+          ]
+        },
+        "en": {
+          "name": "Plank up-down",
+          "summary": "A trunk and arm exercise moving between a forearm plank and a high plank.",
+          "instruction_steps": [
+            "Start in a forearm plank with the feet a little wider than the hips.",
+            "Place one hand, then the other, on the floor to press up into a high plank.",
+            "Lower back to the forearms one at a time and switch the leading arm."
+          ],
+          "coaching_cues": [
+            "Keep the hips still",
+            "Hands under the shoulders"
+          ],
+          "breathing_cue": "Breathe at an even rhythm with each change.",
+          "common_mistakes": [
+            "Swaying the hips from side to side.",
+            "Lifting the seat to make the change easier."
+          ],
+          "search_aliases": [
+            "up down plank",
+            "walking plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bear-plank-hold",
+      "media_key": "ex-1034",
+      "exercise_id": "60000000-0000-4000-8000-000000001034",
+      "release_id": "61000000-0000-4000-8000-000000001034",
+      "media_asset_id": "62000000-0000-4000-8000-000000001034",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "knee-plank"
+        ],
+        "progression": [],
+        "similar": [
+          "plank"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثبات الدب",
+          "summary": "ثبات على اليدين والقدمين والركبتان معلقتان فوق الأرض يشدّ الجذع كله.",
+          "instruction_steps": [
+            "البدء على اليدين والركبتين والكفان تحت الكتفين والركبتان تحت الوركين.",
+            "شدّ البطن ورفع الركبتين بضعة سنتيمترات عن الأرض.",
+            "الثبات والظهر مستوٍ للمدة المطلوبة ثم إنزال الركبتين بهدوء."
+          ],
+          "coaching_cues": [
+            "الظهر مستوٍ كطاولة",
+            "الركبتان قريبتان من الأرض"
+          ],
+          "breathing_cue": "تنفّس بهدوء من الأنف.",
+          "common_mistakes": [
+            "رفع الحوض عالياً.",
+            "حبس النفس."
+          ],
+          "search_aliases": [
+            "بير بلانك",
+            "وضعية الدب"
+          ]
+        },
+        "en": {
+          "name": "Bear plank hold",
+          "summary": "A hold on the hands and feet with the knees hovering above the floor that works the whole trunk.",
+          "instruction_steps": [
+            "Start on the hands and knees with the hands under the shoulders and the knees under the hips.",
+            "Brace the abs and lift the knees a few centimetres off the floor.",
+            "Hold with a flat back for the set time, then lower the knees softly."
+          ],
+          "coaching_cues": [
+            "Keep the back flat like a table",
+            "Keep the knees close to the floor"
+          ],
+          "breathing_cue": "Breathe calmly through the nose.",
+          "common_mistakes": [
+            "Lifting the hips high.",
+            "Holding the breath."
+          ],
+          "search_aliases": [
+            "bear hold",
+            "hover plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cross-body-mountain-climber",
+      "media_key": "ex-1035",
+      "exercise_id": "60000000-0000-4000-8000-000000001035",
+      "release_id": "61000000-0000-4000-8000-000000001035",
+      "media_asset_id": "62000000-0000-4000-8000-000000001035",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "high",
+      "noise": "moderate",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank-shoulder-taps"
+        ],
+        "progression": [],
+        "similar": [
+          "mountain-climber"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "standing-knee-to-elbow",
+          "spiderman-plank"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is standing-knee-to-elbow"
+      },
+      "translations": {
+        "ar": {
+          "name": "متسلق الجبل المتقاطع",
+          "summary": "نسخة من متسلق الجبل تسحب الركبة نحو المرفق المقابل لتشغيل الخصر.",
+          "instruction_steps": [
+            "البدء في البلانك على الكفين والكفان تحت الكتفين.",
+            "سحب ركبة نحو المرفق المقابل ثم إعادتها.",
+            "التبديل بين الساقين بإيقاع ثابت للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "الحوض منخفض ومستوٍ",
+            "الإيقاع ثابت قبل السرعة"
+          ],
+          "breathing_cue": "تنفّس بإيقاع منتظم مع التبديل.",
+          "common_mistakes": [
+            "رفع الحوض عالياً.",
+            "ضرب القدمين بالأرض بقوة."
+          ],
+          "search_aliases": [
+            "كروس ماونتن كلايمبر",
+            "متسلق متقاطع"
+          ]
+        },
+        "en": {
+          "name": "Cross-body mountain climber",
+          "summary": "A mountain climber that drives each knee toward the opposite elbow to work the waist.",
+          "instruction_steps": [
+            "Start in a high plank with the hands under the shoulders.",
+            "Drive one knee toward the opposite elbow, then return it.",
+            "Switch legs at a steady rhythm for the set time."
+          ],
+          "coaching_cues": [
+            "Keep the hips low and level",
+            "Find the rhythm before the speed"
+          ],
+          "breathing_cue": "Breathe at an even rhythm with the switches.",
+          "common_mistakes": [
+            "Piking the hips high.",
+            "Stamping the feet on the floor."
+          ],
+          "search_aliases": [
+            "cross climbers",
+            "twisting mountain climber"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "plank-jack",
+      "media_key": "ex-1036",
+      "exercise_id": "60000000-0000-4000-8000-000000001036",
+      "release_id": "61000000-0000-4000-8000-000000001036",
+      "media_asset_id": "62000000-0000-4000-8000-000000001036",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "high",
+      "noise": "moderate",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank-step-out"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "plank-step-out"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is plank-step-out"
+      },
+      "translations": {
+        "ar": {
+          "name": "قفز القدمين في البلانك",
+          "summary": "تمرين قلبي في وضع البلانك بفتح القدمين وضمّهما بقفزة صغيرة.",
+          "instruction_steps": [
+            "البدء في البلانك على الكفين والقدمان متلاصقتان.",
+            "قفزة صغيرة لفتح القدمين إلى الجانبين.",
+            "قفزة أخرى لضمّهما مع بقاء الحوض ثابتاً، والتكرار للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "قفزات صغيرة وهبوط هادئ",
+            "الكتفان فوق الكفين"
+          ],
+          "breathing_cue": "تنفّس بإيقاع منتظم مع القفزات.",
+          "common_mistakes": [
+            "ارتفاع الحوض وانخفاضه مع كل قفزة.",
+            "الهبوط بقوة على أصابع القدمين."
+          ],
+          "search_aliases": [
+            "بلانك جاك",
+            "جمبنج بلانك"
+          ]
+        },
+        "en": {
+          "name": "Plank jack",
+          "summary": "A cardio move in a plank, opening and closing the feet with a small hop.",
+          "instruction_steps": [
+            "Start in a high plank with the feet together.",
+            "Hop the feet out to the sides.",
+            "Hop them back together while the hips stay level, and repeat for the set time."
+          ],
+          "coaching_cues": [
+            "Small hops and soft landings",
+            "Shoulders over the hands"
+          ],
+          "breathing_cue": "Breathe at an even rhythm with the hops.",
+          "common_mistakes": [
+            "Bobbing the hips up and down with each hop.",
+            "Landing hard on the toes."
+          ],
+          "search_aliases": [
+            "plank jacks",
+            "jumping plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pallof-press",
+      "media_key": "ex-1037",
+      "exercise_id": "60000000-0000-4000-8000-000000001037",
+      "release_id": "61000000-0000-4000-8000-000000001037",
+      "media_asset_id": "62000000-0000-4000-8000-000000001037",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "plank-shoulder-taps"
+        ],
+        "no_equipment_swap": [
+          "bird-dog"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط بالوف بالمطاط",
+          "summary": "تمرين ضد الدوران بدفع المطاط أمام الصدر ومقاومة سحبه الجانبي.",
+          "instruction_steps": [
+            "ربط المطاط بمقبض باب مغلق بإحكام على مستوى الصدر والوقوف بجانبه.",
+            "مسك المطاط أمام الصدر بالكفين ودفعه إلى الأمام حتى تستقيم الذراعان دون أن يلتف الجذع.",
+            "إعادته ببطء إلى الصدر؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الجذع يقاوم الدوران",
+            "الابتعاد عن الباب يزيد المقاومة"
+          ],
+          "breathing_cue": "زفير مع الدفع، وشهيق مع الإعادة.",
+          "common_mistakes": [
+            "دوران الصدر نحو الباب.",
+            "ربط المطاط بباب قد ينفتح."
+          ],
+          "search_aliases": [
+            "بالوف برس",
+            "ضغط ضد الدوران"
+          ]
+        },
+        "en": {
+          "name": "Band Pallof press",
+          "summary": "An anti-rotation exercise pressing a band out from the chest while resisting its sideways pull.",
+          "instruction_steps": [
+            "Anchor the band at chest height in a firmly closed door and stand side-on to it.",
+            "Hold the band at the chest with both hands and press it straight out without letting the trunk turn.",
+            "Bring it back slowly to the chest; the target is per side."
+          ],
+          "coaching_cues": [
+            "Let the trunk resist the turn",
+            "Step further from the door for more tension"
+          ],
+          "breathing_cue": "Breathe out as you press and in as you return.",
+          "common_mistakes": [
+            "Turning the chest toward the door.",
+            "Anchoring the band in a door that can open."
+          ],
+          "search_aliases": [
+            "pallof",
+            "anti-rotation press"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hanging-knee-raise",
+      "media_key": "ex-1038",
+      "exercise_id": "60000000-0000-4000-8000-000000001038",
+      "release_id": "61000000-0000-4000-8000-000000001038",
+      "media_asset_id": "62000000-0000-4000-8000-000000001038",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "pull_up_bar",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "hanging-leg-raise"
+        ],
+        "similar": [],
+        "no_equipment_swap": [
+          "reverse-crunch"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load in the hang"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الركبتين معلقاً",
+          "summary": "تمرين لأسفل البطن بالتعلق بالعقلة ورفع الركبتين نحو الصدر.",
+          "instruction_steps": [
+            "التعلق بالعقلة والكفان بعرض الكتفين والذراعان ممدودتان.",
+            "شدّ البطن ورفع الركبتين نحو الصدر بلفّ الحوض قليلاً.",
+            "إنزال الساقين ببطء دون أرجحة."
+          ],
+          "coaching_cues": [
+            "الكتفان فعّالتان بعيداً عن الأذنين",
+            "إيقاف الأرجحة قبل التكرار التالي"
+          ],
+          "breathing_cue": "زفير مع رفع الركبتين، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "أرجحة الجسم لرفع الركبتين.",
+            "الإنزال السريع."
+          ],
+          "search_aliases": [
+            "هانقنق ني ريز",
+            "رفع ركب على العقلة"
+          ]
+        },
+        "en": {
+          "name": "Hanging knee raise",
+          "summary": "A lower-ab exercise hanging from a bar and lifting the knees toward the chest.",
+          "instruction_steps": [
+            "Hang from the bar with the hands shoulder-width apart and the arms straight.",
+            "Brace the abs and lift the knees toward the chest, curling the pelvis a little.",
+            "Lower the legs slowly without swinging."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders active, away from the ears",
+            "Stop the swing before the next rep"
+          ],
+          "breathing_cue": "Breathe out as the knees rise and in as they lower.",
+          "common_mistakes": [
+            "Swinging the body to lift the knees.",
+            "Dropping fast."
+          ],
+          "search_aliases": [
+            "hanging knee lift",
+            "knee raises"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hollow-body-tuck-hold",
+      "media_key": "ex-1039",
+      "exercise_id": "60000000-0000-4000-8000-000000001039",
+      "release_id": "61000000-0000-4000-8000-000000001039",
+      "media_asset_id": "62000000-0000-4000-8000-000000001039",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 15
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dead-bug"
+        ],
+        "progression": [
+          "hollow-body-hold"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load"
+      },
+      "translations": {
+        "ar": {
+          "name": "الثبات المجوّف بضمّ الركبتين",
+          "summary": "نسخة أسهل من الثبات المجوّف بركبتين مثنيتين تبني تحكّم أسفل الظهر.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر ورفع الركبتين المثنيتين فوق الوركين.",
+            "رفع الكتفين عن الأرض ومدّ الذراعين بجانب الساقين.",
+            "الضغط بأسفل الظهر على الأرض والثبات للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "أسفل الظهر ملاصق للأرض",
+            "الذقن قريب من الصدر قليلاً"
+          ],
+          "breathing_cue": "تنفّس قصير وهادئ دون إرخاء البطن.",
+          "common_mistakes": [
+            "ارتفاع أسفل الظهر.",
+            "شدّ الرقبة."
+          ],
+          "search_aliases": [
+            "هولو تك",
+            "ثبات مجوف سهل"
+          ]
+        },
+        "en": {
+          "name": "Hollow body tuck hold",
+          "summary": "An easier hollow hold with bent knees that builds lower-back control.",
+          "instruction_steps": [
+            "Lie on your back and lift the bent knees over the hips.",
+            "Curl the shoulders off the floor and reach the arms beside the legs.",
+            "Press the lower back into the floor and hold for the set time."
+          ],
+          "coaching_cues": [
+            "Keep the lower back on the floor",
+            "Tuck the chin a little"
+          ],
+          "breathing_cue": "Take short calm breaths without letting the abs go.",
+          "common_mistakes": [
+            "Letting the lower back lift.",
+            "Straining the neck."
+          ],
+          "search_aliases": [
+            "tuck hollow",
+            "hollow tuck"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "spiderman-plank",
+      "media_key": "ex-1040",
+      "exercise_id": "60000000-0000-4000-8000-000000001040",
+      "release_id": "61000000-0000-4000-8000-000000001040",
+      "media_asset_id": "62000000-0000-4000-8000-000000001040",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [],
+        "similar": [
+          "cross-body-mountain-climber"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load"
+      },
+      "translations": {
+        "ar": {
+          "name": "بلانك العنكبوت",
+          "summary": "تمرين للخصر بسحب الركبة نحو المرفق من الجهة نفسها في وضع البلانك.",
+          "instruction_steps": [
+            "البدء في البلانك على الساعدين والجسم في خط واحد.",
+            "سحب ركبة بجانب الجسم نحو المرفق من الجهة نفسها.",
+            "إعادتها ببطء والتبديل إلى الساق الأخرى."
+          ],
+          "coaching_cues": [
+            "الحوض منخفض وثابت",
+            "الحركة بطيئة ومتحكَّم بها"
+          ],
+          "breathing_cue": "زفير مع سحب الركبة.",
+          "common_mistakes": [
+            "رفع الحوض لتسهيل الحركة.",
+            "جرّ القدم على الأرض."
+          ],
+          "search_aliases": [
+            "سبايدرمان بلانك",
+            "بلانك سبايدر"
+          ]
+        },
+        "en": {
+          "name": "Spider plank",
+          "summary": "A waist exercise drawing the knee toward the elbow of the same side in a plank.",
+          "instruction_steps": [
+            "Start in a forearm plank with the body in one line.",
+            "Draw one knee along the side of the body toward the elbow of the same side.",
+            "Return it slowly and switch to the other leg."
+          ],
+          "coaching_cues": [
+            "Keep the hips low and still",
+            "Move slowly with control"
+          ],
+          "breathing_cue": "Breathe out as the knee comes in.",
+          "common_mistakes": [
+            "Lifting the hips to make room.",
+            "Dragging the foot on the floor."
+          ],
+          "search_aliases": [
+            "spiderman plank",
+            "knee to elbow plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "plank-hip-twist",
+      "media_key": "ex-1041",
+      "exercise_id": "60000000-0000-4000-8000-000000001041",
+      "release_id": "61000000-0000-4000-8000-000000001041",
+      "media_asset_id": "62000000-0000-4000-8000-000000001041",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [],
+        "similar": [
+          "side-plank-hip-dip"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and lower-back load in the rotation"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك مع لفّ الورك",
+          "summary": "تمرين للخصر بإمالة الوركين نحو الأرض بالتناوب من البلانك على الساعدين.",
+          "instruction_steps": [
+            "البدء في البلانك على الساعدين والقدمان متقاربتان.",
+            "لفّ الوركين لإمالة ورك نحو الأرض دون لمسها.",
+            "العودة عبر المنتصف واللف إلى الجهة الأخرى بالتناوب."
+          ],
+          "coaching_cues": [
+            "الكتفان ثابتتان فوق المرفقين",
+            "الدوران بطيء"
+          ],
+          "breathing_cue": "زفير مع كل لفّة.",
+          "common_mistakes": [
+            "رفع الأرداف للأعلى.",
+            "رمي الوركين بسرعة."
+          ],
+          "search_aliases": [
+            "هيب تويست",
+            "بلانك تويست"
+          ]
+        },
+        "en": {
+          "name": "Plank hip twist",
+          "summary": "A waist exercise lowering each hip toward the floor in turn from a forearm plank.",
+          "instruction_steps": [
+            "Start in a forearm plank with the feet close together.",
+            "Rotate the hips to drop one hip toward the floor without touching it.",
+            "Come back through the middle and rotate to the other side in turn."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders still over the elbows",
+            "Rotate slowly"
+          ],
+          "breathing_cue": "Breathe out on each twist.",
+          "common_mistakes": [
+            "Lifting the seat high.",
+            "Throwing the hips quickly."
+          ],
+          "search_aliases": [
+            "plank twist",
+            "plank hip rotation"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hollow-body-hold",
+      "media_key": "ex-1042",
+      "exercise_id": "60000000-0000-4000-8000-000000001042",
+      "release_id": "61000000-0000-4000-8000-000000001042",
+      "media_asset_id": "62000000-0000-4000-8000-000000001042",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "hollow-body-tuck-hold"
+        ],
+        "progression": [
+          "hollow-body-rock"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load"
+      },
+      "translations": {
+        "ar": {
+          "name": "الثبات المجوّف",
+          "summary": "ثبات متقدم للجذع بمدّ الذراعين والساقين مع إبقاء أسفل الظهر على الأرض.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر ومدّ الذراعين فوق الرأس والساقين إلى الأمام.",
+            "رفع الكتفين والساقين قليلاً عن الأرض حتى يأخذ الجسم شكل قوس خفيف.",
+            "الضغط بأسفل الظهر على الأرض والثبات للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "رفع الساقين أعلى إن ارتفع الظهر",
+            "الأضلاع منخفضة نحو الحوض"
+          ],
+          "breathing_cue": "تنفّس قصير وهادئ دون إرخاء البطن.",
+          "common_mistakes": [
+            "تقوّس أسفل الظهر.",
+            "شدّ الرقبة للأمام."
+          ],
+          "search_aliases": [
+            "هولو بودي",
+            "الثبات القاربي"
+          ]
+        },
+        "en": {
+          "name": "Hollow body hold",
+          "summary": "An advanced trunk hold with the arms and legs long and the lower back pressed down.",
+          "instruction_steps": [
+            "Lie on your back with the arms overhead and the legs long.",
+            "Lift the shoulders and legs a little off the floor so the body forms a shallow curve.",
+            "Press the lower back into the floor and hold for the set time."
+          ],
+          "coaching_cues": [
+            "Raise the legs if the back lifts",
+            "Draw the ribs toward the pelvis"
+          ],
+          "breathing_cue": "Take short calm breaths without letting the abs go.",
+          "common_mistakes": [
+            "Arching the lower back.",
+            "Straining the neck forward."
+          ],
+          "search_aliases": [
+            "hollow hold",
+            "hollow body"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "v-up",
+      "media_key": "ex-1043",
+      "exercise_id": "60000000-0000-4000-8000-000000001043",
+      "release_id": "61000000-0000-4000-8000-000000001043",
+      "media_asset_id": "62000000-0000-4000-8000-000000001043",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "seated-knee-tuck",
+          "toe-reach-crunch"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الجذع والساقين معاً",
+          "summary": "تمرين متقدم يرفع الجذع والساقين معاً حتى تلتقي اليدان بالقدمين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والذراعان ممدودتان فوق الرأس والساقان ممدودتان.",
+            "رفع الجذع والساقين معاً ومدّ اليدين نحو القدمين.",
+            "النزول ببطء إلى وضع البداية دون ارتطام."
+          ],
+          "coaching_cues": [
+            "الحركة بالبطن لا بالزخم",
+            "ثني الركبتين قليلاً عند التعب"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع النزول.",
+          "common_mistakes": [
+            "الارتطام بالأرض عند النزول.",
+            "تقوّس الظهر بين التكرارات."
+          ],
+          "search_aliases": [
+            "في أب",
+            "رفع الجسم"
+          ]
+        },
+        "en": {
+          "name": "V-up",
+          "summary": "An advanced exercise lifting the trunk and legs together until the hands meet the feet.",
+          "instruction_steps": [
+            "Lie on your back with the arms overhead and the legs long.",
+            "Lift the trunk and legs together and reach the hands toward the feet.",
+            "Lower slowly to the start without crashing down."
+          ],
+          "coaching_cues": [
+            "Lift with the abs, not momentum",
+            "Bend the knees a little when tired"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Crashing to the floor on the way down.",
+            "Arching the back between reps."
+          ],
+          "search_aliases": [
+            "v ups",
+            "jackknife"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hanging-leg-raise",
+      "media_key": "ex-1044",
+      "exercise_id": "60000000-0000-4000-8000-000000001044",
+      "release_id": "61000000-0000-4000-8000-000000001044",
+      "media_asset_id": "62000000-0000-4000-8000-000000001044",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "pull_up_bar",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "hanging-knee-raise",
+          "lying-leg-raise"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "lying-leg-raise"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and lower-back load"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الساقين معلقاً",
+          "summary": "تمرين متقدم لأسفل البطن برفع الساقين الممدودتين أثناء التعلق بالعقلة.",
+          "instruction_steps": [
+            "التعلق بالعقلة والذراعان ممدودتان والكتفان فعّالتان.",
+            "رفع الساقين الممدودتين حتى مستوى الوركين أو أعلى بتحكّم.",
+            "إنزالهما ببطء ووقف الأرجحة قبل التكرار التالي."
+          ],
+          "coaching_cues": [
+            "لفّ الحوض في أعلى الحركة",
+            "الساقان معاً"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "الأرجحة لرفع الساقين.",
+            "رفع الساقين بالظهر المقوّس."
+          ],
+          "search_aliases": [
+            "هانقنق ليق ريز",
+            "رفع أرجل على العقلة"
+          ]
+        },
+        "en": {
+          "name": "Hanging leg raise",
+          "summary": "An advanced lower-ab exercise lifting the straight legs while hanging from a bar.",
+          "instruction_steps": [
+            "Hang from the bar with the arms straight and the shoulders active.",
+            "Lift the straight legs to hip height or higher with control.",
+            "Lower them slowly and stop the swing before the next rep."
+          ],
+          "coaching_cues": [
+            "Curl the pelvis at the top",
+            "Keep the legs together"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Swinging to get the legs up.",
+            "Lifting with an arched back."
+          ],
+          "search_aliases": [
+            "hanging leg lift",
+            "toes to bar prep"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "star-side-plank",
+      "media_key": "ex-1045",
+      "exercise_id": "60000000-0000-4000-8000-000000001045",
+      "release_id": "61000000-0000-4000-8000-000000001045",
+      "media_asset_id": "62000000-0000-4000-8000-000000001045",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 15
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "side-plank-hip-dip",
+          "side-plank"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك الجانبي النجمي",
+          "summary": "ثبات جانبي متقدم على الكف مع رفع الذراع والساق العلويتين.",
+          "instruction_steps": [
+            "البدء في البلانك الجانبي على الكف والقدمان فوق بعضهما.",
+            "رفع الذراع العلوية نحو السقف ثم رفع الساق العلوية بقدر مريح.",
+            "الثبات للمدة المطلوبة ثم النزول بهدوء؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "الحوض مرتفع طوال الثبات",
+            "الكف تحت الكتف مباشرة"
+          ],
+          "breathing_cue": "تنفّس بهدوء طوال الثبات.",
+          "common_mistakes": [
+            "هبوط الحوض عند رفع الساق.",
+            "دوران الصدر نحو الأرض."
+          ],
+          "search_aliases": [
+            "ستار بلانك",
+            "بلانك النجمة"
+          ]
+        },
+        "en": {
+          "name": "Star side plank",
+          "summary": "An advanced side hold on the hand with the top arm and leg lifted.",
+          "instruction_steps": [
+            "Start in a side plank on the hand with the feet stacked.",
+            "Reach the top arm to the ceiling, then lift the top leg as far as is comfortable.",
+            "Hold for the set time, then lower softly; the time is per side."
+          ],
+          "coaching_cues": [
+            "Keep the hips high throughout",
+            "Hand right under the shoulder"
+          ],
+          "breathing_cue": "Breathe calmly through the hold.",
+          "common_mistakes": [
+            "Dropping the hips as the leg lifts.",
+            "Rolling the chest toward the floor."
+          ],
+          "search_aliases": [
+            "star plank",
+            "side star"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "long-lever-plank",
+      "media_key": "ex-1046",
+      "exercise_id": "60000000-0000-4000-8000-000000001046",
+      "release_id": "61000000-0000-4000-8000-000000001046",
+      "media_asset_id": "62000000-0000-4000-8000-000000001046",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [],
+        "similar": [
+          "body-saw-plank"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and lower-back load"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك بذراع طويلة",
+          "summary": "نسخة أصعب من البلانك بوضع المرفقين أمام الكتفين لزيادة العزم على الجذع.",
+          "instruction_steps": [
+            "البدء في البلانك على الساعدين.",
+            "تقديم المرفقين بضعة سنتيمترات أمام الكتفين مع بقاء الجسم مستقيماً.",
+            "شدّ البطن والأرداف والثبات للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "زيادة المسافة تدريجياً",
+            "الحوض لا يهبط"
+          ],
+          "breathing_cue": "تنفّس بهدوء دون حبس النفس.",
+          "common_mistakes": [
+            "هبوط الحوض وتقوّس الظهر.",
+            "تقديم المرفقين أكثر من القدرة."
+          ],
+          "search_aliases": [
+            "لونق ليفر بلانك",
+            "بلانك طويل"
+          ]
+        },
+        "en": {
+          "name": "Long-lever plank",
+          "summary": "A harder plank with the elbows placed ahead of the shoulders to load the trunk more.",
+          "instruction_steps": [
+            "Start in a forearm plank.",
+            "Move the elbows a few centimetres ahead of the shoulders while the body stays straight.",
+            "Brace the abs and glutes and hold for the set time."
+          ],
+          "coaching_cues": [
+            "Increase the distance gradually",
+            "Do not let the hips sag"
+          ],
+          "breathing_cue": "Breathe calmly without holding your breath.",
+          "common_mistakes": [
+            "Letting the hips sag and the back arch.",
+            "Reaching the elbows further than you can control."
+          ],
+          "search_aliases": [
+            "extended plank",
+            "long lever"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "body-saw-plank",
+      "media_key": "ex-1047",
+      "exercise_id": "60000000-0000-4000-8000-000000001047",
+      "release_id": "61000000-0000-4000-8000-000000001047",
+      "media_asset_id": "62000000-0000-4000-8000-000000001047",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [],
+        "similar": [
+          "long-lever-plank"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and lower-back load"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك المنشاري",
+          "summary": "تمرين متقدم يحرّك الجسم للأمام والخلف من وضع البلانك على الساعدين.",
+          "instruction_steps": [
+            "البدء في البلانك على الساعدين والقدمان على أطراف الأصابع.",
+            "دفع الجسم للخلف ببطء بالكتفين ثم سحبه للأمام قليلاً.",
+            "تكرار الحركة بمدى صغير مع بقاء الجسم مستقيماً."
+          ],
+          "coaching_cues": [
+            "المدى صغير في البداية",
+            "الحوض في خط الجسم"
+          ],
+          "breathing_cue": "زفير مع الحركة للخلف، وشهيق مع العودة.",
+          "common_mistakes": [
+            "تقوّس أسفل الظهر عند الدفع للخلف.",
+            "المدى الكبير قبل إتقان الحركة."
+          ],
+          "search_aliases": [
+            "بودي سو",
+            "بلانك منشار"
+          ]
+        },
+        "en": {
+          "name": "Body saw plank",
+          "summary": "An advanced exercise rocking the body back and forth from a forearm plank.",
+          "instruction_steps": [
+            "Start in a forearm plank on the toes.",
+            "Push the body slowly back from the shoulders, then draw it a little forward.",
+            "Repeat with a small range while the body stays straight."
+          ],
+          "coaching_cues": [
+            "Start with a small range",
+            "Keep the hips in line"
+          ],
+          "breathing_cue": "Breathe out as you rock back and in as you return.",
+          "common_mistakes": [
+            "Arching the lower back on the way back.",
+            "Using a big range before the move is solid."
+          ],
+          "search_aliases": [
+            "body saw",
+            "plank saw"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hollow-body-rock",
+      "media_key": "ex-1048",
+      "exercise_id": "60000000-0000-4000-8000-000000001048",
+      "release_id": "61000000-0000-4000-8000-000000001048",
+      "media_asset_id": "62000000-0000-4000-8000-000000001048",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "hollow-body-hold"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back load"
+      },
+      "translations": {
+        "ar": {
+          "name": "التأرجح المجوّف",
+          "summary": "تمرين متقدم يتأرجح فيه الجسم كقطعة واحدة من وضع الثبات المجوّف.",
+          "instruction_steps": [
+            "الدخول في وضع الثبات المجوّف والذراعان فوق الرأس.",
+            "التأرجح بلطف للأمام والخلف دون أن يتغيّر شكل الجسم.",
+            "التوقف فوراً إن ارتفع أسفل الظهر أو تفكّك الشكل."
+          ],
+          "coaching_cues": [
+            "الجسم قطعة واحدة",
+            "التأرجح صغير ومتحكَّم به"
+          ],
+          "breathing_cue": "تنفّس قصير ومنتظم.",
+          "common_mistakes": [
+            "ثني الوركين لصنع الأرجحة.",
+            "إرخاء البطن في منتصف المجموعة."
+          ],
+          "search_aliases": [
+            "هولو روك",
+            "أرجحة القارب"
+          ]
+        },
+        "en": {
+          "name": "Hollow body rock",
+          "summary": "An advanced exercise rocking the body as one piece from the hollow hold.",
+          "instruction_steps": [
+            "Get into the hollow hold with the arms overhead.",
+            "Rock gently forward and back without changing the shape of the body.",
+            "Stop at once if the lower back lifts or the shape breaks."
+          ],
+          "coaching_cues": [
+            "Move as one piece",
+            "Keep the rock small and controlled"
+          ],
+          "breathing_cue": "Take short, even breaths.",
+          "common_mistakes": [
+            "Bending at the hips to make the rock.",
+            "Letting the abs go halfway through."
+          ],
+          "search_aliases": [
+            "hollow rocks",
+            "hollow rock"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "windshield-wiper",
+      "media_key": "ex-1049",
+      "exercise_id": "60000000-0000-4000-8000-000000001049",
+      "release_id": "61000000-0000-4000-8000-000000001049",
+      "media_asset_id": "62000000-0000-4000-8000-000000001049",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "russian-twist"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded spinal rotation: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "ماسحة الزجاج",
+          "summary": "تمرين متقدم للخصر بإنزال الساقين المرفوعتين إلى جهة ثم الأخرى مع ثبات الكتفين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والذراعان ممدودتان إلى الجانبين والساقان مرفوعتان نحو السقف.",
+            "إنزال الساقين معاً نحو جهة بتحكّم مع بقاء الكتفين على الأرض.",
+            "إعادتهما إلى المنتصف ثم إلى الجهة الأخرى بالتناوب."
+          ],
+          "coaching_cues": [
+            "المدى بقدر ما تبقى الكتفان على الأرض",
+            "ثني الركبتين يسهّل التمرين"
+          ],
+          "breathing_cue": "زفير مع إعادة الساقين إلى المنتصف.",
+          "common_mistakes": [
+            "إسقاط الساقين بسرعة إلى الجانب.",
+            "رفع الكتف المقابل عن الأرض."
+          ],
+          "search_aliases": [
+            "ويندشيلد وايبر",
+            "ماسحات"
+          ]
+        },
+        "en": {
+          "name": "Windshield wiper",
+          "summary": "An advanced waist exercise lowering the raised legs to one side, then the other, with the shoulders still.",
+          "instruction_steps": [
+            "Lie on your back with the arms out to the sides and the legs raised to the ceiling.",
+            "Lower both legs together toward one side with control while the shoulders stay down.",
+            "Bring them back to the middle, then to the other side in turn."
+          ],
+          "coaching_cues": [
+            "Go only as far as the shoulders stay down",
+            "Bending the knees makes it easier"
+          ],
+          "breathing_cue": "Breathe out as the legs come back to the middle.",
+          "common_mistakes": [
+            "Dropping the legs fast to the side.",
+            "Lifting the opposite shoulder off the floor."
+          ],
+          "search_aliases": [
+            "wipers",
+            "lying windshield wipers"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-russian-twist",
+      "media_key": "ex-1050",
+      "exercise_id": "60000000-0000-4000-8000-000000001050",
+      "release_id": "61000000-0000-4000-8000-000000001050",
+      "media_asset_id": "62000000-0000-4000-8000-000000001050",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "obliques",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 16,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "russian-twist"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "russian-twist"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded spinal rotation: the physiotherapist checks the load cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "الدوران الروسي بالدمبل",
+          "summary": "نسخة أصعب من الدوران الروسي بحمل دمبل واحد أمام الصدر.",
+          "instruction_steps": [
+            "الجلوس والركبتان مثنيتان والميل للخلف قليلاً بظهر طويل، مع مسك دمبل بالكفين أمام الصدر.",
+            "لفّ الجذع لتقريب الدمبل من الأرض بجانب الورك.",
+            "العودة عبر المنتصف واللف إلى الجهة الأخرى ببطء."
+          ],
+          "coaching_cues": [
+            "البدء بوزن خفيف",
+            "الدمبل قريب من الجسم"
+          ],
+          "breathing_cue": "زفير مع كل دوران.",
+          "common_mistakes": [
+            "اختيار وزن يجرّ الظهر إلى الانحناء.",
+            "أرجحة الدمبل بسرعة."
+          ],
+          "search_aliases": [
+            "رشن تويست دمبل",
+            "لف بالدمبل"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell Russian twist",
+          "summary": "A harder Russian twist holding one dumbbell in front of the chest.",
+          "instruction_steps": [
+            "Sit with the knees bent, lean back a little with a long back and hold one dumbbell in both hands at the chest.",
+            "Turn the trunk to bring the dumbbell toward the floor beside the hip.",
+            "Come back through the middle and turn to the other side slowly."
+          ],
+          "coaching_cues": [
+            "Start with a light weight",
+            "Keep the dumbbell close"
+          ],
+          "breathing_cue": "Breathe out on every turn.",
+          "common_mistakes": [
+            "Choosing a weight that rounds the back.",
+            "Swinging the dumbbell fast."
+          ],
+          "search_aliases": [
+            "weighted russian twist",
+            "dumbbell twist"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pelvic-floor-contraction",
+      "media_key": "ex-1051",
+      "exercise_id": "60000000-0000-4000-8000-000000001051",
+      "release_id": "61000000-0000-4000-8000-000000001051",
+      "media_asset_id": "62000000-0000-4000-8000-000000001051",
+      "area": "abs",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "core",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 60
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "diaphragmatic-breathing",
+          "pelvic-tilt"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "pelvic-floor work (CNT5c-F01): the physiotherapist checks the cues, the counts and the referral advice (pregnancy, after birth, pelvic pain) before use"
+      },
+      "translations": {
+        "ar": {
+          "name": "شدّ عضلات قاع الحوض",
+          "summary": "شدّ ورفع بطيء لعضلات قاع الحوض ثم إرخاؤها كاملاً، لبناء التحكم بها دون حركة ظاهرة.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والقدمان على الأرض، والبطن والأرداف مرتاحة.",
+            "شدّ العضلات التي تمنع خروج الريح والبول ورفعها بلطف إلى الداخل والأعلى.",
+            "إبقاء الشدّ نحو خمس ثوانٍ مع تنفّس هادئ.",
+            "إرخاء العضلات كاملاً نحو خمس ثوانٍ قبل التكرار التالي."
+          ],
+          "coaching_cues": [
+            "الشدّ من الداخل، والأرداف والفخذان مرتاحة",
+            "الإرخاء الكامل جزء من التمرين"
+          ],
+          "breathing_cue": "تنفّس طبيعي طوال الشدّ دون حبس النفس.",
+          "common_mistakes": [
+            "حبس النفس أثناء الشدّ.",
+            "شدّ الأرداف أو البطن أو الفخذين بدل قاع الحوض.",
+            "الدفع إلى الأسفل بدل الرفع إلى الأعلى."
+          ],
+          "search_aliases": [
+            "تمرين كيجل",
+            "شد قاع الحوض",
+            "تمارين قاع الحوض"
+          ]
+        },
+        "en": {
+          "name": "Pelvic floor contraction",
+          "summary": "A slow squeeze and lift of the pelvic floor muscles followed by a full release, building control without visible movement.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent, the feet on the floor and the belly and glutes relaxed.",
+            "Gently squeeze the muscles that hold back wind and urine and lift them inwards and upwards.",
+            "Keep the squeeze for about five seconds while breathing calmly.",
+            "Let the muscles go completely for about five seconds before the next repetition."
+          ],
+          "coaching_cues": [
+            "Squeeze from the inside; keep the glutes and thighs relaxed",
+            "The full release is part of the exercise"
+          ],
+          "breathing_cue": "Keep breathing normally through the squeeze; never hold your breath.",
+          "common_mistakes": [
+            "Holding the breath during the squeeze.",
+            "Clenching the glutes, belly or thighs instead of the pelvic floor.",
+            "Bearing down instead of lifting up."
+          ],
+          "search_aliases": [
+            "kegel",
+            "pelvic floor squeeze",
+            "pelvic floor exercise"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WID1 (D-055 C46): the Arabic text of the home-screen widgets (see values/wid1_strings.xml). -->
+<resources>
+    <string name="wid1_streak_label">السلسلة</string>
+    <string name="wid1_streak_wide_label">السلسلة، عريضة</string>
+    <string name="wid1_goal_label">الهدف الأسبوعي</string>
+    <string name="wid1_goal_wide_label">الهدف الأسبوعي، عريضة</string>
+    <string name="wid1_streak_description">سلسلة أيامك المتتالية الحالية</string>
+    <string name="wid1_goal_description">أيام تدريبك هذا الأسبوع مقابل هدفك</string>
+    <string name="wid1_streak_title">من الأيام المتتالية</string>
+    <string name="wid1_goal_title">الهدف الأسبوعي</string>
+    <string name="wid1_empty">افتح عزم لترى سلسلتك وهدفك الأسبوعي</string>
+    <string name="wid1_goal_unset">لم تحدد هدفك الأسبوعي بعد. افتح عزم لتحديده.</string>
+    <string name="wid1_goal_summary">الهدف الأسبوعي: %1$d من %2$d</string>
+    <plurals name="wid1_streak_summary">
+        <item quantity="zero">السلسلة: %d يوم</item>
+        <item quantity="one">السلسلة: يوم واحد</item>
+        <item quantity="two">السلسلة: يومان</item>
+        <item quantity="few">السلسلة: %d أيام</item>
+        <item quantity="many">السلسلة: %d يومًا</item>
+        <item quantity="other">السلسلة: %d يوم</item>
+    </plurals>
+    <string-array name="wid1_weekday_short">
+        <item>اثن</item>
+        <item>ثلا</item>
+        <item>أرب</item>
+        <item>خمي</item>
+        <item>جمع</item>
+        <item>سبت</item>
+        <item>أحد</item>
+    </string-array>
+</resources>

@@ -1,0 +1,245 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Required for every build type, including release: the app talks to
+         the Supabase project (auth, database, storage) over HTTPS at
+         runtime. The stock Flutter template only declares this permission
+         in src/debug and src/profile (added there for the Flutter tool's
+         own VM service and hot reload traffic), which is enough for a debug
+         or profile build but leaves release builds without network access.
+         Confirmed on a real device (2026-09-10): a release APK built
+         without this line fails every network call with "no connection"
+         despite live WiFi and signal. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- SR6/RFC-0002 (D-032): local workout reminders. POST_NOTIFICATIONS is
+         the Android 13+ runtime permission, asked only after the in-app
+         explanation. RECEIVE_BOOT_COMPLETED lets the plugin's boot receiver
+         re-arm the scheduled reminders after a reboot. Reminders are inexact
+         on purpose: neither SCHEDULE_EXACT_ALARM nor USE_EXACT_ALARM is
+         declared (test/features/reminders/release_manifest_test.dart). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <!-- HC1 Health Connect block 1 of 3 (RFC-0006 §C.2, D-047): the two write
+         permissions, nothing else health-related: no READ_*, no background
+         read, no exercise route, total calories or planned exercise. They
+         must match the Play Console Health apps declaration (§H.2). A first
+         upload without the declaration removes the three blocks with
+         tools:node="remove" in a release overlay (§H.3, Q-11). Asserted by
+         test/features/health_connect/hc1_release_manifest_test.dart. -->
+    <uses-permission android:name="android.permission.health.WRITE_EXERCISE"/>
+    <uses-permission android:name="android.permission.health.WRITE_ACTIVE_CALORIES_BURNED"/>
+    <!-- HC2 (RFC-0006 A1 §C.1, D-057): weight and height, read and write.
+         Six health permissions in all; still no READ_HEALTH_DATA_IN_BACKGROUND
+         and no READ_HEALTH_DATA_HISTORY (AZM reads only while open and only
+         Health Connect's default 30-day window). The Health apps declaration
+         names all six (S21). -->
+    <uses-permission android:name="android.permission.health.READ_WEIGHT"/>
+    <uses-permission android:name="android.permission.health.WRITE_WEIGHT"/>
+    <uses-permission android:name="android.permission.health.READ_HEIGHT"/>
+    <uses-permission android:name="android.permission.health.WRITE_HEIGHT"/>
+    <!-- S19-F06 / SEC1-D04: no backup and no device transfer. The app's
+         SharedPreferences hold the Supabase session and the active workout
+         document; a backup copy would clone the session on another device
+         and survive the in-app deletion wipe. allowBackup="false" covers
+         Android 11 and older; Android 12+ ignores it for device transfer,
+         so dataExtractionRules excludes every domain for both paths.
+         Asserted by test/features/reminders/release_manifest_test.dart.
+         WID1: supportsRtl lets the home-screen widgets (native views) mirror
+         for Arabic; Flutter draws its own direction and is unaffected. -->
+    <application
+        android:label="AZM"
+        android:supportsRtl="true"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <!-- Flutter's built-in deep linking is OFF on purpose. With it on,
+                 the engine hands go_router the raw intent URI, whose path for
+                 com.azm.fit://auth/confirm is just "/confirm" - the "auth"
+                 host is dropped - so it matches no route and the session gate
+                 redirects it to /auth, overwriting the correct navigation.
+                 Proven on an API 35 emulator on 2026-09-04: the redirect ran
+                 three times per warm link, the last with
+                 matched=/confirm uri=com.azm.fit://auth/confirm?...
+                 lib/app/router/auth_deep_link_listener.dart owns the routing
+                 instead; it reads the host and maps the link to /auth/confirm
+                 or /auth/reset. -->
+            <meta-data
+              android:name="flutter_deeplinking_enabled"
+              android:value="false"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <!-- Emailed confirmation and password-reset links
+                 (contracts/backend/auth-email.v1.md). GoTrue verifies the
+                 token on its own endpoint and redirects the browser to
+                 com.azm.fit://auth/confirm or com.azm.fit://auth/reset, which
+                 backend/supabase/config.toml allow-lists. The scheme is the
+                 provisional D-008 bundle id. android:launchMode="singleTop"
+                 above keeps the running task, and the link reaches Dart
+                 through app_links, which both supabase_flutter's session
+                 detection and lib/app/router/auth_deep_link_listener.dart
+                 read. Flutter's own deep linking stays off: it would derive
+                 the route from the URI path alone and lose the "auth" host. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="com.azm.fit" android:host="auth"/>
+            </intent-filter>
+        </activity>
+        <!-- HC1 Health Connect block 2 of 3 (RFC-0006 §C.2, TM-38): the
+             privacy-policy rationale that Health Connect's permission screen
+             links to. The activity opens the hosted policy URL (the same as
+             in Play Console) and finishes; it reads nothing from the intent,
+             has no deep-link filter and starts no Flutter route. It must be
+             exported for Health Connect on Android 13 and lower to start it;
+             the Android 14+ alias is guarded by the system permission
+             START_VIEW_PERMISSION_USAGE. -->
+        <activity
+            android:name=".HealthPermissionsRationaleActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:name="ViewPermissionUsageActivity"
+            android:exported="true"
+            android:targetActivity=".HealthPermissionsRationaleActivity"
+            android:permission="android.permission.START_VIEW_PERMISSION_USAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+            </intent-filter>
+        </activity-alias>
+        <!-- SR6/RFC-0002: flutter_local_notifications' receivers. Both are
+             android:exported="false" (TM-29: the design reference's exported
+             reminder receiver let any app fire it). The boot receiver only
+             receives the system's own boot and package-replaced broadcasts;
+             AZM declares no broadcast action of its own. -->
+        <receiver
+            android:exported="false"
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver" />
+        <receiver
+            android:exported="false"
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON"/>
+            </intent-filter>
+        </receiver>
+        <!-- SR6b/RFC-0002 criterion 9: the plugin's action receiver runs the
+             "Remind me in 30 min" snooze in a background isolate, without
+             opening the app. Not exported (TM-29): only the plugin's own
+             immutable PendingIntent reaches it. -->
+        <receiver
+            android:exported="false"
+            android:name="com.dexterous.flutterlocalnotifications.ActionBroadcastReceiver" />
+        <!-- WID1 (D-055 C46): the four home-screen widgets, streak and
+             weekly goal in 2×2 and wide. Not exported (TM-29): the system's
+             widget service still delivers APPWIDGET_UPDATE, and the midnight
+             refresh is AZM's own explicit, immutable PendingIntent. They read
+             only the device snapshot (HomeWidgetStore) and never the network.
+             Asserted by test/features/home/wid1_android_resources_test.dart. -->
+        <receiver
+            android:name=".StreakWidgetSmall"
+            android:exported="false"
+            android:label="@string/wid1_streak_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/wid1_streak_small_info" />
+        </receiver>
+        <receiver
+            android:name=".StreakWidget"
+            android:exported="false"
+            android:label="@string/wid1_streak_wide_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/wid1_streak_wide_info" />
+        </receiver>
+        <receiver
+            android:name=".WeeklyGoalWidgetSmall"
+            android:exported="false"
+            android:label="@string/wid1_goal_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/wid1_goal_small_info" />
+        </receiver>
+        <receiver
+            android:name=".WeeklyGoalWidget"
+            android:exported="false"
+            android:label="@string/wid1_goal_wide_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/wid1_goal_wide_info" />
+        </receiver>
+        <!-- SR6b: the reminder notification's monochrome small icon. Dart
+             names it by string only (AndroidInitializationSettings), so this
+             reference keeps it through release resource shrinking. -->
+        <meta-data
+            android:name="com.azm.fit.reminder_small_icon"
+            android:resource="@drawable/ic_stat_azm" />
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- RP3: the voice coach (flutter_tts) binds the device's own
+             text-to-speech engine; Android 11+ package visibility hides it
+             without this query. No permission is added. -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <!-- HC1 Health Connect block 3 of 3 (RFC-0006 §C.2): lets the SDK
+             check whether the Health Connect app is installed (Android 13
+             and lower). -->
+        <package android:name="com.google.android.apps.healthdata"/>
+    </queries>
+</manifest>

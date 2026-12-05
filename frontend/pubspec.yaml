@@ -1,0 +1,184 @@
+name: azm_app
+description: "AZM fitness app (Flutter foundation)."
+publish_to: 'none'
+
+version: 0.9.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Accepted baseline libraries (docs/architecture/OVERVIEW.md).
+  # Do not add Dio, GetIt, Freezed, code-generated Riverpod or an offline
+  # database until a feature proves the need and the dependency is recorded.
+  # Already the transitive deep-link plugin behind `supabase_flutter`'s
+  # session detection; depended on directly so the app can route the same
+  # `com.azm.fit://auth/*` link to the screen that owns it (S09).
+  app_links: ^7.2.1
+  # SF3/D-027: the player's bundled cue tones (`assets/audio/`). Pinned; on
+  # the media stream (Android) and the ambient category (iOS) so the user's
+  # volume and ringer switch rule it (docs/architecture/OVERVIEW.md).
+  audioplayers: 6.8.1
+  cupertino_icons: ^1.0.8
+  # MUS1 (D-048): the system file picker for importing the user's own audio
+  # files into the in-workout playlist (`FileType.audio`). On Android it
+  # opens the system picker (`ACTION_GET_CONTENT`, the Storage Access
+  # Framework), so AZM declares no storage permission; the plugin adds only
+  # a `<queries>` entry. Picked files are copied into AZM's private
+  # application support storage and never uploaded. Pinned; wrapped behind
+  # `MusicFileImporter` (`features/workout/data/music_file_importer.dart`)
+  # so tests use a fake (docs/architecture/OVERVIEW.md).
+  file_picker: 13.1.0
+  # D-032/RFC-0002 (SR6): local workout reminders, scheduled on the device
+  # as inexact one-shot notifications (no exact-alarm permission, no push).
+  # Pinned; wrapped behind `ReminderScheduler`
+  # (`features/reminders/data/reminder_scheduler.dart`) so tests use a fake.
+  flutter_local_notifications: 22.3.2
+  flutter_riverpod: ^2.6.1
+  # RP3 (D-043 voice coach, F5): device text-to-speech for the player's
+  # spoken cues (exercise names, counts, next-up). Pinned; wrapped behind
+  # `VoiceCoach` (`features/workout/application/voice_coach.dart`) so the
+  # player never calls the plugin directly and tests use a fake. No voice
+  # pack is downloaded: the phone's own TTS engine speaks
+  # (docs/architecture/OVERVIEW.md). PF6: Voice Options also lists the
+  # engine's languages through `DeviceSettings`
+  # (`features/profile/data/device_settings.dart`).
+  flutter_tts: 4.2.5
+  flutter_svg: ^2.2.3
+  go_router: ^14.8.1
+  # SA1f (D-029, ADR-0008 §1): native Google Sign-In for the ID token that
+  # `linkIdentityWithIdToken`/`signInWithIdToken` hand to Supabase. Pinned.
+  # Inert unless the build is given a Web client ID
+  # (`--dart-define=AZM_GOOGLE_WEB_CLIENT_ID=...`); no secret is ever in the app.
+  google_sign_in: 7.2.0
+  http: ^1.5.0
+  # D-034/SR5: the official store review prompt (Google Play In-App Review
+  # API / iOS `SKStoreReviewController.requestReview`). Pinned; wrapped
+  # behind `ReviewGate` (`features/review/data/review_gate.dart`) so the
+  # app never calls the plugin directly and tests use a fake.
+  in_app_review: 2.0.12
+  intl: any
+  json_annotation: ^4.12.0
+  # SB3b (RFC-0005 §D.4, D-042 Q-9): the cache directory the data export is
+  # written to (never external storage). Already transitive behind
+  # `supabase_flutter`; direct and pinned since SB3b.
+  path_provider: 2.1.6
+  # Already transitive behind `supabase_flutter`; depended on directly since
+  # S13 because the active workout and its unsynced set logs must survive a
+  # process kill (ADR-0004). A key-value store is enough for one session
+  # document; this is not the offline database the note above defers.
+  # SB3b (RFC-0005 §D.4, D-042 Q-9): the system share sheet that hands the
+  # two export files to a destination the user picks; AZM uploads nothing.
+  # Pinned; wrapped behind `ExportSharer`
+  # (`features/privacy/data/data_export_files.dart`) so tests use a fake. Its
+  # Android `FileProvider` comes from the plugin's own manifest. PF6: also
+  # Settings' "Share with friends" text, behind `DeviceSettings`.
+  share_plus: 13.3.1
+  shared_preferences: ^2.5.5
+  supabase_flutter: 2.17.2
+  # SR6: `TZDateTime` for `zonedSchedule`. Already transitive behind
+  # `flutter_local_notifications`; direct per its README. Only the built-in
+  # UTC location is used (no bundled database is loaded).
+  timezone: 0.11.2
+  # PF4 (PAR1-Q6, D-056): "Tell us what you want" opens a `mailto:` to the
+  # support address (`core/config/support_contact.dart`). Already transitive
+  # behind `supabase_flutter` at this version; direct and pinned since PF4.
+  # Wrapped behind `supportMailLauncherProvider` so tests use a fake.
+  url_launcher: 6.3.2
+  # SF3 addendum A1: keeps the screen on while a workout runs in the player,
+  # released on finish, abandon, leaving the player and backgrounding.
+  # Pinned (docs/architecture/OVERVIEW.md).
+  wakelock_plus: 1.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Runs the S13 flows on the azm_api35 emulator against the mocks with the
+  # real SharedPreferences store (`integration_test/`). Ships with the SDK.
+  integration_test:
+    sdk: flutter
+  build_runner: ^2.4.13
+  flutter_lints: ^6.0.0
+  json_serializable: ^6.9.0
+  # DEF-06: generates the Android adaptive launcher icon and the iOS
+  # `AppIcon` set from `assets/brand/` at build time. Build-time tooling
+  # only — no runtime code, run manually via `dart run
+  # flutter_launcher_icons` after an asset changes (recorded in
+  # `docs/architecture/OVERVIEW.md` "Baseline libraries").
+  flutter_launcher_icons: 0.14.3
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  # Fonts (D-043, RP1): the design reference's Latin face, Outfit, and
+  # Noto Naskh Arabic, the face Android draws the reference's Arabic in.
+  # Both are variable fonts from the Google Fonts repository (google/fonts
+  # `ofl/outfit`, `ofl/notonaskharabic`), SIL OFL 1.1 with no Reserved Font
+  # Name; Flutter maps `fontWeight` onto their `wght` axis. Outfit is
+  # unmodified; Noto Naskh Arabic is subset to drop its Latin letters,
+  # digits and ASCII punctuation, so the Arabic theme draws those in Outfit
+  # as the reference does (provenance: `assets/fonts/FONTS.md`). They
+  # replace D-031's Tajawal and Inter. Runtime font downloading stays
+  # forbidden; the licences are committed alongside the files.
+  assets:
+    - assets/brand/app_icon_512.png
+    - assets/audio/
+    - assets/exercise_media/
+    - assets/exercise_media/pilot/
+    # MEDIA1 (RFC-0011 §C.4, MEDIA1-D04): the ART3 pilot stills, listed one by
+    # one so the MP4 loops, JPEG posters and the `female-uncovered` study stay
+    # out of the app (≈ 66 KB). Shown only with
+    # `--dart-define=AZM_MEDIA_PILOT=true`: no pilot pose is signed yet.
+    - assets/exercise_media/pilot3d/bodyweight-squat__female__poster__v02.webp
+    - assets/exercise_media/pilot3d/bodyweight-squat__male__poster__v02.webp
+    - assets/exercise_media/pilot3d/push-up__female__poster__v02.webp
+    - assets/exercise_media/pilot3d/push-up__male__poster__v02.webp
+    - assets/exercise_media/pilot3d/dead-bug__female__poster__v02.webp
+    - assets/exercise_media/pilot3d/dead-bug__female__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/dead-bug__male__poster__v02.webp
+    - assets/exercise_media/pilot3d/dead-bug__male__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/dumbbell-biceps-curl__female__poster__v02.webp
+    - assets/exercise_media/pilot3d/dumbbell-biceps-curl__female__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/dumbbell-biceps-curl__male__poster__v02.webp
+    - assets/exercise_media/pilot3d/dumbbell-biceps-curl__male__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/kneeling-hip-flexor-stretch__female__poster__v02.webp
+    - assets/exercise_media/pilot3d/kneeling-hip-flexor-stretch__female__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/kneeling-hip-flexor-stretch__male__poster__v02.webp
+    - assets/exercise_media/pilot3d/kneeling-hip-flexor-stretch__male__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/resistance-band-lateral-raise__female__poster__v02.webp
+    - assets/exercise_media/pilot3d/resistance-band-lateral-raise__female__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/resistance-band-lateral-raise__male__poster__v02.webp
+    - assets/exercise_media/pilot3d/resistance-band-lateral-raise__male__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/reverse-lunge__female__poster__v02.webp
+    - assets/exercise_media/pilot3d/reverse-lunge__female__thumbnail__v02.webp
+    - assets/exercise_media/pilot3d/reverse-lunge__male__poster__v02.webp
+    - assets/exercise_media/pilot3d/reverse-lunge__male__thumbnail__v02.webp
+    # CL1a (RFC-0009 §F): the 24 generic placeholder figures and the neutral one.
+    - assets/placeholders/
+    - assets/fonts/Outfit-OFL.txt
+    - assets/fonts/NotoNaskhArabic-OFL.txt
+
+  fonts:
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit-Variable.ttf
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic-Variable.ttf
+
+# DEF-06 (SF1/D-025): the brand launcher icon, generated from
+# `assets/brand/` by `dart run flutter_launcher_icons` (build-time tooling,
+# re-run manually after an asset changes — not wired into any build hook).
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/brand/app_icon.png
+  adaptive_icon_background: "#0B0B0D"
+  adaptive_icon_foreground: assets/brand/monogram.png
+  remove_alpha_ios: true

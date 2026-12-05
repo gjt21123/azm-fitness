@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- S19-F06 / SEC1-D04, Android 12+ (API 31+): nothing of AZM's leaves the
+     device through Auto Backup or a device-to-device transfer.
+     SharedPreferences hold the Supabase session (with its refresh token),
+     the active workout document with its unsynced sets and feedback
+     (azm.active_workout.v1) and the reminder schedule; a copy outside the
+     device would clone the session and outlive the in-app deletion wipe.
+     Every domain is excluded for both paths. The cost, a new phone starting
+     signed out with no reminders, is accepted (SECURITY_AND_PRIVACY.md,
+     "Device backup"). Asserted by test/features/reminders/
+     release_manifest_test.dart. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="."/>
+        <exclude domain="file" path="."/>
+        <exclude domain="database" path="."/>
+        <exclude domain="sharedpref" path="."/>
+        <exclude domain="external" path="."/>
+        <exclude domain="device_root" path="."/>
+        <exclude domain="device_file" path="."/>
+        <exclude domain="device_database" path="."/>
+        <exclude domain="device_sharedpref" path="."/>
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root" path="."/>
+        <exclude domain="file" path="."/>
+        <exclude domain="database" path="."/>
+        <exclude domain="sharedpref" path="."/>
+        <exclude domain="external" path="."/>
+        <exclude domain="device_root" path="."/>
+        <exclude domain="device_file" path="."/>
+        <exclude domain="device_database" path="."/>
+        <exclude domain="device_sharedpref" path="."/>
+    </device-transfer>
+</data-extraction-rules>

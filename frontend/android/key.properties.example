@@ -1,0 +1,17 @@
+# S21P: template for the local release-signing file. Copy it to `key.properties` in this directory
+# (frontend/android/key.properties, which .gitignore excludes) and fill it in on the machine that holds the
+# upload key. Never commit the filled-in file, the keystore or its passwords.
+# docs/runbooks/RELEASE_ANDROID.md
+#
+# Each value may instead come from an environment variable (the release workflow uses these):
+#   storeFile      AZM_UPLOAD_KEYSTORE
+#   storePassword  AZM_UPLOAD_KEYSTORE_PASSWORD
+#   keyAlias       AZM_UPLOAD_KEY_ALIAS
+#   keyPassword    AZM_UPLOAD_KEY_PASSWORD
+# A value in this file wins over the environment variable.
+
+# Absolute path, or a path relative to frontend/android/. Keep the keystore outside the repository.
+storeFile=/absolute/path/outside/the/repository/azm-upload.jks
+storePassword=TODO(owner)
+keyAlias=azm-upload
+keyPassword=TODO(owner)

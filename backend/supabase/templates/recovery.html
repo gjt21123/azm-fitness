@@ -1,0 +1,20 @@
+<!-- AZM password-reset email (contracts/backend/auth-email.v1.md, type `recovery`). Bilingual: Arabic first, then English.
+     `{{ .ConfirmationURL }}` is the GoTrue-hosted verify link that redirects to the allow-listed app deep link;
+     the raw OTP code is never rendered (D-001: no OTP). -->
+<html>
+  <body style="font-family: Arial, Helvetica, sans-serif; color: #1a1a1a; line-height: 1.6;">
+    <div dir="rtl" lang="ar" style="text-align: right;">
+      <h2>إعادة تعيين كلمة المرور</h2>
+      <p>وصلنا طلب لإعادة تعيين كلمة مرور حسابك في عزم. اضغط على الرابط التالي لاختيار كلمة مرور جديدة:</p>
+      <p><a href="{{ .ConfirmationURL }}">إعادة تعيين كلمة المرور</a></p>
+      <p>الرابط صالح لمدة ساعة واحدة ويُستخدم مرة واحدة فقط. إن لم تطلب ذلك فتجاهل هذه الرسالة؛ كلمة مرورك الحالية لم تتغير.</p>
+    </div>
+    <hr style="border: none; border-top: 1px solid #dddddd; margin: 24px 0;" />
+    <div dir="ltr" lang="en" style="text-align: left;">
+      <h2>Reset your password</h2>
+      <p>We received a request to reset the password of your AZM account. Follow the link below to choose a new password:</p>
+      <p><a href="{{ .ConfirmationURL }}">Reset password</a></p>
+      <p>The link is valid for one hour and can be used once. If you did not request this, ignore this message; your current password is unchanged.</p>
+    </div>
+  </body>
+</html>

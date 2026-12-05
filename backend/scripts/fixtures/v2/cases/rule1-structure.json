@@ -1,0 +1,18 @@
+{
+  "rule": 1,
+  "expect": "breathing_cue",
+  "why": "an English translation without its breathing cue",
+  "patch": [
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        0,
+        "translations",
+        "en",
+        "breathing_cue"
+      ],
+      "delete": true
+    }
+  ]
+}

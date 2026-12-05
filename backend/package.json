@@ -1,0 +1,31 @@
+{
+  "name": "azm-backend-tooling",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Pinned tooling for the AZM Supabase backend (Docker-free, ADR-0006)",
+  "scripts": {
+    "supabase": "supabase",
+    "sb:projects": "supabase projects list",
+    "sb:migrations": "supabase migration list --linked",
+    "sb:push:dry": "supabase db push --dry-run",
+    "sb:push": "supabase db push",
+    "sb:reset:linked": "supabase db reset --linked --yes",
+    "sb:lint": "supabase db lint --linked --level warning",
+    "sb:test": "node supabase/tests/run.mjs",
+    "content:check": "node scripts/catalog.mjs check",
+    "content:build": "node scripts/catalog.mjs build",
+    "content:import:dry": "node scripts/catalog.mjs import --dry-run",
+    "content:import": "node scripts/catalog.mjs import --apply",
+    "programs:check": "node scripts/programs.mjs check",
+    "programs:build": "node scripts/programs.mjs build",
+    "programs:import:dry": "node scripts/programs.mjs import --dry-run",
+    "programs:import": "node scripts/programs.mjs import --apply"
+  },
+  "devDependencies": {
+    "pg": "^8.13.1",
+    "supabase": "2.116.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

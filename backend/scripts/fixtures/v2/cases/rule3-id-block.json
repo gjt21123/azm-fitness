@@ -1,0 +1,43 @@
+{
+  "rule": 3,
+  "expect": "outside id_block",
+  "why": "a chest entry using a number from the leg row block",
+  "patch": [
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        1,
+        "media_key"
+      ],
+      "value": "ex-6002"
+    },
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        1,
+        "exercise_id"
+      ],
+      "value": "60000000-0000-4000-8000-000000006002"
+    },
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        1,
+        "release_id"
+      ],
+      "value": "61000000-0000-4000-8000-000000006002"
+    },
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        1,
+        "media_asset_id"
+      ],
+      "value": "62000000-0000-4000-8000-000000006002"
+    }
+  ]
+}

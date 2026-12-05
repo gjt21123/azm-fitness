@@ -1,0 +1,4653 @@
+{
+  "format": 2,
+  "shard": "dr12a",
+  "row": "DR12",
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "staged": false,
+  "map_rules": "rfc-0011",
+  "id_block": {
+    "pattern": "7x/8x000000-0000-4000-8000-000d12NNNNNN",
+    "note": "DR12 suffix 000d12; NNNNNN counts per prefix across dr12a and dr12b (71 workout release, 72 block, 73 item, 81 programme release, 82 day). Workout and programme ids are the published ones: every entry here is a new release of an existing slug."
+  },
+  "review": {
+    "status": "unapproved",
+    "coach_reviewed_by": null,
+    "physio_reviewed_by": null,
+    "physio_required": false
+  },
+  "change_note": "DR12 (RFC-0011 §E.3 and §G, D-060 Q5, D-061): light days on every former rest slot of the 11 grid challenge releases (28 numbered days, every slot a day); abs-beginner as a 16-move release; area workout titles that repeat the Discover tab name and the level. New releases only; unapproved.",
+  "notes": [
+    "Un-staged by the DR12I import row (DR12-F02) after DR6 merged: seed 020 carries this shard and development imported it with AZM_IMPORT_ALLOW_NEW_RELEASE=1 (RFC-0011 §H). A shard with staged: true is validated by programs.mjs but kept out of seeds 020-060.",
+    "map_rules: rfc-0011 applies the RFC-0011 §E.3 rules to every programme here. light_days and rest_days are JSON-only ordinals ((week - 1) * 7 + day) that the import ignores; every empty slot in a programme's span must be a declared rest day.",
+    "Published content is immutable: rereleases and program_rereleases keep the slug and id and carry a new release_id, so the import retires the published release and publishes release n+1. Enrolled users keep their release (RFC-0011 §E.5) and may use Restart plan (DR7).",
+    "AZM wrote every title, note and description; nothing is copied from the design reference. AI-drafted; unapproved until the coach signs.",
+    "Light days (D-061, RFC-0011 Q-7): the coach may swap any light day for a numbered rest day (move its ordinal to rest_days and delete the day), keeping the same count in every week, because the import requires every week to carry sessions_per_week days.",
+    "Light workouts used: morning-mobility (600 s), bedtime-stretch (600 s), neck-shoulder-release (540 s), shoulder-tension-release (540 s) for beginners; full-body-stretch (840 s), upper-body-stretch (660 s), lower-body-stretch (660 s), lower-back-care (660 s) for intermediate and advanced. They are ordinary days: they unlock in order, count in the streak and the weekly goal, and cannot be skipped (RFC-0011 §E.3 rule 4, Q-9).",
+    "Area retitles (RFC-0011 §G): 14 title-only releases, items unchanged: abs-intermediate: البطن · متوسط / Abs · Intermediate -> عضلات البطن · متوسط / Abs · Intermediate; abs-advanced: البطن · متقدم / Abs · Advanced -> عضلات البطن · متقدم / Abs · Advanced; arm-beginner: الذراعان · مبتدئ / Arms · Beginner -> الذراع · مبتدئ / Arm · Beginner; arm-intermediate: الذراعان · متوسط / Arms · Intermediate -> الذراع · متوسط / Arm · Intermediate; arm-advanced: الذراعان · متقدم / Arms · Advanced -> الذراع · متقدم / Arm · Advanced; leg-beginner: الساقان · مبتدئ / Legs · Beginner -> الساقين · مبتدئ / Legs · Beginner; leg-intermediate: الساقان · متوسط / Legs · Intermediate -> الساقين · متوسط / Legs · Intermediate; leg-advanced: الساقان · متقدم / Legs · Advanced -> الساقين · متقدم / Legs · Advanced; shoulder-back-beginner: الكتفان والظهر · مبتدئ / Shoulders & back · Beginner -> الظهر والكتفين · مبتدئ / Back & shoulders · Beginner; shoulder-back-intermediate: الكتفان والظهر · متوسط / Shoulders & back · Intermediate -> الظهر والكتفين · متوسط / Back & shoulders · Intermediate; shoulder-back-advanced: الكتفان والظهر · متقدم / Shoulders & back · Advanced -> الظهر والكتفين · متقدم / Back & shoulders · Advanced; forearm-beginner: الساعد · مبتدئ / Forearms · Beginner -> الساعد · مبتدئ / Forearm · Beginner; forearm-intermediate: الساعد · متوسط / Forearms · Intermediate -> الساعد · متوسط / Forearm · Intermediate; forearm-advanced: الساعد · متقدم / Forearms · Advanced -> الساعد · متقدم / Forearm · Advanced. chest-* and glute-* already match the tab names and are not re-released.",
+    "abs-beginner: 16 main moves (D-060 Q7 counts the main part), all beginner and equipment-free, no jumping; a one-minute warm-up and a breathing and stretch cool-down; derived duration 960 s (RFC-0011 §G: at most 1,000 s)."
+  ],
+  "entries": [],
+  "rereleases": [
+    {
+      "slug": "abs-intermediate",
+      "workout_id": "70000000-0000-4000-8000-000000000029",
+      "release_id": "71000000-0000-4000-8000-000d12000001",
+      "estimated_duration_seconds": 1080,
+      "translations": {
+        "ar": {
+          "title": "عضلات البطن · متوسط",
+          "notes": "دائرة جذع من ثلاث جولات: الحشرة الميتة والبلانك والبلانك الجانبي لكل جانب ومتسلق الجبل بالوقت. تمارين الجذع تقوّي الوسط، لكنها لا تحرق دهون البطن وحدها."
+        },
+        "en": {
+          "title": "Abs · Intermediate",
+          "notes": "A three-round core circuit: dead bugs, planks, side planks per side and timed mountain climbers. Core training strengthens the trunk; it does not burn belly fat on its own."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000001",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000001",
+              "exercise": "jumping-jack",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000002",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000003",
+              "exercise": "bodyweight-squat",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000002",
+          "kind": "circuit",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 45,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000004",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000005",
+              "exercise": "plank",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000006",
+              "exercise": "side-plank",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000007",
+              "exercise": "mountain-climber",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000003",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000008",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "abs-advanced",
+      "workout_id": "70000000-0000-4000-8000-000000000030",
+      "release_id": "71000000-0000-4000-8000-000d12000002",
+      "estimated_duration_seconds": 1740,
+      "translations": {
+        "ar": {
+          "title": "عضلات البطن · متقدم",
+          "notes": "أربع جولات من تمارين جذع متقدمة: ثبات الجسم المجوّف ورفع الجذع والساقين معاً ومسّاحة الزجاج والبلانك المنشاري. أبقِ أسفل الظهر ملاصقاً للأرض، وأنهِ الثبات مبكراً بدل أن يهبط الورك. تمارين الجذع تقوّي الوسط، لكنها لا تحرق دهون البطن وحدها."
+        },
+        "en": {
+          "title": "Abs · Advanced",
+          "notes": "Four rounds of advanced core moves: hollow holds, V-ups, windshield wipers and body-saw planks. Keep the lower back down and stop a hold early rather than let the hips sag. Core training strengthens the trunk; it does not burn belly fat on its own."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000004",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000009",
+              "exercise": "march-in-place",
+              "target_kind": "duration",
+              "target_min": 40,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000010",
+              "exercise": "pelvic-tilt",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000011",
+              "exercise": "cat-cow",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000012",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000005",
+          "kind": "circuit",
+          "rounds": 4,
+          "rest_between_rounds_seconds": 30,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000013",
+              "exercise": "hollow-body-hold",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000014",
+              "exercise": "v-up",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000015",
+              "exercise": "windshield-wiper",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000016",
+              "exercise": "star-side-plank",
+              "target_kind": "duration",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000017",
+              "exercise": "body-saw-plank",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000018",
+              "exercise": "plank-shoulder-taps",
+              "target_kind": "reps",
+              "target_min": 16,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000006",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000019",
+              "exercise": "diaphragmatic-breathing",
+              "target_kind": "duration",
+              "target_min": 60,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000020",
+              "exercise": "cobra-stretch",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000021",
+              "exercise": "supine-spinal-twist",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000022",
+              "exercise": "side-reach-childs-pose",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "arm-beginner",
+      "workout_id": "70000000-0000-4000-8000-000000000034",
+      "release_id": "71000000-0000-4000-8000-000d12000003",
+      "estimated_duration_seconds": 900,
+      "translations": {
+        "ar": {
+          "title": "الذراع · مبتدئ",
+          "notes": "ثني الذراعين بدمبل خفيف وتدرّجات الضغط للعضلة الثلاثية. تحتاج إلى زوج دمبل أو قارورتي ماء ممتلئتين."
+        },
+        "en": {
+          "title": "Arm · Beginner",
+          "notes": "Biceps curls with light dumbbells and push-up regressions for the triceps. Needs a pair of dumbbells or two filled water bottles."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000007",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000023",
+              "exercise": "jumping-jack",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000024",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000025",
+              "exercise": "incline-push-up",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000008",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000026",
+              "exercise": "dumbbell-biceps-curl",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": 12,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000027",
+              "exercise": "incline-push-up",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000028",
+              "exercise": "knee-push-up",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": 8,
+              "sets": 2,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000029",
+              "exercise": "plank",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 30,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000009",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000030",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "arm-intermediate",
+      "workout_id": "70000000-0000-4000-8000-000000000035",
+      "release_id": "71000000-0000-4000-8000-000d12000004",
+      "estimated_duration_seconds": 1080,
+      "translations": {
+        "ar": {
+          "title": "الذراع · متوسط",
+          "notes": "ثني الذراعين ومدّ الثلاثية للخلف والضغط. تحتاج إلى زوج دمبل. اختر وزناً تستطيع رفعه 12 مرة وتوقف عند 10."
+        },
+        "en": {
+          "title": "Arm · Intermediate",
+          "notes": "Biceps curls, triceps kickbacks and push-ups. Needs a pair of dumbbells. Pick a weight you could lift 12 times and stop at 10."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000010",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000031",
+              "exercise": "jumping-jack",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000032",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000033",
+              "exercise": "incline-push-up",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000011",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000034",
+              "exercise": "dumbbell-biceps-curl",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": 12,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000035",
+              "exercise": "dumbbell-triceps-kickback",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": 12,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000036",
+              "exercise": "push-up",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": 10,
+              "sets": 3,
+              "rest_seconds": 60,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000037",
+              "exercise": "knee-push-up",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 45,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000012",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000038",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "arm-advanced",
+      "workout_id": "70000000-0000-4000-8000-000000000036",
+      "release_id": "71000000-0000-4000-8000-000d12000005",
+      "estimated_duration_seconds": 1140,
+      "translations": {
+        "ar": {
+          "title": "الذراع · متقدم",
+          "notes": "العقلة للعضلة ذات الرأسين والظهر، ثم دائرة ذراعين بالدمبل مع الضغط. تحتاج إلى عارضة عقلة وزوج دمبل."
+        },
+        "en": {
+          "title": "Arm · Advanced",
+          "notes": "Pull-ups for the biceps and back, then a dumbbell arm circuit with push-ups. Needs a pull-up bar and a pair of dumbbells."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000013",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000039",
+              "exercise": "jumping-jack",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000040",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000041",
+              "exercise": "incline-push-up",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000014",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000042",
+              "exercise": "pull-up",
+              "target_kind": "reps",
+              "target_min": 4,
+              "target_max": 6,
+              "sets": 3,
+              "rest_seconds": 90,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000015",
+          "kind": "circuit",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 60,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000043",
+              "exercise": "dumbbell-biceps-curl",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000044",
+              "exercise": "dumbbell-triceps-kickback",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000045",
+              "exercise": "push-up",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000016",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000046",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leg-beginner",
+      "workout_id": "70000000-0000-4000-8000-000000000037",
+      "release_id": "71000000-0000-4000-8000-000d12000006",
+      "estimated_duration_seconds": 1140,
+      "translations": {
+        "ar": {
+          "title": "الساقين · مبتدئ",
+          "notes": "سكوات وطعنات خلفية لكل ساق وجسر الأرداف وجلوس على الحائط ورفع الكعبين. بلا معدات."
+        },
+        "en": {
+          "title": "Legs · Beginner",
+          "notes": "Squats, reverse lunges per leg, glute bridges, a wall sit and calf raises. No equipment."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000017",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000047",
+              "exercise": "high-knees",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000048",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000049",
+              "exercise": "bodyweight-squat",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000018",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000050",
+              "exercise": "bodyweight-squat",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": 12,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000051",
+              "exercise": "reverse-lunge",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000052",
+              "exercise": "glute-bridge",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": 15,
+              "sets": 3,
+              "rest_seconds": 30,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000053",
+              "exercise": "wall-sit",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 30,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000054",
+              "exercise": "calf-raise",
+              "target_kind": "reps",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 30,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000019",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000055",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leg-intermediate",
+      "workout_id": "70000000-0000-4000-8000-000000000038",
+      "release_id": "71000000-0000-4000-8000-000d12000007",
+      "estimated_duration_seconds": 1440,
+      "translations": {
+        "ar": {
+          "title": "الساقين · متوسط",
+          "notes": "سكوات وطعنات أمامية وصعود الدرج لكل ساق، ثم رفع الورك على حافة الكنبة وجلوس على الحائط."
+        },
+        "en": {
+          "title": "Legs · Intermediate",
+          "notes": "Squats, forward lunges and step-ups on a stair, counted per leg, then hip thrusts on the sofa edge and a wall sit."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000020",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000056",
+              "exercise": "high-knees",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000057",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000058",
+              "exercise": "bodyweight-squat",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000021",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000059",
+              "exercise": "bodyweight-squat",
+              "target_kind": "reps",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000060",
+              "exercise": "forward-lunge",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000061",
+              "exercise": "step-up",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000062",
+              "exercise": "hip-thrust",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": 15,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000063",
+              "exercise": "wall-sit",
+              "target_kind": "duration",
+              "target_min": 40,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 30,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000022",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000064",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leg-advanced",
+      "workout_id": "70000000-0000-4000-8000-000000000039",
+      "release_id": "71000000-0000-4000-8000-000d12000008",
+      "estimated_duration_seconds": 2280,
+      "translations": {
+        "ar": {
+          "title": "الساقين · متقدم",
+          "notes": "سكوات بلغاري بمجموعات مستقيمة، ثم دائرة متقدمة على ساق واحدة: كوزاك وسكوات الروبيان ورفعة رومانية على ساق، مع نزول نوردي بطيء. القفز في تمرين واحد وله بديل هادئ."
+        },
+        "en": {
+          "title": "Legs · Advanced",
+          "notes": "Bulgarian split squats in straight sets, then an advanced single-leg circuit: Cossack and shrimp squats and single-leg deadlifts, with slow Nordic lowers. One move jumps and has a quiet swap."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000023",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000065",
+              "exercise": "march-in-place",
+              "target_kind": "duration",
+              "target_min": 40,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000066",
+              "exercise": "glute-bridge",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000067",
+              "exercise": "straight-leg-kick",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000068",
+              "exercise": "hip-circles",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000069",
+              "exercise": "bodyweight-squat",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000024",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000070",
+              "exercise": "bulgarian-split-squat",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": 10,
+              "sets": 3,
+              "rest_seconds": 60,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000025",
+          "kind": "circuit",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 60,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000071",
+              "exercise": "cossack-squat",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000072",
+              "exercise": "shrimp-squat",
+              "target_kind": "reps",
+              "target_min": 5,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000073",
+              "exercise": "single-leg-rdl",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000074",
+              "exercise": "jump-squat",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000075",
+              "exercise": "nordic-hamstring-lower",
+              "target_kind": "reps",
+              "target_min": 5,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000076",
+              "exercise": "single-leg-calf-raise",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 20,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000026",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000077",
+              "exercise": "diaphragmatic-breathing",
+              "target_kind": "duration",
+              "target_min": 60,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000078",
+              "exercise": "standing-quad-stretch",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000079",
+              "exercise": "supine-hamstring-stretch",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000080",
+              "exercise": "kneeling-hip-flexor-stretch",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "shoulder-back-beginner",
+      "workout_id": "70000000-0000-4000-8000-000000000040",
+      "release_id": "71000000-0000-4000-8000-000d12000009",
+      "estimated_duration_seconds": 960,
+      "translations": {
+        "ar": {
+          "title": "الظهر والكتفين · مبتدئ",
+          "notes": "تجديف ورفع جانبي بالمطاط، وثبات السوبرمان، وبلانك. تحتاج إلى حبل مطاطي مثبّت بارتفاع الصدر."
+        },
+        "en": {
+          "title": "Back & shoulders · Beginner",
+          "notes": "Band rows and lateral raises, superman holds and a plank. Needs a resistance band anchored at chest height."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000027",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000081",
+              "exercise": "jumping-jack",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000082",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000083",
+              "exercise": "incline-push-up",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000028",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000084",
+              "exercise": "resistance-band-row",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": 15,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000085",
+              "exercise": "resistance-band-lateral-raise",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": 12,
+              "sets": 3,
+              "rest_seconds": 45,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000086",
+              "exercise": "superman-hold",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 3,
+              "rest_seconds": 30,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000087",
+              "exercise": "plank",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 30,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000029",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000088",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "shoulder-back-intermediate",
+      "workout_id": "70000000-0000-4000-8000-000000000041",
+      "release_id": "71000000-0000-4000-8000-000d12000010",
+      "estimated_duration_seconds": 1200,
+      "translations": {
+        "ar": {
+          "title": "الظهر والكتفين · متوسط",
+          "notes": "ضغط الكتفين والتجديف المنحني بالدمبل، وثبات السوبرمان، وبلانك جانبي لكل جانب. تحتاج إلى زوج دمبل."
+        },
+        "en": {
+          "title": "Back & shoulders · Intermediate",
+          "notes": "Dumbbell shoulder presses and bent-over rows, superman holds and side planks per side. Needs a pair of dumbbells."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000030",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000089",
+              "exercise": "jumping-jack",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000090",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000091",
+              "exercise": "incline-push-up",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000031",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000092",
+              "exercise": "dumbbell-shoulder-press",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": 12,
+              "sets": 3,
+              "rest_seconds": 60,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000093",
+              "exercise": "dumbbell-bent-over-row",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": 12,
+              "sets": 4,
+              "rest_seconds": 60,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000094",
+              "exercise": "superman-hold",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 3,
+              "rest_seconds": 30,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000095",
+              "exercise": "side-plank",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 2,
+              "rest_seconds": 30,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000032",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000096",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "shoulder-back-advanced",
+      "workout_id": "70000000-0000-4000-8000-000000000042",
+      "release_id": "71000000-0000-4000-8000-000d12000011",
+      "estimated_duration_seconds": 1560,
+      "translations": {
+        "ar": {
+          "title": "الظهر والكتفين · متقدم",
+          "notes": "العقلة، ثم ضغط وتجديف أثقل بالدمبل مع ثبات السوبرمان. تحتاج إلى عارضة عقلة وزوج دمبل."
+        },
+        "en": {
+          "title": "Back & shoulders · Advanced",
+          "notes": "Pull-ups, then heavier dumbbell presses and rows with superman holds. Needs a pull-up bar and a pair of dumbbells."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000033",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000097",
+              "exercise": "jumping-jack",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000098",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000099",
+              "exercise": "incline-push-up",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000034",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000100",
+              "exercise": "pull-up",
+              "target_kind": "reps",
+              "target_min": 5,
+              "target_max": 8,
+              "sets": 4,
+              "rest_seconds": 90,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000101",
+              "exercise": "dumbbell-shoulder-press",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": 10,
+              "sets": 4,
+              "rest_seconds": 60,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000102",
+              "exercise": "dumbbell-bent-over-row",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": 10,
+              "sets": 4,
+              "rest_seconds": 60,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000103",
+              "exercise": "superman-hold",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 3,
+              "rest_seconds": 30,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000035",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000104",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "forearm-beginner",
+      "workout_id": "70000000-0000-4000-8000-00005d000039",
+      "release_id": "71000000-0000-4000-8000-000d12000012",
+      "estimated_duration_seconds": 1380,
+      "translations": {
+        "ar": {
+          "title": "الساعد · مبتدئ",
+          "notes": "قبضة ورسغ أقوى بثني الرسغ وبسطه والضغط على منشفة، مع ثني المرفق. تكفي قارورتا ماء ومنشفة؛ تُخفَّف الحركة عند ألم في الرسغ أو المرفق."
+        },
+        "en": {
+          "title": "Forearm · Beginner",
+          "notes": "A stronger grip and wrist from wrist curls, reverse curls and towel squeezes, with elbow curls. Two water bottles and a towel are enough; ease off with pain in the wrist or elbow."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000036",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000105",
+              "exercise": "jab-cross-punches",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000106",
+              "exercise": "arm-circles",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000107",
+              "exercise": "wrist-circles",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000108",
+              "exercise": "fist-open-close",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000109",
+              "exercise": "elbow-flex-warmup",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000110",
+              "exercise": "quadruped-wrist-rocks",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000037",
+          "kind": "circuit",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 30,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000111",
+              "exercise": "bottle-wrist-curl",
+              "target_kind": "reps",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000112",
+              "exercise": "bottle-reverse-wrist-curl",
+              "target_kind": "reps",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000113",
+              "exercise": "towel-squeeze-hold",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000114",
+              "exercise": "towel-biceps-curl",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000115",
+              "exercise": "farmer-carry",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000038",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000116",
+              "exercise": "diaphragmatic-breathing",
+              "target_kind": "duration",
+              "target_min": 60,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000117",
+              "exercise": "prayer-wrist-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000118",
+              "exercise": "wrist-flexor-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000119",
+              "exercise": "wrist-extensor-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "forearm-intermediate",
+      "workout_id": "70000000-0000-4000-8000-00005d000040",
+      "release_id": "71000000-0000-4000-8000-000d12000013",
+      "estimated_duration_seconds": 1620,
+      "translations": {
+        "ar": {
+          "title": "الساعد · متوسط",
+          "notes": "دوران الرسغ وميله وعصر المنشفة وثبات الذراع على حافة الطاولة، في ثلاث جولات. تكفي قارورتا ماء ومنشفة؛ تُخفَّف الحركة عند ألم في الرسغ أو المرفق."
+        },
+        "en": {
+          "title": "Forearm · Intermediate",
+          "notes": "Wrist rotations and tilts, towel wringing and a table-edge arm hold, for three rounds. Two water bottles and a towel are enough; ease off with pain in the wrist or elbow."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000039",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000120",
+              "exercise": "jab-cross-punches",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000121",
+              "exercise": "arm-circles",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000122",
+              "exercise": "wrist-circles",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000123",
+              "exercise": "fist-open-close",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000124",
+              "exercise": "elbow-flex-warmup",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000125",
+              "exercise": "quadruped-wrist-rocks",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000040",
+          "kind": "circuit",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 30,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000126",
+              "exercise": "towel-wring",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000127",
+              "exercise": "bottle-wrist-rotation",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000128",
+              "exercise": "bottle-wrist-tilt",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000129",
+              "exercise": "table-edge-biceps-hold",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000130",
+              "exercise": "doorframe-biceps-curl",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000131",
+              "exercise": "bottle-reverse-wrist-curl",
+              "target_kind": "reps",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000041",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000132",
+              "exercise": "diaphragmatic-breathing",
+              "target_kind": "duration",
+              "target_min": 60,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000133",
+              "exercise": "prayer-wrist-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000134",
+              "exercise": "wrist-flexor-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000135",
+              "exercise": "wrist-extensor-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "forearm-advanced",
+      "workout_id": "70000000-0000-4000-8000-00005d000041",
+      "release_id": "71000000-0000-4000-8000-000d12000014",
+      "estimated_duration_seconds": 1620,
+      "translations": {
+        "ar": {
+          "title": "الساعد · متقدم",
+          "notes": "ثبات على أطراف الأصابع وثني ذراع واحدة على إطار الباب وثبات طويل للقبضة. للمتقدمين فقط. تكفي قارورتا ماء ومنشفة؛ تُخفَّف الحركة عند ألم في الرسغ أو المرفق."
+        },
+        "en": {
+          "title": "Forearm · Advanced",
+          "notes": "Fingertip plank holds, one-arm doorframe curls and long grip holds. Advanced only. Two water bottles and a towel are enough; ease off with pain in the wrist or elbow."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000042",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000136",
+              "exercise": "jab-cross-punches",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000137",
+              "exercise": "arm-circles",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000138",
+              "exercise": "wrist-circles",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000139",
+              "exercise": "fist-open-close",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000140",
+              "exercise": "elbow-flex-warmup",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000141",
+              "exercise": "quadruped-wrist-rocks",
+              "target_kind": "duration",
+              "target_min": 40,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000043",
+          "kind": "circuit",
+          "rounds": 3,
+          "rest_between_rounds_seconds": 30,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000142",
+              "exercise": "fingertip-plank-hold",
+              "target_kind": "duration",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000143",
+              "exercise": "single-arm-doorframe-curl",
+              "target_kind": "reps",
+              "target_min": 8,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000144",
+              "exercise": "towel-wring",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000145",
+              "exercise": "bottle-wrist-rotation",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000146",
+              "exercise": "towel-squeeze-hold",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000147",
+              "exercise": "table-edge-biceps-hold",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 15,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000044",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000148",
+              "exercise": "diaphragmatic-breathing",
+              "target_kind": "duration",
+              "target_min": 60,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000149",
+              "exercise": "prayer-wrist-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000150",
+              "exercise": "wrist-flexor-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000151",
+              "exercise": "wrist-extensor-stretch",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "abs-beginner",
+      "workout_id": "70000000-0000-4000-8000-000000000028",
+      "release_id": "71000000-0000-4000-8000-000d12000015",
+      "estimated_duration_seconds": 960,
+      "translations": {
+        "ar": {
+          "title": "عضلات البطن · مبتدئ",
+          "notes": "ست عشرة حركة قصيرة للجذع بلا معدات ولا قفز، واحدة تلو الأخرى مع استراحة قصيرة: ثني البطن، ولمس الكعب، والحشرة الميتة، والبلانك على الركبتين والبلانك الجانبي، ثم بلانك قصير في النهاية. إحماء دقيقة واحدة وتنفّس وتمدد في الختام. تمارين الجذع تقوّي الوسط، لكنها لا تحرق دهون البطن وحدها."
+        },
+        "en": {
+          "title": "Abs · Beginner",
+          "notes": "Sixteen short core moves with no equipment and no jumping, one after another with a brief rest: crunches, heel touches, dead bugs, knee planks and knee side planks, ending with a short plank. A one-minute warm-up, and breathing and a stretch to finish. Core training strengthens the trunk; it does not burn belly fat on its own."
+        }
+      },
+      "blocks": [
+        {
+          "id": "72000000-0000-4000-8000-000d12000045",
+          "kind": "warmup",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000152",
+              "exercise": "standing-knee-to-elbow",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000153",
+              "exercise": "torso-twist",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000046",
+          "kind": "straight",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000154",
+              "exercise": "crunch",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000155",
+              "exercise": "supine-heel-tap",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000156",
+              "exercise": "dead-bug",
+              "target_kind": "reps",
+              "target_min": 5,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000157",
+              "exercise": "knee-plank",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000158",
+              "exercise": "alternating-heel-touch",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000159",
+              "exercise": "bird-dog",
+              "target_kind": "reps",
+              "target_min": 5,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000160",
+              "exercise": "knee-side-plank",
+              "target_kind": "duration",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000161",
+              "exercise": "glute-bridge",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000162",
+              "exercise": "standing-oblique-crunch",
+              "target_kind": "reps",
+              "target_min": 6,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000163",
+              "exercise": "plank-step-out",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000164",
+              "exercise": "alternating-toe-touch",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000165",
+              "exercise": "superman-hold",
+              "target_kind": "duration",
+              "target_min": 15,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000166",
+              "exercise": "pelvic-tilt",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000167",
+              "exercise": "standing-side-bend",
+              "target_kind": "reps",
+              "target_min": 10,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000168",
+              "exercise": "crunch",
+              "target_kind": "reps",
+              "target_min": 12,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 10,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000169",
+              "exercise": "plank",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        },
+        {
+          "id": "72000000-0000-4000-8000-000d12000047",
+          "kind": "cooldown",
+          "rounds": 1,
+          "rest_between_rounds_seconds": 0,
+          "items": [
+            {
+              "id": "73000000-0000-4000-8000-000d12000170",
+              "exercise": "diaphragmatic-breathing",
+              "target_kind": "duration",
+              "target_min": 30,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            },
+            {
+              "id": "73000000-0000-4000-8000-000d12000171",
+              "exercise": "supine-spinal-twist",
+              "target_kind": "duration",
+              "target_min": 20,
+              "target_max": null,
+              "sets": 1,
+              "rest_seconds": 0,
+              "tempo": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "program_rereleases": [
+    {
+      "slug": "full-body-challenge",
+      "program_id": "80000000-0000-4000-8000-000000000007",
+      "release_id": "81000000-0000-4000-8000-000d12000001",
+      "goal": "general_fitness",
+      "difficulty": "beginner",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "تحدي الجسم كاملاً: 4 أسابيع",
+          "description": "أربعة أسابيع من 7 أيام: خمس جلسات أسبوعياً بلا معدات، وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. تتناوب دائرتان، واحدة للقوة وأخرى للكارديو والجذع، ويطلب كل أسبوع أكثر قليلاً من سابقه: جولات أكثر وأهداف أطول في الأسبوع الثاني، وراحة أقصر وتمارين أصعب في الثالث، والذروة في الرابع."
+        },
+        "en": {
+          "title": "Full-body challenge: 4 weeks",
+          "description": "Four weeks of 7 days: five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. Two circuits alternate, one for strength and one for cardio and core, and each week asks a little more than the last: more rounds and longer targets in week 2, shorter rests and harder variations in week 3, and the peak in week 4."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000001",
+          "week": 1,
+          "day": 1,
+          "workout": "challenge-full-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000002",
+          "week": 1,
+          "day": 2,
+          "workout": "challenge-full-body-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000003",
+          "week": 1,
+          "day": 3,
+          "workout": "challenge-full-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000004",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000005",
+          "week": 1,
+          "day": 5,
+          "workout": "challenge-full-body-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000006",
+          "week": 1,
+          "day": 6,
+          "workout": "challenge-full-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000007",
+          "week": 1,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000008",
+          "week": 2,
+          "day": 1,
+          "workout": "challenge-full-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000009",
+          "week": 2,
+          "day": 2,
+          "workout": "challenge-full-body-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000010",
+          "week": 2,
+          "day": 3,
+          "workout": "challenge-full-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000011",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000012",
+          "week": 2,
+          "day": 5,
+          "workout": "challenge-full-body-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000013",
+          "week": 2,
+          "day": 6,
+          "workout": "challenge-full-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000014",
+          "week": 2,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000015",
+          "week": 3,
+          "day": 1,
+          "workout": "challenge-full-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000016",
+          "week": 3,
+          "day": 2,
+          "workout": "challenge-full-body-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000017",
+          "week": 3,
+          "day": 3,
+          "workout": "challenge-full-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000018",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000019",
+          "week": 3,
+          "day": 5,
+          "workout": "challenge-full-body-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000020",
+          "week": 3,
+          "day": 6,
+          "workout": "challenge-full-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000021",
+          "week": 3,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000022",
+          "week": 4,
+          "day": 1,
+          "workout": "challenge-full-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000023",
+          "week": 4,
+          "day": 2,
+          "workout": "challenge-full-body-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000024",
+          "week": 4,
+          "day": 3,
+          "workout": "challenge-full-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000025",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000026",
+          "week": 4,
+          "day": 5,
+          "workout": "challenge-full-body-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000027",
+          "week": 4,
+          "day": 6,
+          "workout": "challenge-full-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000028",
+          "week": 4,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "full-body-28",
+      "program_id": "80000000-0000-4000-8000-0005c0000005",
+      "release_id": "81000000-0000-4000-8000-000d12000002",
+      "goal": "general_fitness",
+      "difficulty": "beginner",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "٢٨ يوماً للجسم كله",
+          "description": "أربعة أسابيع للمبتدئين، خمس جلسات أسبوعياً بلا معدات وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. جلستان تتناوبان وتشملان القرفصاء والدفع والسحب والأرداف والجذع بالتوازن نفسه بين الدفع والسحب. يزيد الحجم في الأسبوع الثاني، ويصعب التمرين في الثالث، ويخف في الرابع ليتعافى الجسم."
+        },
+        "en": {
+          "title": "28-day whole body",
+          "description": "Four beginner weeks: five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. Two alternating sessions cover squatting, pushing, pulling, glutes and core, with as much pulling as pushing. Volume rises in week 2, the moves get harder in week 3, and week 4 is lighter so the body recovers."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000029",
+          "week": 1,
+          "day": 1,
+          "workout": "full-body-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000030",
+          "week": 1,
+          "day": 2,
+          "workout": "full-body-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000031",
+          "week": 1,
+          "day": 3,
+          "workout": "full-body-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000032",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000033",
+          "week": 1,
+          "day": 5,
+          "workout": "full-body-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000034",
+          "week": 1,
+          "day": 6,
+          "workout": "full-body-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000035",
+          "week": 1,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000036",
+          "week": 2,
+          "day": 1,
+          "workout": "full-body-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000037",
+          "week": 2,
+          "day": 2,
+          "workout": "full-body-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000038",
+          "week": 2,
+          "day": 3,
+          "workout": "full-body-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000039",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000040",
+          "week": 2,
+          "day": 5,
+          "workout": "full-body-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000041",
+          "week": 2,
+          "day": 6,
+          "workout": "full-body-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000042",
+          "week": 2,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000043",
+          "week": 3,
+          "day": 1,
+          "workout": "full-body-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000044",
+          "week": 3,
+          "day": 2,
+          "workout": "full-body-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000045",
+          "week": 3,
+          "day": 3,
+          "workout": "full-body-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000046",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000047",
+          "week": 3,
+          "day": 5,
+          "workout": "full-body-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000048",
+          "week": 3,
+          "day": 6,
+          "workout": "full-body-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000049",
+          "week": 3,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000050",
+          "week": 4,
+          "day": 1,
+          "workout": "full-body-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000051",
+          "week": 4,
+          "day": 2,
+          "workout": "full-body-28-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000052",
+          "week": 4,
+          "day": 3,
+          "workout": "full-body-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000053",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000054",
+          "week": 4,
+          "day": 5,
+          "workout": "full-body-28-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000055",
+          "week": 4,
+          "day": 6,
+          "workout": "full-body-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000056",
+          "week": 4,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "fat-loss-women-28-beginner",
+      "program_id": "80000000-0000-4000-8000-0005c0000006",
+      "release_id": "81000000-0000-4000-8000-000d12000003",
+      "goal": "fat_loss",
+      "difficulty": "beginner",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "خسارة الوزن للنساء ٢٨ يوماً",
+          "description": "أربعة أسابيع، خمس جلسات أسبوعياً بلا معدات وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. دائرتان تجمعان القوة للساقين والأرداف والجزء العلوي مع كارديو بلا قفز. التمرين يرفع ما يحرقه الجسم ويحافظ على العضلات، أما نزول الوزن فيعتمد أيضاً على الأكل والنوم، ولا يذيب الدهون من موضع بعينه. البرنامج مناسب لأي شخص مهما كان جنسه."
+        },
+        "en": {
+          "title": "28-day weight loss for women",
+          "description": "Four weeks of five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. Two circuits combine strength for the legs, glutes and upper body with cardio that never jumps. Training raises the energy you use and keeps muscle; weight loss also depends on food and sleep, and no exercise burns fat from one spot. Anyone can follow this programme."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000057",
+          "week": 1,
+          "day": 1,
+          "workout": "fat-loss-women-28-beginner-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000058",
+          "week": 1,
+          "day": 2,
+          "workout": "fat-loss-women-28-beginner-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000059",
+          "week": 1,
+          "day": 3,
+          "workout": "fat-loss-women-28-beginner-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000060",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000061",
+          "week": 1,
+          "day": 5,
+          "workout": "fat-loss-women-28-beginner-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000062",
+          "week": 1,
+          "day": 6,
+          "workout": "fat-loss-women-28-beginner-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000063",
+          "week": 1,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000064",
+          "week": 2,
+          "day": 1,
+          "workout": "fat-loss-women-28-beginner-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000065",
+          "week": 2,
+          "day": 2,
+          "workout": "fat-loss-women-28-beginner-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000066",
+          "week": 2,
+          "day": 3,
+          "workout": "fat-loss-women-28-beginner-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000067",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000068",
+          "week": 2,
+          "day": 5,
+          "workout": "fat-loss-women-28-beginner-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000069",
+          "week": 2,
+          "day": 6,
+          "workout": "fat-loss-women-28-beginner-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000070",
+          "week": 2,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000071",
+          "week": 3,
+          "day": 1,
+          "workout": "fat-loss-women-28-beginner-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000072",
+          "week": 3,
+          "day": 2,
+          "workout": "fat-loss-women-28-beginner-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000073",
+          "week": 3,
+          "day": 3,
+          "workout": "fat-loss-women-28-beginner-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000074",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000075",
+          "week": 3,
+          "day": 5,
+          "workout": "fat-loss-women-28-beginner-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000076",
+          "week": 3,
+          "day": 6,
+          "workout": "fat-loss-women-28-beginner-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000077",
+          "week": 3,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000078",
+          "week": 4,
+          "day": 1,
+          "workout": "fat-loss-women-28-beginner-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000079",
+          "week": 4,
+          "day": 2,
+          "workout": "fat-loss-women-28-beginner-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000080",
+          "week": 4,
+          "day": 3,
+          "workout": "fat-loss-women-28-beginner-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000081",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000082",
+          "week": 4,
+          "day": 5,
+          "workout": "fat-loss-women-28-beginner-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000083",
+          "week": 4,
+          "day": 6,
+          "workout": "fat-loss-women-28-beginner-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000084",
+          "week": 4,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "lower-body-challenge",
+      "program_id": "80000000-0000-4000-8000-000000000008",
+      "release_id": "81000000-0000-4000-8000-000d12000004",
+      "goal": "general_fitness",
+      "difficulty": "beginner",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "تحدي الجزء السفلي: 4 أسابيع",
+          "description": "أربعة أسابيع من 7 أيام للساقين والأرداف: خمس جلسات أسبوعياً، وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. تتناوب قوة السكوات والطعنات مع دائرة للأرداف والظهر، فيبقى أعلى الظهر والجذع في العمل. يطلب كل أسبوع أكثر قليلاً من سابقه حتى الذروة في الأسبوع الرابع. تحتاج إلى درجة سلم وحافة كنبة فقط."
+        },
+        "en": {
+          "title": "Lower-body challenge: 4 weeks",
+          "description": "Four weeks of 7 days for the legs and glutes: five sessions a week, with a short stretch or mobility session on days 4 and 7. Squat and lunge strength alternates with a glute and back circuit, so the upper back and core keep working. Each week asks a little more than the last, up to the peak in week 4. You need a stair and a sofa edge, nothing else."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000085",
+          "week": 1,
+          "day": 1,
+          "workout": "challenge-lower-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000086",
+          "week": 1,
+          "day": 2,
+          "workout": "challenge-lower-body-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000087",
+          "week": 1,
+          "day": 3,
+          "workout": "challenge-lower-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000088",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000089",
+          "week": 1,
+          "day": 5,
+          "workout": "challenge-lower-body-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000090",
+          "week": 1,
+          "day": 6,
+          "workout": "challenge-lower-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000091",
+          "week": 1,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000092",
+          "week": 2,
+          "day": 1,
+          "workout": "challenge-lower-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000093",
+          "week": 2,
+          "day": 2,
+          "workout": "challenge-lower-body-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000094",
+          "week": 2,
+          "day": 3,
+          "workout": "challenge-lower-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000095",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000096",
+          "week": 2,
+          "day": 5,
+          "workout": "challenge-lower-body-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000097",
+          "week": 2,
+          "day": 6,
+          "workout": "challenge-lower-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000098",
+          "week": 2,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000099",
+          "week": 3,
+          "day": 1,
+          "workout": "challenge-lower-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000100",
+          "week": 3,
+          "day": 2,
+          "workout": "challenge-lower-body-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000101",
+          "week": 3,
+          "day": 3,
+          "workout": "challenge-lower-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000102",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000103",
+          "week": 3,
+          "day": 5,
+          "workout": "challenge-lower-body-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000104",
+          "week": 3,
+          "day": 6,
+          "workout": "challenge-lower-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000105",
+          "week": 3,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000106",
+          "week": 4,
+          "day": 1,
+          "workout": "challenge-lower-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000107",
+          "week": 4,
+          "day": 2,
+          "workout": "challenge-lower-body-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000108",
+          "week": 4,
+          "day": 3,
+          "workout": "challenge-lower-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000109",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000110",
+          "week": 4,
+          "day": 5,
+          "workout": "challenge-lower-body-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000111",
+          "week": 4,
+          "day": 6,
+          "workout": "challenge-lower-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000112",
+          "week": 4,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "posture-28",
+      "program_id": "80000000-0000-4000-8000-0005c0000002",
+      "release_id": "81000000-0000-4000-8000-000d12000005",
+      "goal": "general_fitness",
+      "difficulty": "beginner",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "٢٨ يوماً: قامة مستقيمة",
+          "description": "أربعة أسابيع، خمس جلسات أسبوعياً بلا معدات، وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. تقوّي أعلى الظهر ولوحي الكتف وخلف الجسم، وتحسّن حركة الصدر والورك لتقف وتجلس بقامة أكثر استقامة. التمرين لا يزيد طول الشخص البالغ؛ هذا البرنامج يعد بالقوام والمرونة وقوة الظهر فقط. إذا استمر ألم الظهر أو الرقبة أو امتد إلى الذراع أو الساق فتجب مراجعة مختص."
+        },
+        "en": {
+          "title": "28-day posture and mobility",
+          "description": "Four weeks of five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. It strengthens the upper back, shoulder blades and the back of the body, and opens the chest and hips so you stand and sit taller. Exercise does not make an adult taller: this programme promises posture, mobility and back strength only. If back or neck pain persists or spreads into an arm or leg, see a clinician."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000113",
+          "week": 1,
+          "day": 1,
+          "workout": "posture-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000114",
+          "week": 1,
+          "day": 2,
+          "workout": "posture-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000115",
+          "week": 1,
+          "day": 3,
+          "workout": "posture-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000116",
+          "week": 1,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000117",
+          "week": 1,
+          "day": 5,
+          "workout": "posture-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000118",
+          "week": 1,
+          "day": 6,
+          "workout": "posture-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000119",
+          "week": 1,
+          "day": 7,
+          "workout": "shoulder-tension-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000120",
+          "week": 2,
+          "day": 1,
+          "workout": "posture-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000121",
+          "week": 2,
+          "day": 2,
+          "workout": "posture-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000122",
+          "week": 2,
+          "day": 3,
+          "workout": "posture-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000123",
+          "week": 2,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000124",
+          "week": 2,
+          "day": 5,
+          "workout": "posture-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000125",
+          "week": 2,
+          "day": 6,
+          "workout": "posture-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000126",
+          "week": 2,
+          "day": 7,
+          "workout": "shoulder-tension-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000127",
+          "week": 3,
+          "day": 1,
+          "workout": "posture-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000128",
+          "week": 3,
+          "day": 2,
+          "workout": "posture-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000129",
+          "week": 3,
+          "day": 3,
+          "workout": "posture-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000130",
+          "week": 3,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000131",
+          "week": 3,
+          "day": 5,
+          "workout": "posture-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000132",
+          "week": 3,
+          "day": 6,
+          "workout": "posture-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000133",
+          "week": 3,
+          "day": 7,
+          "workout": "shoulder-tension-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000134",
+          "week": 4,
+          "day": 1,
+          "workout": "posture-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000135",
+          "week": 4,
+          "day": 2,
+          "workout": "posture-28-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000136",
+          "week": 4,
+          "day": 3,
+          "workout": "posture-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000137",
+          "week": 4,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000138",
+          "week": 4,
+          "day": 5,
+          "workout": "posture-28-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000139",
+          "week": 4,
+          "day": 6,
+          "workout": "posture-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000140",
+          "week": 4,
+          "day": 7,
+          "workout": "shoulder-tension-release"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "full-body-challenge-intermediate",
+      "program_id": "80000000-0000-4000-8000-05a000000001",
+      "release_id": "81000000-0000-4000-8000-000d12000006",
+      "goal": "general_fitness",
+      "difficulty": "intermediate",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "تحدي الجسم كاملاً 28 يوماً · متوسط",
+          "description": "المستوى المتوسط من تحدي الجسم كاملاً: أربعة أسابيع، خمس جلسات أسبوعياً بلا معدات، وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. تتناوب دائرتان، الأولى للقوة (قرفصاء، ضغط، جسر، سحب، ثبات) والثانية للكارديو والجذع. الأسبوع الأول للتعلّم، والثاني يضيف جولة، والثالث يرفع كل حركة درجة ويقصّر الراحة، والرابع أخف ويُختتم بيوم اختبار لقياس التقدّم. لكل حركة قفز بديل هادئ، والجلسة بين 19 و25 دقيقة تقريباً."
+        },
+        "en": {
+          "title": "28-day full-body challenge · intermediate",
+          "description": "The intermediate level of the full-body challenge: four weeks, five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. Two circuits alternate, one for strength (squat, push, bridge, pull, hold) and one for cardio and core. Week 1 is for learning, week 2 adds a round, week 3 makes each move one step harder with shorter rests, and week 4 is lighter and ends with a test day to measure progress. Every jumping move has a quiet swap, and a session takes about 19 to 25 minutes."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000141",
+          "week": 1,
+          "day": 1,
+          "workout": "full-body-challenge-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000142",
+          "week": 1,
+          "day": 2,
+          "workout": "full-body-challenge-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000143",
+          "week": 1,
+          "day": 3,
+          "workout": "full-body-challenge-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000144",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000145",
+          "week": 1,
+          "day": 5,
+          "workout": "full-body-challenge-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000146",
+          "week": 1,
+          "day": 6,
+          "workout": "full-body-challenge-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000147",
+          "week": 1,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000148",
+          "week": 2,
+          "day": 1,
+          "workout": "full-body-challenge-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000149",
+          "week": 2,
+          "day": 2,
+          "workout": "full-body-challenge-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000150",
+          "week": 2,
+          "day": 3,
+          "workout": "full-body-challenge-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000151",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000152",
+          "week": 2,
+          "day": 5,
+          "workout": "full-body-challenge-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000153",
+          "week": 2,
+          "day": 6,
+          "workout": "full-body-challenge-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000154",
+          "week": 2,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000155",
+          "week": 3,
+          "day": 1,
+          "workout": "full-body-challenge-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000156",
+          "week": 3,
+          "day": 2,
+          "workout": "full-body-challenge-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000157",
+          "week": 3,
+          "day": 3,
+          "workout": "full-body-challenge-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000158",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000159",
+          "week": 3,
+          "day": 5,
+          "workout": "full-body-challenge-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000160",
+          "week": 3,
+          "day": 6,
+          "workout": "full-body-challenge-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000161",
+          "week": 3,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000162",
+          "week": 4,
+          "day": 1,
+          "workout": "full-body-challenge-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000163",
+          "week": 4,
+          "day": 2,
+          "workout": "full-body-challenge-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000164",
+          "week": 4,
+          "day": 3,
+          "workout": "full-body-challenge-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000165",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000166",
+          "week": 4,
+          "day": 5,
+          "workout": "full-body-challenge-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000167",
+          "week": 4,
+          "day": 6,
+          "workout": "full-body-challenge-intermediate-w4-test"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000168",
+          "week": 4,
+          "day": 7,
+          "workout": "full-body-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "full-body-challenge-advanced",
+      "program_id": "80000000-0000-4000-8000-05a000000002",
+      "release_id": "81000000-0000-4000-8000-000d12000007",
+      "goal": "general_fitness",
+      "difficulty": "advanced",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "تحدي الجسم كاملاً 28 يوماً · متقدم",
+          "description": "المستوى المتقدم من تحدي الجسم كاملاً لمن يتقن الضغط الكامل والقرفصاء على ساق واحدة بمساعدة. أربعة أسابيع، خمس جلسات أسبوعياً بلا معدات، وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. دائرة قوة أحادية الجانب ودائرة قوة انفجارية وجذع تتناوبان براحة قصيرة. الأسبوع الثاني يضيف جولة، والثالث يرفع كل حركة درجة، والرابع أخف ويُختتم بيوم اختبار. لكل قفزة بديل هادئ، والجلسة بين 19 و26 دقيقة تقريباً."
+        },
+        "en": {
+          "title": "28-day full-body challenge · advanced",
+          "description": "The advanced level of the full-body challenge, for people who already do full push-ups and assisted single-leg squats. Four weeks, five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. A single-leg strength circuit and a power-and-core circuit alternate with short rests. Week 2 adds a round, week 3 makes each move one step harder, and week 4 is lighter and ends with a test day. Every jump has a quiet swap, and a session takes about 19 to 26 minutes."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000169",
+          "week": 1,
+          "day": 1,
+          "workout": "full-body-challenge-advanced-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000170",
+          "week": 1,
+          "day": 2,
+          "workout": "full-body-challenge-advanced-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000171",
+          "week": 1,
+          "day": 3,
+          "workout": "full-body-challenge-advanced-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000172",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000173",
+          "week": 1,
+          "day": 5,
+          "workout": "full-body-challenge-advanced-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000174",
+          "week": 1,
+          "day": 6,
+          "workout": "full-body-challenge-advanced-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000175",
+          "week": 1,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000176",
+          "week": 2,
+          "day": 1,
+          "workout": "full-body-challenge-advanced-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000177",
+          "week": 2,
+          "day": 2,
+          "workout": "full-body-challenge-advanced-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000178",
+          "week": 2,
+          "day": 3,
+          "workout": "full-body-challenge-advanced-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000179",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000180",
+          "week": 2,
+          "day": 5,
+          "workout": "full-body-challenge-advanced-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000181",
+          "week": 2,
+          "day": 6,
+          "workout": "full-body-challenge-advanced-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000182",
+          "week": 2,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000183",
+          "week": 3,
+          "day": 1,
+          "workout": "full-body-challenge-advanced-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000184",
+          "week": 3,
+          "day": 2,
+          "workout": "full-body-challenge-advanced-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000185",
+          "week": 3,
+          "day": 3,
+          "workout": "full-body-challenge-advanced-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000186",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000187",
+          "week": 3,
+          "day": 5,
+          "workout": "full-body-challenge-advanced-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000188",
+          "week": 3,
+          "day": 6,
+          "workout": "full-body-challenge-advanced-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000189",
+          "week": 3,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000190",
+          "week": 4,
+          "day": 1,
+          "workout": "full-body-challenge-advanced-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000191",
+          "week": 4,
+          "day": 2,
+          "workout": "full-body-challenge-advanced-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000192",
+          "week": 4,
+          "day": 3,
+          "workout": "full-body-challenge-advanced-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000193",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000194",
+          "week": 4,
+          "day": 5,
+          "workout": "full-body-challenge-advanced-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000195",
+          "week": 4,
+          "day": 6,
+          "workout": "full-body-challenge-advanced-w4-test"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000196",
+          "week": 4,
+          "day": 7,
+          "workout": "full-body-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "fat-loss-women-28-intermediate",
+      "program_id": "80000000-0000-4000-8000-0005c0000007",
+      "release_id": "81000000-0000-4000-8000-000d12000008",
+      "goal": "fat_loss",
+      "difficulty": "intermediate",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "خسارة الوزن للنساء ٢٨ يوماً",
+          "description": "أربعة أسابيع، خمس جلسات أسبوعياً بلا معدات وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. دائرتان تجمعان القوة للساقين والأرداف والجزء العلوي مع كارديو يمكن استبدال القفز فيه ببديل هادئ. التمرين يرفع ما يحرقه الجسم ويحافظ على العضلات، أما نزول الوزن فيعتمد أيضاً على الأكل والنوم، ولا يذيب الدهون من موضع بعينه. البرنامج مناسب لأي شخص مهما كان جنسه."
+        },
+        "en": {
+          "title": "28-day weight loss for women",
+          "description": "Four weeks of five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. Two circuits combine strength for the legs, glutes and upper body with cardio whose jumps can be swapped for a quiet option. Training raises the energy you use and keeps muscle; weight loss also depends on food and sleep, and no exercise burns fat from one spot. Anyone can follow this programme."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000197",
+          "week": 1,
+          "day": 1,
+          "workout": "fat-loss-women-28-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000198",
+          "week": 1,
+          "day": 2,
+          "workout": "fat-loss-women-28-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000199",
+          "week": 1,
+          "day": 3,
+          "workout": "fat-loss-women-28-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000200",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000201",
+          "week": 1,
+          "day": 5,
+          "workout": "fat-loss-women-28-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000202",
+          "week": 1,
+          "day": 6,
+          "workout": "fat-loss-women-28-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000203",
+          "week": 1,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000204",
+          "week": 2,
+          "day": 1,
+          "workout": "fat-loss-women-28-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000205",
+          "week": 2,
+          "day": 2,
+          "workout": "fat-loss-women-28-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000206",
+          "week": 2,
+          "day": 3,
+          "workout": "fat-loss-women-28-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000207",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000208",
+          "week": 2,
+          "day": 5,
+          "workout": "fat-loss-women-28-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000209",
+          "week": 2,
+          "day": 6,
+          "workout": "fat-loss-women-28-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000210",
+          "week": 2,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000211",
+          "week": 3,
+          "day": 1,
+          "workout": "fat-loss-women-28-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000212",
+          "week": 3,
+          "day": 2,
+          "workout": "fat-loss-women-28-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000213",
+          "week": 3,
+          "day": 3,
+          "workout": "fat-loss-women-28-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000214",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000215",
+          "week": 3,
+          "day": 5,
+          "workout": "fat-loss-women-28-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000216",
+          "week": 3,
+          "day": 6,
+          "workout": "fat-loss-women-28-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000217",
+          "week": 3,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000218",
+          "week": 4,
+          "day": 1,
+          "workout": "fat-loss-women-28-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000219",
+          "week": 4,
+          "day": 2,
+          "workout": "fat-loss-women-28-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000220",
+          "week": 4,
+          "day": 3,
+          "workout": "fat-loss-women-28-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000221",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000222",
+          "week": 4,
+          "day": 5,
+          "workout": "fat-loss-women-28-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000223",
+          "week": 4,
+          "day": 6,
+          "workout": "fat-loss-women-28-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000224",
+          "week": 4,
+          "day": 7,
+          "workout": "full-body-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "upper-body-28",
+      "program_id": "80000000-0000-4000-8000-05a000000003",
+      "release_id": "81000000-0000-4000-8000-000d12000009",
+      "goal": "muscle_gain",
+      "difficulty": "intermediate",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "28 يوماً: الجزء العلوي بلا معدات",
+          "description": "أربعة أسابيع لتقوية الصدر والظهر والكتفين والذراعين بوزن الجسم وأدوات البيت فقط: باب متين ومنشفة وطاولة ثابتة. خمس جلسات أسبوعياً وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. كل دائرة تقرن حركة دفع بحركة سحب ليبقى التوازن بين الصدر والظهر. الأسبوع الثاني يضيف جولة، والثالث يرفع الصعوبة بإيقاع أبطأ وحركات أصعب وراحة أقصر، والرابع أخف ويُختتم بيوم اختبار. لا قفز في هذا البرنامج، والجلسة بين 17 و27 دقيقة تقريباً."
+        },
+        "en": {
+          "title": "28-day upper body, no equipment",
+          "description": "Four weeks to strengthen chest, back, shoulders and arms with body weight and household items only: a sturdy door, a towel and a stable table. Five sessions a week, with a short stretch or mobility session on days 4 and 7. Every circuit pairs a push with a pull, so chest and back stay in balance. Week 2 adds a round, week 3 raises the difficulty with slower tempo, harder variations and shorter rests, and week 4 is lighter and ends with a test day. There is no jumping in this programme, and a session takes about 17 to 27 minutes."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000225",
+          "week": 1,
+          "day": 1,
+          "workout": "upper-body-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000226",
+          "week": 1,
+          "day": 2,
+          "workout": "upper-body-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000227",
+          "week": 1,
+          "day": 3,
+          "workout": "upper-body-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000228",
+          "week": 1,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000229",
+          "week": 1,
+          "day": 5,
+          "workout": "upper-body-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000230",
+          "week": 1,
+          "day": 6,
+          "workout": "upper-body-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000231",
+          "week": 1,
+          "day": 7,
+          "workout": "upper-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000232",
+          "week": 2,
+          "day": 1,
+          "workout": "upper-body-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000233",
+          "week": 2,
+          "day": 2,
+          "workout": "upper-body-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000234",
+          "week": 2,
+          "day": 3,
+          "workout": "upper-body-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000235",
+          "week": 2,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000236",
+          "week": 2,
+          "day": 5,
+          "workout": "upper-body-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000237",
+          "week": 2,
+          "day": 6,
+          "workout": "upper-body-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000238",
+          "week": 2,
+          "day": 7,
+          "workout": "upper-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000239",
+          "week": 3,
+          "day": 1,
+          "workout": "upper-body-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000240",
+          "week": 3,
+          "day": 2,
+          "workout": "upper-body-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000241",
+          "week": 3,
+          "day": 3,
+          "workout": "upper-body-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000242",
+          "week": 3,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000243",
+          "week": 3,
+          "day": 5,
+          "workout": "upper-body-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000244",
+          "week": 3,
+          "day": 6,
+          "workout": "upper-body-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000245",
+          "week": 3,
+          "day": 7,
+          "workout": "upper-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000246",
+          "week": 4,
+          "day": 1,
+          "workout": "upper-body-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000247",
+          "week": 4,
+          "day": 2,
+          "workout": "upper-body-28-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000248",
+          "week": 4,
+          "day": 3,
+          "workout": "upper-body-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000249",
+          "week": 4,
+          "day": 4,
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000250",
+          "week": 4,
+          "day": 5,
+          "workout": "upper-body-28-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000251",
+          "week": 4,
+          "day": 6,
+          "workout": "upper-body-28-w4-test"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000252",
+          "week": 4,
+          "day": 7,
+          "workout": "upper-body-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "lower-body-challenge-intermediate",
+      "program_id": "80000000-0000-4000-8000-05a000000005",
+      "release_id": "81000000-0000-4000-8000-000d12000010",
+      "goal": "general_fitness",
+      "difficulty": "intermediate",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "تحدي الجزء السفلي 28 يوماً · متوسط",
+          "description": "المستوى المتوسط من تحدي الجزء السفلي: أربعة أسابيع، خمس جلسات أسبوعياً بلا معدات، وجلسة تمدد أو حركة خفيفة قصيرة في اليومين الرابع والسابع. دائرة قوة للساقين على ساق واحدة ودائرة للأرداف والكارديو تتناوبان، وفي كل منهما حركات تقودها الركبة وأخرى يقودها مفصل الورك. الأسبوع الثاني يضيف جولة، والثالث يرفع كل حركة درجة ويقصّر الراحة، والرابع أخف ويُختتم بيوم اختبار. لكل قفزة بديل هادئ، والجلسة بين 18 و28 دقيقة تقريباً."
+        },
+        "en": {
+          "title": "28-day lower-body challenge · intermediate",
+          "description": "The intermediate level of the lower-body challenge: four weeks, five no-equipment sessions a week, with a short stretch or mobility session on days 4 and 7. A single-leg strength circuit and a glutes-and-cardio circuit alternate, each mixing knee-led and hip-led moves. Week 2 adds a round, week 3 makes each move one step harder with shorter rests, and week 4 is lighter and ends with a test day. Every jump has a quiet swap, and a session takes about 18 to 28 minutes."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000253",
+          "week": 1,
+          "day": 1,
+          "workout": "lower-body-challenge-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000254",
+          "week": 1,
+          "day": 2,
+          "workout": "lower-body-challenge-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000255",
+          "week": 1,
+          "day": 3,
+          "workout": "lower-body-challenge-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000256",
+          "week": 1,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000257",
+          "week": 1,
+          "day": 5,
+          "workout": "lower-body-challenge-intermediate-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000258",
+          "week": 1,
+          "day": 6,
+          "workout": "lower-body-challenge-intermediate-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000259",
+          "week": 1,
+          "day": 7,
+          "workout": "lower-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000260",
+          "week": 2,
+          "day": 1,
+          "workout": "lower-body-challenge-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000261",
+          "week": 2,
+          "day": 2,
+          "workout": "lower-body-challenge-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000262",
+          "week": 2,
+          "day": 3,
+          "workout": "lower-body-challenge-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000263",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000264",
+          "week": 2,
+          "day": 5,
+          "workout": "lower-body-challenge-intermediate-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000265",
+          "week": 2,
+          "day": 6,
+          "workout": "lower-body-challenge-intermediate-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000266",
+          "week": 2,
+          "day": 7,
+          "workout": "lower-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000267",
+          "week": 3,
+          "day": 1,
+          "workout": "lower-body-challenge-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000268",
+          "week": 3,
+          "day": 2,
+          "workout": "lower-body-challenge-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000269",
+          "week": 3,
+          "day": 3,
+          "workout": "lower-body-challenge-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000270",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000271",
+          "week": 3,
+          "day": 5,
+          "workout": "lower-body-challenge-intermediate-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000272",
+          "week": 3,
+          "day": 6,
+          "workout": "lower-body-challenge-intermediate-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000273",
+          "week": 3,
+          "day": 7,
+          "workout": "lower-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000274",
+          "week": 4,
+          "day": 1,
+          "workout": "lower-body-challenge-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000275",
+          "week": 4,
+          "day": 2,
+          "workout": "lower-body-challenge-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000276",
+          "week": 4,
+          "day": 3,
+          "workout": "lower-body-challenge-intermediate-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000277",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000278",
+          "week": 4,
+          "day": 5,
+          "workout": "lower-body-challenge-intermediate-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000279",
+          "week": 4,
+          "day": 6,
+          "workout": "lower-body-challenge-intermediate-w4-test"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000280",
+          "week": 4,
+          "day": 7,
+          "workout": "lower-body-stretch"
+        }
+      ],
+      "light_days": [
+        4,
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    },
+    {
+      "slug": "calisthenics-28",
+      "program_id": "80000000-0000-4000-8000-05a000000004",
+      "release_id": "81000000-0000-4000-8000-000d12000011",
+      "goal": "muscle_gain",
+      "difficulty": "intermediate",
+      "duration_weeks": 4,
+      "sessions_per_week": 7,
+      "translations": {
+        "ar": {
+          "title": "أساسيات وزن الجسم 28 يوماً",
+          "description": "أربعة أسابيع لبناء القوة بوزن الجسم بمجموعات ثابتة وراحة كاملة: ضغط وسحب ودفع فوق الرأس وقرفصاء على ساق واحدة وثبات الجذع. أربع جلسات أسبوعياً في الأيام 1 و2 و4 و5، وجلسة تمدد أو حركة خفيفة قصيرة في الأيام 3 و6 و7. الأسبوع الثاني يضيف مجموعة، والثالث يرفع كل مهارة درجة بإيقاع أبطأ أو حركة أصعب، والرابع أخف ويُختتم بيوم اختبار. يحتاج إلى طاولة ثابتة وباب متين ومنشفة، ولا قفز فيه، والجلسة بين 17 و24 دقيقة تقريباً."
+        },
+        "en": {
+          "title": "28-day bodyweight skills",
+          "description": "Four weeks of body-weight strength in straight sets with full rest: push, pull, overhead press, single-leg squat and core holds. Four sessions a week on days 1, 2, 4 and 5, with a short stretch or mobility session on days 3, 6 and 7. Week 2 adds a set, week 3 takes each skill one step further with slower tempo or a harder variation, and week 4 is lighter and ends with a test day. You need a stable table, a sturdy door and a towel; there is no jumping, and a session takes about 17 to 24 minutes."
+        }
+      },
+      "days": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000281",
+          "week": 1,
+          "day": 1,
+          "workout": "calisthenics-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000282",
+          "week": 1,
+          "day": 2,
+          "workout": "calisthenics-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000283",
+          "week": 1,
+          "day": 3,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000284",
+          "week": 1,
+          "day": 4,
+          "workout": "calisthenics-28-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000285",
+          "week": 1,
+          "day": 5,
+          "workout": "calisthenics-28-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000286",
+          "week": 1,
+          "day": 6,
+          "workout": "lower-back-care"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000287",
+          "week": 1,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000288",
+          "week": 2,
+          "day": 1,
+          "workout": "calisthenics-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000289",
+          "week": 2,
+          "day": 2,
+          "workout": "calisthenics-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000290",
+          "week": 2,
+          "day": 3,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000291",
+          "week": 2,
+          "day": 4,
+          "workout": "calisthenics-28-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000292",
+          "week": 2,
+          "day": 5,
+          "workout": "calisthenics-28-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000293",
+          "week": 2,
+          "day": 6,
+          "workout": "lower-back-care"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000294",
+          "week": 2,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000295",
+          "week": 3,
+          "day": 1,
+          "workout": "calisthenics-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000296",
+          "week": 3,
+          "day": 2,
+          "workout": "calisthenics-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000297",
+          "week": 3,
+          "day": 3,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000298",
+          "week": 3,
+          "day": 4,
+          "workout": "calisthenics-28-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000299",
+          "week": 3,
+          "day": 5,
+          "workout": "calisthenics-28-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000300",
+          "week": 3,
+          "day": 6,
+          "workout": "lower-back-care"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000301",
+          "week": 3,
+          "day": 7,
+          "workout": "full-body-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000302",
+          "week": 4,
+          "day": 1,
+          "workout": "calisthenics-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000303",
+          "week": 4,
+          "day": 2,
+          "workout": "calisthenics-28-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000304",
+          "week": 4,
+          "day": 3,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000305",
+          "week": 4,
+          "day": 4,
+          "workout": "calisthenics-28-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000306",
+          "week": 4,
+          "day": 5,
+          "workout": "calisthenics-28-w4-test"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000307",
+          "week": 4,
+          "day": 6,
+          "workout": "lower-back-care"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000308",
+          "week": 4,
+          "day": 7,
+          "workout": "full-body-stretch"
+        }
+      ],
+      "light_days": [
+        3,
+        6,
+        7,
+        10,
+        13,
+        14,
+        17,
+        20,
+        21,
+        24,
+        27,
+        28
+      ],
+      "rest_days": [],
+      "review": {
+        "status": "unapproved",
+        "coach_reviewed_by": null,
+        "physio_reviewed_by": null
+      }
+    }
+  ]
+}

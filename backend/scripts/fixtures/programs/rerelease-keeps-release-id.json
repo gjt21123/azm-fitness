@@ -1,0 +1,16 @@
+{
+  "rule": "re-release",
+  "expect": "keeps release_id",
+  "why": "a programme re-release that reuses the published release_id instead of a new one",
+  "patch": [
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "release_id"
+      ],
+      "value": "81000000-0000-4000-8000-000000000007"
+    }
+  ]
+}

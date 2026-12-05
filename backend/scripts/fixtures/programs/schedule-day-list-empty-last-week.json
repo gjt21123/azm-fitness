@@ -1,0 +1,25 @@
+{
+  "rule": "schedule",
+  "expect": "week 3, the last, has no day",
+  "why": "a day list (core-burn-14-beginner, 12 days over 2 weeks) claiming a third, empty week",
+  "patch": [
+    {
+      "file": "cnt5b.v2.json",
+      "path": [
+        "programs",
+        0,
+        "duration_weeks"
+      ],
+      "value": 3
+    },
+    {
+      "file": "cnt5b.v2.json",
+      "path": [
+        "programs",
+        0,
+        "sessions_per_week"
+      ],
+      "value": 4
+    }
+  ]
+}

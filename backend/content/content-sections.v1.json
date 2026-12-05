@@ -1,0 +1,870 @@
+{
+  "content_version": "2.0.1",
+  "frozen_on": "2026-10-29",
+  "decision": "D-056 (RFC-0009 §B.4, §C.3.4; M6)",
+  "change_note": "DR12 (RFC-0011 §G, PAR2 p004/p130): home-recommended's banner names its collection («قوام أفضل» / \"Better posture\") instead of repeating the section header; curation only, no release. CNT5d: every curated RFC-0009 §B.4 section for Home, Discover and the topic and area pages, with AZM's own titles. Section items name listed workouts and programmes; items for the CNT5a-c programmes resolve when their pending listings move (CNT5d-F03).",
+  "rules": {
+    "curation": "membership changes without a release (§C.3.4). The client renders a section by its layout in sort_order and hides a section with no listed item; an empty or failed read falls back to the built-in sections",
+    "tabs": "home-popular-goals is a tabs parent whose children are its tabs (one level). home-body-focus is a tabs section with workout_area items and no children: each area item is one tab (CNT5d-D05)",
+    "tiles": "discover-body-focus names the primary area of each combined tile (chest; arm for arm and shoulder; glute for glutes and legs; abs). PI3 combines the areas on the area page; the topic-area-* sections hold the curated area-page lists",
+    "not_stored": "the Home topic chips (topics and levels are listing fields, \"recent\" is history, \"with equipment\" is derived), the custom-workout card (RFC-0008), the Explore-more banner and the search browse filters have no item target, so they are client-built (CNT5d-D06)"
+  },
+  "sections": [
+    {
+      "key": "home-challenges",
+      "surface": "home",
+      "layout": "carousel",
+      "sort_order": 1,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "التحديات",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Challenges",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "program": "full-body-challenge"
+        },
+        {
+          "program": "core-burn-14-beginner"
+        },
+        {
+          "program": "upper-body-28"
+        },
+        {
+          "program": "calisthenics-28"
+        },
+        {
+          "program": "pelvic-floor-14"
+        },
+        {
+          "program": "core-30-beginner"
+        },
+        {
+          "program": "dumbbell-30-beginner"
+        },
+        {
+          "program": "lower-body-challenge"
+        },
+        {
+          "program": "posture-28"
+        },
+        {
+          "program": "fat-loss-men-30-beginner"
+        },
+        {
+          "program": "full-body-28"
+        },
+        {
+          "program": "fat-loss-women-28-beginner"
+        }
+      ]
+    },
+    {
+      "key": "home-body-focus",
+      "surface": "home",
+      "layout": "tabs",
+      "sort_order": 2,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "ركّز على منطقة",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Focus on an area",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout_area": "abs"
+        },
+        {
+          "workout_area": "arm"
+        },
+        {
+          "workout_area": "forearm"
+        },
+        {
+          "workout_area": "chest"
+        },
+        {
+          "workout_area": "leg"
+        },
+        {
+          "workout_area": "glute"
+        },
+        {
+          "workout_area": "shoulder_back"
+        }
+      ]
+    },
+    {
+      "key": "home-recommended",
+      "surface": "home",
+      "layout": "card",
+      "sort_order": 3,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "قوام أفضل",
+          "subtitle": "جلسات قصيرة للظهر والكتفين والرقبة"
+        },
+        "en": {
+          "title": "Better posture",
+          "subtitle": "Short sessions for the back, shoulders and neck"
+        }
+      },
+      "items": [
+        {
+          "workout": "posture-daily"
+        },
+        {
+          "workout": "lower-back-care"
+        },
+        {
+          "workout": "shoulder-tension-release"
+        },
+        {
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "workout": "morning-mobility"
+        },
+        {
+          "workout": "upper-body-stretch"
+        },
+        {
+          "workout": "full-body-stretch"
+        }
+      ]
+    },
+    {
+      "key": "home-just-for-you",
+      "surface": "home",
+      "layout": "rows",
+      "sort_order": 4,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "اخترناها لك",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Chosen for you",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "upper-body-stretch"
+        },
+        {
+          "workout": "arms-no-push-ups"
+        },
+        {
+          "workout": "core-finisher-3"
+        },
+        {
+          "workout": "glute-shaping"
+        },
+        {
+          "workout": "dumbbell-core"
+        },
+        {
+          "workout": "plank-ladder"
+        }
+      ]
+    },
+    {
+      "key": "home-stretch-warm-up",
+      "surface": "home",
+      "layout": "rows",
+      "sort_order": 5,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "تمدد وإحماء",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Stretching and warm-ups",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "upper-body-stretch"
+        },
+        {
+          "workout": "lower-back-care"
+        },
+        {
+          "workout": "morning-mobility"
+        },
+        {
+          "workout": "warm-up-before-training"
+        },
+        {
+          "workout": "full-body-stretch"
+        },
+        {
+          "workout": "lower-body-stretch"
+        },
+        {
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "workout": "bedtime-stretch"
+        }
+      ]
+    },
+    {
+      "key": "home-popular-goals",
+      "surface": "home",
+      "layout": "tabs",
+      "sort_order": 6,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "أهداف يختارها كثيرون",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Goals many people pick",
+          "subtitle": null
+        }
+      },
+      "items": []
+    },
+    {
+      "key": "home-goals-muscle",
+      "surface": "home",
+      "layout": "rows",
+      "sort_order": 1,
+      "parent": "home-popular-goals",
+      "translations": {
+        "ar": {
+          "title": "عضلات أقوى",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Stronger muscles",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "broader-shoulders-beginner"
+        },
+        {
+          "workout": "quad-builder"
+        },
+        {
+          "workout": "glute-builder"
+        },
+        {
+          "workout": "arm-circuit"
+        },
+        {
+          "workout": "dumbbell-full-body"
+        }
+      ]
+    },
+    {
+      "key": "home-goals-fat-burn",
+      "surface": "home",
+      "layout": "rows",
+      "sort_order": 2,
+      "parent": "home-popular-goals",
+      "translations": {
+        "ar": {
+          "title": "إنفاق طاقة أكثر",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Spend more energy",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "triceps-in-7"
+        },
+        {
+          "workout": "core-burn-beginner"
+        },
+        {
+          "workout": "core-finisher-3"
+        },
+        {
+          "workout": "fat-burn-no-jumping"
+        },
+        {
+          "workout": "tabata-quick"
+        }
+      ]
+    },
+    {
+      "key": "home-goals-keep-fit",
+      "surface": "home",
+      "layout": "rows",
+      "sort_order": 3,
+      "parent": "home-popular-goals",
+      "translations": {
+        "ar": {
+          "title": "الحفاظ على اللياقة",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Stay fit",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "lower-back-care"
+        },
+        {
+          "workout": "gentle-daily-movement"
+        },
+        {
+          "workout": "shoulder-tension-release"
+        },
+        {
+          "workout": "move-more"
+        }
+      ]
+    },
+    {
+      "key": "discover-featured",
+      "surface": "discover",
+      "layout": "banner",
+      "sort_order": 1,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "في الواجهة",
+          "subtitle": null
+        },
+        "en": {
+          "title": "In the spotlight",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "core-finisher-3"
+        }
+      ]
+    },
+    {
+      "key": "discover-picked",
+      "surface": "discover",
+      "layout": "rows",
+      "sort_order": 2,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "اختياراتنا",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Our picks",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "core-burn-beginner"
+        },
+        {
+          "workout": "fat-burn-no-jumping"
+        }
+      ]
+    },
+    {
+      "key": "discover-stay-active",
+      "surface": "discover",
+      "layout": "card",
+      "sort_order": 3,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "نشاط كل يوم",
+          "subtitle": "خمسة تمارين لحركة يومية منتظمة"
+        },
+        "en": {
+          "title": "Active every day",
+          "subtitle": "Five workouts for regular daily movement"
+        }
+      },
+      "items": [
+        {
+          "workout": "move-more"
+        },
+        {
+          "workout": "gentle-daily-movement"
+        },
+        {
+          "workout": "morning-mobility"
+        },
+        {
+          "workout": "fat-burn-no-jumping"
+        },
+        {
+          "workout": "legs-no-jumping"
+        }
+      ]
+    },
+    {
+      "key": "discover-beginners",
+      "surface": "discover",
+      "layout": "carousel",
+      "sort_order": 4,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "للبداية",
+          "subtitle": null
+        },
+        "en": {
+          "title": "To get started",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "abs-four-moves"
+        },
+        {
+          "workout": "legs-no-jumping"
+        },
+        {
+          "workout": "arms-no-push-ups"
+        }
+      ]
+    },
+    {
+      "key": "discover-quick",
+      "surface": "discover",
+      "layout": "rows",
+      "sort_order": 5,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "وقتك قصير",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Short on time",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "tabata-quick"
+        },
+        {
+          "workout": "core-finisher-3"
+        },
+        {
+          "workout": "triceps-in-7"
+        },
+        {
+          "workout": "arms-in-10"
+        },
+        {
+          "workout": "warm-up-before-training"
+        }
+      ]
+    },
+    {
+      "key": "discover-challenge",
+      "surface": "discover",
+      "layout": "carousel",
+      "sort_order": 6,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "اختبر نفسك",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Test yourself",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "plank-ladder"
+        },
+        {
+          "workout": "chest-blast"
+        },
+        {
+          "workout": "core-hiit-advanced"
+        }
+      ]
+    },
+    {
+      "key": "discover-with-equipment",
+      "surface": "discover",
+      "layout": "banner",
+      "sort_order": 7,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "بالمعدات",
+          "subtitle": "دمبل وحبل مطاطي"
+        },
+        "en": {
+          "title": "With equipment",
+          "subtitle": "Dumbbells and bands"
+        }
+      },
+      "items": [
+        {
+          "workout": "dumbbell-full-body"
+        },
+        {
+          "workout": "band-full-body"
+        },
+        {
+          "workout": "dumbbell-arms-shoulders"
+        },
+        {
+          "workout": "dumbbell-core"
+        },
+        {
+          "workout": "dumbbell-upper"
+        },
+        {
+          "workout": "dumbbell-lower"
+        },
+        {
+          "workout": "kettlebell-conditioning"
+        }
+      ]
+    },
+    {
+      "key": "discover-stretch",
+      "surface": "discover",
+      "layout": "grid",
+      "sort_order": 8,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "تمدد",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Stretching",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "full-body-stretch"
+        },
+        {
+          "workout": "shoulder-tension-release"
+        },
+        {
+          "workout": "morning-mobility"
+        },
+        {
+          "workout": "bedtime-stretch"
+        },
+        {
+          "workout": "neck-shoulder-release"
+        },
+        {
+          "workout": "knee-friendly-mobility"
+        }
+      ]
+    },
+    {
+      "key": "discover-body-focus",
+      "surface": "discover",
+      "layout": "tiles",
+      "sort_order": 9,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "حسب المنطقة",
+          "subtitle": null
+        },
+        "en": {
+          "title": "By body area",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout_area": "chest"
+        },
+        {
+          "workout_area": "arm"
+        },
+        {
+          "workout_area": "glute"
+        },
+        {
+          "workout_area": "abs"
+        }
+      ]
+    },
+    {
+      "key": "topic-fat-burn",
+      "surface": "topic",
+      "layout": "rows",
+      "sort_order": 1,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "خسارة الدهون",
+          "subtitle": "حركة منتظمة مع عادات غذائية؛ لا ينقص الدهن من موضع واحد"
+        },
+        "en": {
+          "title": "Fat loss",
+          "subtitle": "Regular movement with food habits; fat does not leave from one spot"
+        }
+      },
+      "items": [
+        {
+          "program": "core-burn-14-beginner"
+        },
+        {
+          "program": "fat-loss-men-30-beginner"
+        },
+        {
+          "program": "fat-loss-women-28-beginner"
+        },
+        {
+          "program": "fat-loss-circuits"
+        },
+        {
+          "workout": "arms-in-10"
+        },
+        {
+          "workout": "core-burn-beginner"
+        },
+        {
+          "workout": "core-burn-intermediate"
+        },
+        {
+          "workout": "core-burn-advanced"
+        },
+        {
+          "workout": "fat-burn-no-jumping"
+        },
+        {
+          "workout": "tabata-quick"
+        },
+        {
+          "workout": "core-hiit-advanced"
+        },
+        {
+          "workout": "triceps-in-7"
+        },
+        {
+          "workout": "cardio-circuit"
+        }
+      ]
+    },
+    {
+      "key": "topic-area-arm-shoulder",
+      "surface": "topic",
+      "layout": "rows",
+      "sort_order": 2,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "الذراعان والكتفان",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Arms and shoulders",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "arms-no-push-ups"
+        },
+        {
+          "workout": "arms-in-10"
+        },
+        {
+          "workout": "forearm-beginner"
+        },
+        {
+          "workout": "forearm-intermediate"
+        },
+        {
+          "workout": "forearm-advanced"
+        },
+        {
+          "workout": "broader-shoulders-beginner"
+        },
+        {
+          "workout": "broader-shoulders-intermediate"
+        },
+        {
+          "workout": "broader-shoulders-advanced"
+        },
+        {
+          "workout": "arm-circuit"
+        },
+        {
+          "workout": "triceps-in-7"
+        },
+        {
+          "workout": "dumbbell-arms-shoulders"
+        }
+      ]
+    },
+    {
+      "key": "topic-area-chest",
+      "surface": "topic",
+      "layout": "rows",
+      "sort_order": 3,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "الصدر",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Chest",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "chest-beginner"
+        },
+        {
+          "workout": "chest-intermediate"
+        },
+        {
+          "workout": "chest-advanced"
+        },
+        {
+          "workout": "chest-blast"
+        }
+      ]
+    },
+    {
+      "key": "topic-area-glute-leg",
+      "surface": "topic",
+      "layout": "rows",
+      "sort_order": 4,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "الأرداف والساقان",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Glutes and legs",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "glute-beginner"
+        },
+        {
+          "workout": "glute-intermediate"
+        },
+        {
+          "workout": "glute-advanced"
+        },
+        {
+          "workout": "leg-beginner"
+        },
+        {
+          "workout": "leg-intermediate"
+        },
+        {
+          "workout": "leg-advanced"
+        },
+        {
+          "workout": "legs-no-jumping"
+        },
+        {
+          "workout": "quad-builder"
+        },
+        {
+          "workout": "glute-builder"
+        },
+        {
+          "workout": "glute-shaping"
+        },
+        {
+          "workout": "knee-friendly-mobility"
+        }
+      ]
+    },
+    {
+      "key": "topic-area-abs",
+      "surface": "topic",
+      "layout": "rows",
+      "sort_order": 5,
+      "parent": null,
+      "translations": {
+        "ar": {
+          "title": "البطن",
+          "subtitle": null
+        },
+        "en": {
+          "title": "Abs",
+          "subtitle": null
+        }
+      },
+      "items": [
+        {
+          "workout": "abs-beginner"
+        },
+        {
+          "workout": "abs-intermediate"
+        },
+        {
+          "workout": "abs-advanced"
+        },
+        {
+          "workout": "core-burn-beginner"
+        },
+        {
+          "workout": "core-burn-intermediate"
+        },
+        {
+          "workout": "core-burn-advanced"
+        },
+        {
+          "workout": "abs-four-moves"
+        },
+        {
+          "workout": "core-finisher-3"
+        },
+        {
+          "workout": "core-hiit-advanced"
+        },
+        {
+          "workout": "plank-ladder"
+        },
+        {
+          "workout": "dumbbell-core"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+name: Supabase development checks
+
+# ADR-0006: no Docker. This job targets the shared development project only on pushes to main,
+# never concurrently, using repository secrets. It never resets the database; sessions own resets.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'backend/supabase/**'
+      - 'backend/package.json'
+      - 'backend/package-lock.json'
+      - '.github/workflows/supabase.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-development
+  cancel-in-progress: false
+
+jobs:
+  verify-development:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+      SUPABASE_PROJECT_REF: ${{ vars.SUPABASE_PROJECT_REF }}
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - name: Install pinned tooling
+        run: npm ci
+      - name: Link the development project
+        run: npm exec supabase -- link --project-ref "$SUPABASE_PROJECT_REF"
+      - name: Compare migration history with the repository
+        run: npm exec supabase -- migration list --linked
+      - name: Preview pending migrations
+        run: npm exec supabase -- db push --dry-run
+      - name: Lint the linked database
+        run: npm exec supabase -- db lint --linked --level warning
+      - name: Run pgTAP through the SQL runner
+        run: node supabase/tests/run.mjs
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}

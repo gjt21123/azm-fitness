@@ -1,0 +1,18 @@
+{
+  "rule": "E.3-2",
+  "expect": "over the 600 s light-day cap for beginner",
+  "why": "a beginner light day longer than 600 s",
+  "patch": [
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "days",
+        3,
+        "workout"
+      ],
+      "value": "full-body-stretch"
+    }
+  ]
+}

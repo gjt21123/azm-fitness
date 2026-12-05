@@ -1,0 +1,199 @@
+{
+  "rule": "E.3-2",
+  "also": [
+    "schedule"
+  ],
+  "expect": "day 4 has no workout and is not in rest_days",
+  "why": "a grid slot left empty without being declared a numbered rest day (the light day removed, its week kept at seven by sessions_per_week)",
+  "patch": [
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "days"
+      ],
+      "value": [
+        {
+          "id": "82000000-0000-4000-8000-000d12000001",
+          "week": 1,
+          "day": 1,
+          "workout": "challenge-full-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000002",
+          "week": 1,
+          "day": 2,
+          "workout": "challenge-full-body-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000003",
+          "week": 1,
+          "day": 3,
+          "workout": "challenge-full-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000005",
+          "week": 1,
+          "day": 5,
+          "workout": "challenge-full-body-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000006",
+          "week": 1,
+          "day": 6,
+          "workout": "challenge-full-body-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000007",
+          "week": 1,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000008",
+          "week": 2,
+          "day": 1,
+          "workout": "challenge-full-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000009",
+          "week": 2,
+          "day": 2,
+          "workout": "challenge-full-body-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000010",
+          "week": 2,
+          "day": 3,
+          "workout": "challenge-full-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000011",
+          "week": 2,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000012",
+          "week": 2,
+          "day": 5,
+          "workout": "challenge-full-body-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000013",
+          "week": 2,
+          "day": 6,
+          "workout": "challenge-full-body-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000014",
+          "week": 2,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000015",
+          "week": 3,
+          "day": 1,
+          "workout": "challenge-full-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000016",
+          "week": 3,
+          "day": 2,
+          "workout": "challenge-full-body-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000017",
+          "week": 3,
+          "day": 3,
+          "workout": "challenge-full-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000018",
+          "week": 3,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000019",
+          "week": 3,
+          "day": 5,
+          "workout": "challenge-full-body-w3-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000020",
+          "week": 3,
+          "day": 6,
+          "workout": "challenge-full-body-w3-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000021",
+          "week": 3,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000022",
+          "week": 4,
+          "day": 1,
+          "workout": "challenge-full-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000023",
+          "week": 4,
+          "day": 2,
+          "workout": "challenge-full-body-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000024",
+          "week": 4,
+          "day": 3,
+          "workout": "challenge-full-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000025",
+          "week": 4,
+          "day": 4,
+          "workout": "morning-mobility"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000026",
+          "week": 4,
+          "day": 5,
+          "workout": "challenge-full-body-w4-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000027",
+          "week": 4,
+          "day": 6,
+          "workout": "challenge-full-body-w4-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-000d12000028",
+          "week": 4,
+          "day": 7,
+          "workout": "bedtime-stretch"
+        }
+      ]
+    },
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "light_days"
+      ],
+      "value": [
+        7,
+        11,
+        14,
+        18,
+        21,
+        25,
+        28
+      ]
+    }
+  ]
+}

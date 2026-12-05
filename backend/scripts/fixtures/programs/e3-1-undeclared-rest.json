@@ -1,0 +1,20 @@
+{
+  "rule": "E.3-1",
+  "expect": "day 25 has no workout and is not in rest_days",
+  "why": "a day list with an empty slot inside its span that is not declared as a numbered rest day",
+  "patch": [
+    {
+      "file": "dr12b.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "rest_days"
+      ],
+      "value": [
+        4,
+        11,
+        18
+      ]
+    }
+  ]
+}

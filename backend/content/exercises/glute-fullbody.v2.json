@@ -1,0 +1,4538 @@
+{
+  "format": 2,
+  "shard": "glute-fullbody",
+  "row": "CNT4g",
+  "id_block": {
+    "from": 7001,
+    "to": 7999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "CNT4g (RFC-0009 §B.1, §D.1): 44 new glutes, hips, whole-body and cardio exercises, ex-7001 ... ex-7044: 26 glute (2 warm-ups, 6 stretches, 18 training) and 18 full_body (4 warm-ups, 14 training); 22 beginner, 15 intermediate and 7 advanced; 39 equipment-free. AZM wrote every name, step, cue, breathing cue, mistake and alias; nothing is copied from the design reference or any other app. AI-drafted; unapproved until the coach (and the physiotherapist where flagged) sign (§E).",
+  "notes": [
+    "Includes the CONTENT_PLAN_V2 §3.2/§3.3 glute, hip and cardio slugs (clamshell, side-lying-leg-raise, donkey-kick, fire-hydrant, single-leg-glute-bridge, figure-four-glute-stretch, kneeling-hip-flexor-stretch, march-in-place, step-jack, boxer-shuffle, low-impact-skater, half-burpee, burpee, inchworm, worlds-greatest-stretch, farmer-carry, banded-lateral-walk). jump-squat stays with CNT4f (leg), as core-1-1 records. Other rows must not author these slugs.",
+    "Every high-impact entry (skater-jump, jump-rope-alternate-foot, sprawl, burpee, push-up-burpee, star-jump, tuck-jump) has a non-high joint_friendly_swap: low-impact-skater, boxer-shuffle, half-burpee or step-jack in this shard, or standing-knee-to-elbow in abs.",
+    "Household fixtures (wall, sofa, a steady chair as a seat, a towel, water bottles) are named in the steps; no new equipment code (RFC-0009 Q-10)."
+  ],
+  "entries": [
+    {
+      "slug": "hip-circles",
+      "media_key": "ex-7001",
+      "exercise_id": "60000000-0000-4000-8000-000000007001",
+      "release_id": "61000000-0000-4000-8000-000000007001",
+      "media_asset_id": "62000000-0000-4000-8000-000000007001",
+      "area": "glute",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "gate-opener"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دوائر الحوض واقفاً",
+          "summary": "إحماء يحرّك الحوض في دوائر واسعة ليليّن الوركين وأسفل الظهر قبل التمرين.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين والكفّان على الوركين والركبتان مرتخيتان.",
+            "تحريك الحوض في دائرة واسعة: إلى الأمام ثم إلى جانب ثم إلى الخلف ثم إلى الجانب الآخر.",
+            "إكمال نصف العدد في اتجاه ثم عكس الاتجاه للنصف الآخر."
+          ],
+          "coaching_cues": [
+            "الرأس والكتفان شبه ثابتة",
+            "الدائرة واسعة وبطيئة"
+          ],
+          "breathing_cue": "تنفّس طبيعي ومنتظم مع كل دائرة.",
+          "common_mistakes": [
+            "تحريك الكتفين بدل الحوض.",
+            "قفل الركبتين أثناء الدوران."
+          ],
+          "search_aliases": [
+            "دوران الحوض",
+            "هولا هوب بدون طوق"
+          ]
+        },
+        "en": {
+          "name": "Standing hip circles",
+          "summary": "A warm-up that moves the pelvis in wide circles to loosen the hips and lower back before training.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart, hands on the hips and knees soft.",
+            "Move the pelvis in a wide circle: forward, to one side, back, then to the other side.",
+            "Do half the reps in one direction, then reverse for the other half."
+          ],
+          "coaching_cues": [
+            "Keep the head and shoulders fairly still",
+            "Make the circle wide and slow"
+          ],
+          "breathing_cue": "Breathe normally and evenly through each circle.",
+          "common_mistakes": [
+            "Moving the shoulders instead of the pelvis.",
+            "Locking the knees while circling."
+          ],
+          "search_aliases": [
+            "pelvic circles",
+            "hip rotations"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gate-opener",
+      "media_key": "ex-7002",
+      "exercise_id": "60000000-0000-4000-8000-000000007002",
+      "release_id": "61000000-0000-4000-8000-000000007002",
+      "media_asset_id": "62000000-0000-4000-8000-000000007002",
+      "area": "glute",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glute_medius",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "hip-circles"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "فتح البوابة بالتناوب",
+          "summary": "إحماء يرفع الركبة ويفتحها إلى الجانب ليحرّك مفصل الورك في أكثر من اتجاه.",
+          "instruction_steps": [
+            "الوقوف باستقامة والكفّان على الوركين.",
+            "رفع ركبة إلى مستوى الورك أمام الجسم ثم فتحها إلى الجانب وإنزال القدم.",
+            "تكرار الحركة بالساق الأخرى والتبديل بينهما، ثم عكس المسار من الجانب إلى الأمام في النصف الثاني."
+          ],
+          "coaching_cues": [
+            "الوقوف طويلاً على الساق الثابتة",
+            "الحوض متجه إلى الأمام"
+          ],
+          "breathing_cue": "تنفّس طبيعي مع كل رفعة.",
+          "common_mistakes": [
+            "ميل الجذع إلى الجانب لرفع الركبة.",
+            "إسقاط القدم بقوة على الأرض."
+          ],
+          "search_aliases": [
+            "جيت أوبنر",
+            "فتح الورك واقفاً"
+          ]
+        },
+        "en": {
+          "name": "Alternating gate opener",
+          "summary": "A warm-up that lifts the knee and opens it to the side to move the hip joint in more than one direction.",
+          "instruction_steps": [
+            "Stand tall with the hands on the hips.",
+            "Lift one knee to hip height in front of you, open it out to the side and set the foot down.",
+            "Repeat with the other leg and keep alternating, then reverse the path from side to front for the second half."
+          ],
+          "coaching_cues": [
+            "Stand tall on the standing leg",
+            "Keep the pelvis facing forward"
+          ],
+          "breathing_cue": "Breathe normally with each lift.",
+          "common_mistakes": [
+            "Leaning sideways to lift the knee.",
+            "Dropping the foot hard to the floor."
+          ],
+          "search_aliases": [
+            "gate openers",
+            "standing hip opener"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "figure-four-glute-stretch",
+      "media_key": "ex-7003",
+      "exercise_id": "60000000-0000-4000-8000-000000007003",
+      "release_id": "61000000-0000-4000-8000-000000007003",
+      "media_asset_id": "62000000-0000-4000-8000-000000007003",
+      "area": "glute",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "pigeon-stretch"
+        ],
+        "similar": [
+          "seated-glute-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الأرداف بوضعية الرقم 4",
+          "summary": "إطالة مستلقية تريح عضلات الأرداف والورك بعد تمارين الساقين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والقدمان على الأرض.",
+            "وضع كاحل ساق فوق ركبة الساق الأخرى لتكوين شكل الرقم 4.",
+            "سحب الفخذ السفلي نحو الصدر بالكفّين حتى الشعور بالشد في الأرداف، والثبات؛ المدة المطلوبة لكل ساق."
+          ],
+          "coaching_cues": [
+            "الرأس والكتفان على الأرض",
+            "إبعاد الركبة المفتوحة قليلاً يزيد الإطالة"
+          ],
+          "breathing_cue": "زفير طويل مع كل استرخاء أعمق في الإطالة.",
+          "common_mistakes": [
+            "رفع الرأس والكتفين لسحب الساق.",
+            "سحب الساق بقوة حتى الألم."
+          ],
+          "search_aliases": [
+            "فيجر فور",
+            "إطالة الأرداف مستلقياً"
+          ]
+        },
+        "en": {
+          "name": "Figure-four glute stretch",
+          "summary": "A lying stretch that eases the glutes and hips after leg work.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the feet on the floor.",
+            "Cross one ankle over the opposite knee to make a figure four.",
+            "Pull the lower thigh toward the chest with both hands until you feel the stretch in the seat, and hold; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the head and shoulders on the floor",
+            "Easing the open knee away deepens the stretch"
+          ],
+          "breathing_cue": "Breathe out slowly each time you settle deeper into the stretch.",
+          "common_mistakes": [
+            "Lifting the head and shoulders to pull the leg in.",
+            "Pulling hard enough to cause pain."
+          ],
+          "search_aliases": [
+            "figure 4 stretch",
+            "supine glute stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "kneeling-hip-flexor-stretch",
+      "media_key": "ex-7004",
+      "exercise_id": "60000000-0000-4000-8000-000000007004",
+      "release_id": "61000000-0000-4000-8000-000000007004",
+      "media_asset_id": "62000000-0000-4000-8000-000000007004",
+      "area": "glute",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "hip_flexors",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "kneeling: a folded towel under the knee; the physiotherapist checks the pelvic-tuck cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة ثانية الورك على الركبة",
+          "summary": "إطالة على ركبة واحدة تفتح مقدّمة الورك التي تقصر مع الجلوس الطويل.",
+          "instruction_steps": [
+            "النزول على ركبة واحدة فوق منشفة مطوية والقدم الأخرى أمام الجسم والركبة الأمامية فوق الكاحل.",
+            "شدّ الأرداف في جهة الركبة الأرضية وإمالة الحوض قليلاً إلى الخلف.",
+            "نقل الوزن إلى الأمام قليلاً حتى الشعور بالشد في مقدّمة الورك، والثبات؛ المدة المطلوبة لكل ساق."
+          ],
+          "coaching_cues": [
+            "الجذع مستقيم لا مائل إلى الأمام",
+            "إمالة الحوض أهم من مدى الاندفاع"
+          ],
+          "breathing_cue": "تنفّس بطيء وعميق طوال الثبات.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر بدل إمالة الحوض.",
+            "تقدّم الركبة الأمامية كثيراً أمام أصابع القدم."
+          ],
+          "search_aliases": [
+            "إطالة الهيب فليكسور",
+            "إطالة مقدمة الورك"
+          ]
+        },
+        "en": {
+          "name": "Kneeling hip-flexor stretch",
+          "summary": "A half-kneeling stretch that opens the front of the hip, which tightens with long sitting.",
+          "instruction_steps": [
+            "Kneel on one knee on a folded towel with the other foot in front and the front knee over the ankle.",
+            "Squeeze the seat on the kneeling side and tuck the pelvis slightly under.",
+            "Shift your weight a little forward until you feel the stretch at the front of the hip, and hold; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the trunk upright, not leaning forward",
+            "The pelvic tuck matters more than how far you shift"
+          ],
+          "breathing_cue": "Breathe slowly and deeply throughout the hold.",
+          "common_mistakes": [
+            "Arching the lower back instead of tucking the pelvis.",
+            "Letting the front knee travel far past the toes."
+          ],
+          "search_aliases": [
+            "half-kneeling hip flexor stretch",
+            "lunge stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pigeon-stretch",
+      "media_key": "ex-7005",
+      "exercise_id": "60000000-0000-4000-8000-000000007005",
+      "release_id": "61000000-0000-4000-8000-000000007005",
+      "media_asset_id": "62000000-0000-4000-8000-000000007005",
+      "area": "glute",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "figure-four-glute-stretch"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee and hip rotation: the physiotherapist checks the range and who should use the figure-four stretch instead"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الحمامة",
+          "summary": "إطالة أعمق للأرداف والورك بثني ساق أمام الجسم ومدّ الأخرى خلفه.",
+          "instruction_steps": [
+            "البدء على اليدين والركبتين ثم تقديم ركبة نحو اليد في الجهة نفسها ووضع الساق على الأرض بزاوية.",
+            "مدّ الساق الأخرى إلى الخلف ووضع وسادة تحت الورك الأمامي إن لم يصل إلى الأرض.",
+            "الاستناد على الكفّين أو الساعدين والثبات مع حوض مستوٍ؛ المدة المطلوبة لكل ساق."
+          ],
+          "coaching_cues": [
+            "تقريب الساق الأمامية من الجسم إن انزعجت الركبة",
+            "الحوض مستوٍ لا مائل إلى جهة"
+          ],
+          "breathing_cue": "زفير بطيء مع كل نزول أعمق نحو الأرض.",
+          "common_mistakes": [
+            "الضغط على الركبة الأمامية رغم الألم.",
+            "ميل الحوض كله إلى جهة الساق الأمامية."
+          ],
+          "search_aliases": [
+            "بيجن ستريتش",
+            "وضعية الحمامة"
+          ]
+        },
+        "en": {
+          "name": "Pigeon stretch",
+          "summary": "A deeper seat and hip stretch with one leg folded in front and the other stretched behind.",
+          "instruction_steps": [
+            "Start on hands and knees, bring one knee forward toward the hand on the same side and lay the shin down at an angle.",
+            "Slide the other leg straight back and put a cushion under the front hip if it does not reach the floor.",
+            "Rest on the hands or forearms and hold with the hips level; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Tuck the front shin closer to you if the knee complains",
+            "Keep the hips level, not tipped to one side"
+          ],
+          "breathing_cue": "Breathe out slowly each time you sink lower.",
+          "common_mistakes": [
+            "Pushing on through pain in the front knee.",
+            "Letting the hips drop toward the front-leg side."
+          ],
+          "search_aliases": [
+            "pigeon pose",
+            "pigeon"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-glute-stretch",
+      "media_key": "ex-7006",
+      "exercise_id": "60000000-0000-4000-8000-000000007006",
+      "release_id": "61000000-0000-4000-8000-000000007006",
+      "media_asset_id": "62000000-0000-4000-8000-000000007006",
+      "area": "glute",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "figure-four-glute-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الأرداف جلوساً",
+          "summary": "إطالة للأرداف على حافة الكنبة أو الكرسي، مناسبة للمكتب ولمن يصعب عليه النزول إلى الأرض.",
+          "instruction_steps": [
+            "الجلوس على حافة كرسي ثابت أو كنبة والقدمان على الأرض.",
+            "وضع كاحل ساق فوق ركبة الساق الأخرى وترك الركبة المفتوحة تنخفض.",
+            "ميل الجذع إلى الأمام بظهر مستقيم حتى الشعور بالشد في الأرداف، والثبات؛ المدة المطلوبة لكل ساق."
+          ],
+          "coaching_cues": [
+            "الميل من الوركين لا من أعلى الظهر",
+            "القدم السفلية ثابتة على الأرض"
+          ],
+          "breathing_cue": "زفير طويل مع الميل، ثم تنفّس هادئ.",
+          "common_mistakes": [
+            "تقويس الظهر للنزول أكثر.",
+            "الجلوس على كرسي بعجلات أو غير ثابت."
+          ],
+          "search_aliases": [
+            "إطالة الأرداف على الكرسي",
+            "إطالة المكتب للأرداف"
+          ]
+        },
+        "en": {
+          "name": "Seated glute stretch",
+          "summary": "A seat stretch on the edge of a sofa or chair, handy at a desk or when getting down to the floor is hard.",
+          "instruction_steps": [
+            "Sit on the edge of a steady chair or sofa with both feet on the floor.",
+            "Rest one ankle on the opposite knee and let the open knee drop.",
+            "Lean forward with a long back until you feel the stretch in the seat, and hold; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Hinge from the hips, not the upper back",
+            "Keep the supporting foot planted"
+          ],
+          "breathing_cue": "Breathe out long as you lean, then breathe calmly.",
+          "common_mistakes": [
+            "Rounding the back to go lower.",
+            "Sitting on a chair with wheels or one that wobbles."
+          ],
+          "search_aliases": [
+            "chair glute stretch",
+            "desk glute stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cross-body-glute-stretch",
+      "media_key": "ex-7007",
+      "exercise_id": "60000000-0000-4000-8000-000000007007",
+      "release_id": "61000000-0000-4000-8000-000000007007",
+      "media_asset_id": "62000000-0000-4000-8000-000000007007",
+      "area": "glute",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "figure-four-glute-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الأرداف بسحب الركبة إلى الكتف المقابل",
+          "summary": "إطالة مستلقية تسحب الركبة نحو الكتف المقابل لتريح عضلات الأرداف العميقة.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والساقان ممدودتان أو مثنيتان براحة.",
+            "ثني ركبة نحو الصدر ومسكها بالكفّين أو بالكف المقابلة.",
+            "سحب الركبة بلطف نحو الكتف المقابل حتى الشعور بالشد في الأرداف، والثبات؛ المدة المطلوبة لكل ساق."
+          ],
+          "coaching_cues": [
+            "الحوض والكتفان على الأرض",
+            "السحب بلطف دون انزعاج في مقدّمة الورك"
+          ],
+          "breathing_cue": "زفير طويل مع كل سحبة لطيفة.",
+          "common_mistakes": [
+            "رفع الحوض عن الأرض مع السحب.",
+            "شدّ الركبة بقوة رغم الانزعاج في مقدّمة الورك."
+          ],
+          "search_aliases": [
+            "إطالة البيريفورمس",
+            "سحب الركبة للكتف"
+          ]
+        },
+        "en": {
+          "name": "Cross-body glute stretch",
+          "summary": "A lying stretch that draws one knee toward the opposite shoulder to ease the deep seat muscles.",
+          "instruction_steps": [
+            "Lie on your back with the legs long or comfortably bent.",
+            "Bend one knee toward the chest and hold it with both hands or the opposite hand.",
+            "Gently draw the knee toward the opposite shoulder until you feel the stretch in the seat, and hold; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the hips and shoulders on the floor",
+            "Pull gently, with no pinch at the front of the hip"
+          ],
+          "breathing_cue": "Breathe out long with each gentle pull.",
+          "common_mistakes": [
+            "Lifting the hip off the floor as you pull.",
+            "Yanking the knee despite a pinch at the front of the hip."
+          ],
+          "search_aliases": [
+            "piriformis stretch",
+            "knee to opposite shoulder"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ninety-ninety-hip-stretch",
+      "media_key": "ex-7008",
+      "exercise_id": "60000000-0000-4000-8000-000000007008",
+      "release_id": "61000000-0000-4000-8000-000000007008",
+      "media_asset_id": "62000000-0000-4000-8000-000000007008",
+      "area": "glute",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "hip",
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "figure-four-glute-stretch"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "hip rotation with both knees bent: the physiotherapist checks the range and the cushion option"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الورك 90-90",
+          "summary": "إطالة جلوساً والساقان مثنيتان بزاويتين قائمتين، تمدّ دوران الورك إلى الداخل وإلى الخارج معاً.",
+          "instruction_steps": [
+            "الجلوس على الأرض والساق الأمامية مثنية أمام الجسم بزاوية قائمة والخلفية مثنية إلى الجانب بزاوية قائمة.",
+            "إطالة الظهر ووضع الكفّين على الأرض بجانب الساق الأمامية للاستناد.",
+            "ميل الجذع قليلاً فوق الساق الأمامية بظهر مستقيم حتى الشعور بالشد في الورك، والثبات؛ المدة المطلوبة لكل جهة."
+          ],
+          "coaching_cues": [
+            "وسادة تحت الورك إن صعب الجلوس باستقامة",
+            "الميل من الوركين لا من الظهر"
+          ],
+          "breathing_cue": "تنفّس بطيء وعميق، وزفير مع كل ميل.",
+          "common_mistakes": [
+            "تقويس الظهر للنزول فوق الساق.",
+            "إجبار الركبتين على الأرض رغم الألم."
+          ],
+          "search_aliases": [
+            "تسعين تسعين",
+            "إطالة الورك جلوساً"
+          ]
+        },
+        "en": {
+          "name": "90-90 hip stretch",
+          "summary": "A seated stretch with both legs bent at right angles that works the hip's inward and outward turn together.",
+          "instruction_steps": [
+            "Sit on the floor with the front leg bent at a right angle in front of you and the back leg bent at a right angle out to the side.",
+            "Sit up tall with the hands on the floor beside the front leg for support.",
+            "Lean a little over the front shin with a long back until you feel the stretch in the hip, and hold; the time is per side."
+          ],
+          "coaching_cues": [
+            "Sit on a cushion if sitting tall is hard",
+            "Lean from the hips, not the back"
+          ],
+          "breathing_cue": "Breathe slowly and deeply, out as you lean.",
+          "common_mistakes": [
+            "Rounding the back to get lower over the leg.",
+            "Forcing the knees to the floor through pain."
+          ],
+          "search_aliases": [
+            "90 90 stretch",
+            "ninety-ninety"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "clamshell",
+      "media_key": "ex-7009",
+      "exercise_id": "60000000-0000-4000-8000-000000007009",
+      "release_id": "61000000-0000-4000-8000-000000007009",
+      "media_asset_id": "62000000-0000-4000-8000-000000007009",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glute_medius",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "side-lying-leg-raise"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "المحارة",
+          "summary": "تمرين على الجانب يفتح الركبة العليا كالمحارة ليقوّي جانب الورك.",
+          "instruction_steps": [
+            "الاستلقاء على الجانب والركبتان مثنيتان والقدمان على خط الأرداف والرأس على الذراع.",
+            "رفع الركبة العليا مع بقاء القدمين متلاصقتين ودون دوران الحوض إلى الخلف.",
+            "إنزال الركبة ببطء؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الحركة صغيرة ومن الورك",
+            "اليد العليا على الحوض لمراقبة ثباته"
+          ],
+          "breathing_cue": "زفير مع فتح الركبة، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "دوران الحوض إلى الخلف لفتح الركبة أكثر.",
+            "الإسراع وترك الركبة تسقط."
+          ],
+          "search_aliases": [
+            "كلام شيل",
+            "تمرين الصدفة"
+          ]
+        },
+        "en": {
+          "name": "Clamshell",
+          "summary": "A side-lying move that opens the top knee like a shell to strengthen the side of the hip.",
+          "instruction_steps": [
+            "Lie on your side with the knees bent, the feet in line with your seat and your head on your arm.",
+            "Lift the top knee while the feet stay together and the hips do not roll back.",
+            "Lower the knee slowly; the target is per side."
+          ],
+          "coaching_cues": [
+            "Keep the movement small and from the hip",
+            "Rest the top hand on the hip to keep it still"
+          ],
+          "breathing_cue": "Breathe out as the knee opens and in as it lowers.",
+          "common_mistakes": [
+            "Rolling the hips back to open the knee further.",
+            "Rushing and letting the knee drop."
+          ],
+          "search_aliases": [
+            "clams",
+            "side-lying clam"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-lying-leg-raise",
+      "media_key": "ex-7010",
+      "exercise_id": "60000000-0000-4000-8000-000000007010",
+      "release_id": "61000000-0000-4000-8000-000000007010",
+      "media_asset_id": "62000000-0000-4000-8000-000000007010",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glute_medius",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "clamshell"
+        ],
+        "progression": [
+          "fire-hydrant"
+        ],
+        "similar": [
+          "standing-hip-abduction"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الساق جانبياً مستلقياً",
+          "summary": "رفع الساق العليا مستقيمة على الجانب لتقوية جانب الورك.",
+          "instruction_steps": [
+            "الاستلقاء على الجانب والساق السفلية مثنية للثبات والعليا ممدودة على خط الجسم.",
+            "رفع الساق العليا نحو السقف مع توجيه أصابع القدم إلى الأمام لا إلى الأعلى.",
+            "إنزالها ببطء دون أن تستريح على الساق الأخرى؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الساق خلف خط الجسم قليلاً لا أمامه",
+            "رفعة متوسطة بتحكّم أفضل من رفعة عالية"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "دوران القدم حتى تتجه الأصابع إلى الأعلى.",
+            "أرجحة الساق بسرعة."
+          ],
+          "search_aliases": [
+            "رفع الساق الجانبي",
+            "سايد لق ريز"
+          ]
+        },
+        "en": {
+          "name": "Side-lying leg raise",
+          "summary": "A straight top-leg lift on your side that strengthens the side of the hip.",
+          "instruction_steps": [
+            "Lie on your side with the bottom leg bent for balance and the top leg straight in line with the body.",
+            "Lift the top leg toward the ceiling with the toes pointing forward, not up.",
+            "Lower it slowly without resting it on the other leg; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the leg slightly behind the body line, not in front",
+            "A controlled medium lift beats a high swing"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Turning the foot so the toes point up.",
+            "Swinging the leg quickly."
+          ],
+          "search_aliases": [
+            "side leg lift",
+            "lying hip abduction"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "donkey-kick",
+      "media_key": "ex-7011",
+      "exercise_id": "60000000-0000-4000-8000-000000007011",
+      "release_id": "61000000-0000-4000-8000-000000007011",
+      "media_asset_id": "62000000-0000-4000-8000-000000007011",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-glute-kickback",
+          "fire-hydrant"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load on all fours: fists or forearms are the option"
+      },
+      "translations": {
+        "ar": {
+          "name": "ركلة الحمار",
+          "summary": "رفع القدم نحو السقف من وضع الأربع مع ركبة مثنية لتقوية الأرداف.",
+          "instruction_steps": [
+            "البدء على اليدين والركبتين والكفّان تحت الكتفين والركبتان تحت الوركين.",
+            "رفع ساق مع بقاء الركبة مثنية ودفع باطن القدم نحو السقف حتى يوازي الفخذ الأرض.",
+            "إنزال الركبة دون لمس الأرض؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الظهر مستوٍ كالطاولة",
+            "الدفع بالكعب لا بأصابع القدم"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر لرفع الساق أعلى.",
+            "ميل الحوض نحو الساق العاملة."
+          ],
+          "search_aliases": [
+            "دونكي كيك",
+            "ركلة الأربع"
+          ]
+        },
+        "en": {
+          "name": "Donkey kick",
+          "summary": "A bent-knee lift from all fours that presses the sole of the foot toward the ceiling to work the glutes.",
+          "instruction_steps": [
+            "Start on hands and knees with the hands under the shoulders and the knees under the hips.",
+            "Keeping the knee bent, lift one leg and press the sole toward the ceiling until the thigh is level with the floor.",
+            "Lower the knee without touching the floor; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the back flat like a table",
+            "Drive through the heel, not the toes"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Arching the lower back to lift higher.",
+            "Tilting the hips toward the working leg."
+          ],
+          "search_aliases": [
+            "donkey kicks",
+            "quadruped kickback"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fire-hydrant",
+      "media_key": "ex-7012",
+      "exercise_id": "60000000-0000-4000-8000-000000007012",
+      "release_id": "61000000-0000-4000-8000-000000007012",
+      "media_asset_id": "62000000-0000-4000-8000-000000007012",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "glute_medius",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "side-lying-leg-raise"
+        ],
+        "progression": [],
+        "similar": [
+          "donkey-kick"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load on all fours: fists or forearms are the option"
+      },
+      "translations": {
+        "ar": {
+          "name": "فتح الورك على أربع",
+          "summary": "فتح الركبة المثنية إلى الجانب من وضع الأربع لتقوية جانب الورك.",
+          "instruction_steps": [
+            "البدء على اليدين والركبتين مع ظهر مستوٍ.",
+            "فتح ركبة إلى الجانب مع بقائها مثنية حتى يقترب الفخذ من مستوى الورك.",
+            "إعادتها ببطء تحت الورك؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الكتفان والحوض ثابتة",
+            "المدى بقدر ما يبقى الجذع مستوياً"
+          ],
+          "breathing_cue": "زفير مع الفتح، وشهيق مع الإعادة.",
+          "common_mistakes": [
+            "ميل الجسم إلى الجهة الأخرى.",
+            "دوران الجذع مع الساق."
+          ],
+          "search_aliases": [
+            "فاير هايدرنت",
+            "فتح الركبة جانباً"
+          ]
+        },
+        "en": {
+          "name": "Fire hydrant",
+          "summary": "A bent-knee side lift from all fours that works the side of the hip.",
+          "instruction_steps": [
+            "Start on hands and knees with a flat back.",
+            "Lift one bent knee out to the side until the thigh is close to hip height.",
+            "Bring it back under the hip slowly; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders and pelvis still",
+            "Go only as high as the trunk stays level"
+          ],
+          "breathing_cue": "Breathe out as the knee opens and in as it returns.",
+          "common_mistakes": [
+            "Leaning the body toward the other side.",
+            "Twisting the trunk with the leg."
+          ],
+          "search_aliases": [
+            "fire hydrants",
+            "quadruped hip abduction"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "frog-pump",
+      "media_key": "ex-7013",
+      "exercise_id": "60000000-0000-4000-8000-000000007013",
+      "release_id": "61000000-0000-4000-8000-000000007013",
+      "media_asset_id": "62000000-0000-4000-8000-000000007013",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "glute-bridge-march"
+        ],
+        "similar": [
+          "glute-bridge"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "جسر الضفدع",
+          "summary": "جسر أرداف قصير المدى وسريع الإيقاع مع ضمّ باطني القدمين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر وضمّ باطني القدمين قرب الأرداف وترك الركبتين تنفتحان.",
+            "دفع الحوض نحو الأعلى بشدّ الأرداف مع ضغط الحافة الخارجية للقدمين في الأرض.",
+            "النزول حتى يكاد الحوض يلمس الأرض ثم الصعود مجدداً بإيقاع ثابت."
+          ],
+          "coaching_cues": [
+            "الأضلاع منخفضة والبطن مشدود",
+            "ضغط الأرداف في قمة كل تكرار"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع النزول.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر في الأعلى.",
+            "دفع الأرض بالكتفين والرأس."
+          ],
+          "search_aliases": [
+            "فروق بمب",
+            "جسر الفراشة"
+          ]
+        },
+        "en": {
+          "name": "Frog pump",
+          "summary": "A short, quick glute bridge with the soles of the feet together.",
+          "instruction_steps": [
+            "Lie on your back with the soles of the feet together close to your seat and the knees falling open.",
+            "Squeeze the glutes to drive the hips up, pressing the outer edges of the feet into the floor.",
+            "Lower until the hips almost touch the floor and lift again at a steady pace."
+          ],
+          "coaching_cues": [
+            "Keep the ribs down and the belly braced",
+            "Finish each rep with a firm squeeze"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Arching the lower back at the top.",
+            "Pushing through the head and shoulders."
+          ],
+          "search_aliases": [
+            "frog bridge",
+            "frog glute bridge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-glute-kickback",
+      "media_key": "ex-7014",
+      "exercise_id": "60000000-0000-4000-8000-000000007014",
+      "release_id": "61000000-0000-4000-8000-000000007014",
+      "media_asset_id": "62000000-0000-4000-8000-000000007014",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "donkey-kick"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ركلة الأرداف الخلفية واقفاً",
+          "summary": "مدّ الساق إلى الخلف واقفاً مع الاستناد إلى حائط لتقوية الأرداف دون النزول إلى الأرض.",
+          "instruction_steps": [
+            "الوقوف أمام حائط والكفّان عليه والجذع مائل قليلاً إلى الأمام.",
+            "مدّ ساق إلى الخلف مستقيمة بشدّ الأرداف دون تقويس الظهر.",
+            "إعادتها ببطء بجانب الساق الأخرى؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "المدى قصير والضغط في الأرداف",
+            "الركبة الثابتة مرتخية قليلاً"
+          ],
+          "breathing_cue": "زفير مع مدّ الساق، وشهيق مع إعادتها.",
+          "common_mistakes": [
+            "أرجحة الساق عالياً بتقويس الظهر.",
+            "فتح الحوض نحو جهة الساق العاملة."
+          ],
+          "search_aliases": [
+            "كيك باك واقف",
+            "ركلة خلفية على الحائط"
+          ]
+        },
+        "en": {
+          "name": "Standing glute kickback",
+          "summary": "A standing backward leg reach with the hands on a wall that works the glutes without getting down to the floor.",
+          "instruction_steps": [
+            "Stand facing a wall with the hands on it and the trunk tipped slightly forward.",
+            "Reach one straight leg back by squeezing the glute, without arching the back.",
+            "Bring it back slowly beside the other leg; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the range short and the squeeze in the glute",
+            "Keep a soft bend in the standing knee"
+          ],
+          "breathing_cue": "Breathe out as the leg reaches back and in as it returns.",
+          "common_mistakes": [
+            "Swinging the leg high by arching the back.",
+            "Opening the hip toward the working side."
+          ],
+          "search_aliases": [
+            "standing kickback",
+            "wall glute kickback"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-hip-abduction",
+      "media_key": "ex-7015",
+      "exercise_id": "60000000-0000-4000-8000-000000007015",
+      "release_id": "61000000-0000-4000-8000-000000007015",
+      "media_asset_id": "62000000-0000-4000-8000-000000007015",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glute_medius",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "side-lying-leg-raise"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الساق جانبياً واقفاً",
+          "summary": "رفع الساق إلى الجانب واقفاً لتقوية جانب الورك وتحسين التوازن.",
+          "instruction_steps": [
+            "الوقوف بجانب حائط ووضع يد عليه والوزن على الساق القريبة منه.",
+            "رفع الساق البعيدة إلى الجانب مستقيمة وأصابع القدم متجهة إلى الأمام.",
+            "إنزالها ببطء دون أن تستريح على الأرض؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الجذع مستقيم لا مائل",
+            "الرفعة من الورك بقدر ما يبقى الحوض مستوياً"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "ميل الجذع إلى الجهة الأخرى لرفع الساق أعلى.",
+            "توجيه أصابع القدم إلى الأعلى."
+          ],
+          "search_aliases": [
+            "أبدكشن واقف",
+            "رفع جانبي للساق"
+          ]
+        },
+        "en": {
+          "name": "Standing hip abduction",
+          "summary": "A standing side leg lift that strengthens the side of the hip and helps balance.",
+          "instruction_steps": [
+            "Stand side-on to a wall with one hand on it and your weight on the leg nearer the wall.",
+            "Lift the outer leg straight out to the side with the toes facing forward.",
+            "Lower it slowly without resting it on the floor; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the trunk upright, not leaning",
+            "Lift from the hip only as far as the pelvis stays level"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Leaning away to lift the leg higher.",
+            "Turning the toes up toward the ceiling."
+          ],
+          "search_aliases": [
+            "standing side leg raise",
+            "standing abduction"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "glute-bridge-hold",
+      "media_key": "ex-7016",
+      "exercise_id": "60000000-0000-4000-8000-000000007016",
+      "release_id": "61000000-0000-4000-8000-000000007016",
+      "media_asset_id": "62000000-0000-4000-8000-000000007016",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "glute-bridge-march"
+        ],
+        "similar": [
+          "glute-bridge"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثبات جسر الأرداف",
+          "summary": "ثبات في أعلى جسر الأرداف لتعلّم شدّ الأرداف بثبات وبناء التحمّل.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والقدمان بعرض الوركين قرب الأرداف.",
+            "رفع الحوض بشدّ الأرداف حتى يستقيم الجسم من الكتفين إلى الركبتين.",
+            "الثبات في الأعلى للمدة المطلوبة مع بقاء الأرداف مشدودة ثم النزول ببطء."
+          ],
+          "coaching_cues": [
+            "الأضلاع منخفضة والبطن مشدود",
+            "الضغط في الكعبين"
+          ],
+          "breathing_cue": "تنفّس هادئ ومنتظم طوال الثبات دون حبس النفس.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر بدل شدّ الأرداف.",
+            "هبوط الحوض تدريجياً مع مرور الوقت."
+          ],
+          "search_aliases": [
+            "بريدج هولد",
+            "ثبات الجسر"
+          ]
+        },
+        "en": {
+          "name": "Glute bridge hold",
+          "summary": "A hold at the top of a glute bridge that teaches a steady glute squeeze and builds endurance.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the feet hip-width apart close to your seat.",
+            "Squeeze the glutes to lift the hips until the body is straight from shoulders to knees.",
+            "Hold at the top for the set time, keeping the squeeze, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Keep the ribs down and the belly braced",
+            "Press through the heels"
+          ],
+          "breathing_cue": "Breathe calmly and evenly through the hold without holding your breath.",
+          "common_mistakes": [
+            "Arching the lower back instead of squeezing the glutes.",
+            "Letting the hips sink as time goes on."
+          ],
+          "search_aliases": [
+            "bridge hold",
+            "isometric glute bridge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "banded-lateral-walk",
+      "media_key": "ex-7017",
+      "exercise_id": "60000000-0000-4000-8000-000000007017",
+      "release_id": "61000000-0000-4000-8000-000000007017",
+      "media_asset_id": "62000000-0000-4000-8000-000000007017",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glute_medius",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "clamshell"
+        ],
+        "no_equipment_swap": [
+          "standing-hip-abduction"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "المشي الجانبي بالمطاط",
+          "summary": "خطوات جانبية في نصف قرفصاء مع مطاط حول الساقين لتقوية جانب الورك.",
+          "instruction_steps": [
+            "وضع مطاط صغير حول الساقين فوق الركبتين أو عند الكاحلين، والوقوف والقدمان بعرض الوركين.",
+            "النزول إلى نصف قرفصاء والخطو بقدم إلى الجانب ثم لحاقها بالأخرى دون أن يرتخي المطاط.",
+            "إكمال الخطوات في اتجاه ثم العودة في الاتجاه المعاكس؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الركبتان تدفعان المطاط إلى الخارج",
+            "الجسم على ارتفاع ثابت"
+          ],
+          "breathing_cue": "تنفّس منتظم مع كل خطوة دون حبس النفس.",
+          "common_mistakes": [
+            "ضمّ القدمين معاً في كل خطوة.",
+            "الوقوف باستقامة مع كل خطوة."
+          ],
+          "search_aliases": [
+            "مونستر ووك",
+            "مشي الباند الجانبي"
+          ]
+        },
+        "en": {
+          "name": "Banded lateral walk",
+          "summary": "Side steps in a half squat with a band around the legs to strengthen the side of the hip.",
+          "instruction_steps": [
+            "Put a mini band around the legs above the knees or at the ankles and stand with the feet hip-width apart.",
+            "Sink into a half squat, step one foot to the side, then follow with the other without letting the band go slack.",
+            "Finish the steps in one direction, then come back the other way; the target is per side."
+          ],
+          "coaching_cues": [
+            "Push the knees out against the band",
+            "Stay at the same height throughout"
+          ],
+          "breathing_cue": "Breathe steadily with each step without holding your breath.",
+          "common_mistakes": [
+            "Bringing the feet all the way together on each step.",
+            "Standing up straight with every step."
+          ],
+          "search_aliases": [
+            "band side walk",
+            "monster walk"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "banded-glute-bridge",
+      "media_key": "ex-7018",
+      "exercise_id": "60000000-0000-4000-8000-000000007018",
+      "release_id": "61000000-0000-4000-8000-000000007018",
+      "media_asset_id": "62000000-0000-4000-8000-000000007018",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        },
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "glute-bridge"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "glute-bridge"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "جسر الأرداف بالمطاط",
+          "summary": "جسر أرداف مع مطاط فوق الركبتين يضيف عملاً لجانب الورك.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان ومطاط صغير فوقهما والقدمان بعرض الوركين.",
+            "دفع الركبتين إلى الخارج قليلاً ضد المطاط ثم رفع الحوض بشدّ الأرداف.",
+            "الثبات لحظة في الأعلى ثم النزول ببطء."
+          ],
+          "coaching_cues": [
+            "الركبتان على خط القدمين طوال الحركة",
+            "الضغط من الكعبين"
+          ],
+          "breathing_cue": "زفير مع رفع الحوض، وشهيق مع النزول.",
+          "common_mistakes": [
+            "ترك الركبتين تنضمّان إلى الداخل.",
+            "تقويس الظهر في الأعلى بدل شدّ الأرداف."
+          ],
+          "search_aliases": [
+            "قلوت بريدج بالمطاط",
+            "جسر بالباند"
+          ]
+        },
+        "en": {
+          "name": "Banded glute bridge",
+          "summary": "A glute bridge with a band above the knees that adds work for the side of the hip.",
+          "instruction_steps": [
+            "Lie on your back, knees bent, a mini band just above them and the feet hip-width apart.",
+            "Press the knees slightly out against the band, then lift the hips by squeezing the glutes.",
+            "Pause at the top, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Keep the knees in line with the feet throughout",
+            "Push through the heels"
+          ],
+          "breathing_cue": "Breathe out as the hips rise and in as they lower.",
+          "common_mistakes": [
+            "Letting the knees cave in.",
+            "Arching the back at the top instead of squeezing the glutes."
+          ],
+          "search_aliases": [
+            "band glute bridge",
+            "mini band bridge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-leg-glute-bridge",
+      "media_key": "ex-7019",
+      "exercise_id": "60000000-0000-4000-8000-000000007019",
+      "release_id": "61000000-0000-4000-8000-000000007019",
+      "media_asset_id": "62000000-0000-4000-8000-000000007019",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "glute-bridge"
+        ],
+        "progression": [
+          "elevated-single-leg-glute-bridge",
+          "single-leg-hip-thrust"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "جسر الأرداف على ساق واحدة",
+          "summary": "جسر أرداف على ساق واحدة يضاعف الحمل على كل جهة ويكشف الفرق بينهما.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان، ثم مدّ ساق واحدة على خط الفخذ الآخر.",
+            "دفع الأرض بكعب القدم المرتكزة ورفع الحوض حتى يستقيم الجسم من الكتفين إلى الركبة.",
+            "النزول ببطء مع بقاء الحوض مستوياً؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الحوض لا يميل نحو الساق المرفوعة",
+            "القدم المرتكزة قريبة من الأرداف"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع النزول.",
+          "common_mistakes": [
+            "الدفع بأصابع القدم بدل الكعب.",
+            "هبوط جهة الساق المرفوعة."
+          ],
+          "search_aliases": [
+            "سينقل لق بريدج",
+            "جسر ساق واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-leg glute bridge",
+          "summary": "A one-leg glute bridge that doubles the load on each side and shows any difference between them.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent, then straighten one leg in line with the other thigh.",
+            "Push through the heel of the planted foot and lift the hips until the body is straight from shoulders to knee.",
+            "Lower slowly with the hips level; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Do not let the hips tip toward the lifted leg",
+            "Keep the planted foot close to your seat"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Pushing through the toes instead of the heel.",
+            "Letting the lifted-leg side drop."
+          ],
+          "search_aliases": [
+            "one-leg glute bridge",
+            "single leg bridge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "glute-bridge-march",
+      "media_key": "ex-7020",
+      "exercise_id": "60000000-0000-4000-8000-000000007020",
+      "release_id": "61000000-0000-4000-8000-000000007020",
+      "media_asset_id": "62000000-0000-4000-8000-000000007020",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "glute-bridge"
+        ],
+        "progression": [
+          "single-leg-glute-bridge"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "جسر الأرداف مع المشي",
+          "summary": "ثبات في وضع الجسر مع رفع القدمين بالتناوب لتحدّي ثبات الحوض.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر ورفع الحوض إلى وضع الجسر.",
+            "رفع قدم قليلاً عن الأرض بثني الورك دون أن يهبط الحوض.",
+            "إعادتها ورفع القدم الأخرى والتناوب بإيقاع بطيء."
+          ],
+          "coaching_cues": [
+            "الحوض ثابت كأن فوقه كوب ماء",
+            "الأرداف مشدودة طوال المجموعة"
+          ],
+          "breathing_cue": "تنفّس هادئ ومنتظم مع كل رفعة قدم.",
+          "common_mistakes": [
+            "ميل الحوض مع كل رفعة.",
+            "رفع القدم بسرعة."
+          ],
+          "search_aliases": [
+            "بريدج مارش",
+            "جسر بالتناوب"
+          ]
+        },
+        "en": {
+          "name": "Glute bridge march",
+          "summary": "A held bridge with alternating foot lifts that challenges hip stability.",
+          "instruction_steps": [
+            "Lie on your back and lift the hips into a bridge.",
+            "Lift one foot a little off the floor by bending at the hip without letting the hips drop.",
+            "Put it down, lift the other foot and keep alternating at a slow pace."
+          ],
+          "coaching_cues": [
+            "Keep the hips still, as if balancing a cup of water",
+            "Keep the glutes squeezed for the whole set"
+          ],
+          "breathing_cue": "Breathe calmly and evenly with each foot lift.",
+          "common_mistakes": [
+            "Tilting the hips with each lift.",
+            "Lifting the foot too fast."
+          ],
+          "search_aliases": [
+            "marching bridge",
+            "bridge march"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "curtsy-lunge",
+      "media_key": "ex-7021",
+      "exercise_id": "60000000-0000-4000-8000-000000007021",
+      "release_id": "61000000-0000-4000-8000-000000007021",
+      "media_asset_id": "62000000-0000-4000-8000-000000007021",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "adductors",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-lunge"
+        ],
+        "progression": [],
+        "similar": [
+          "standing-hip-abduction"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "crossing lunge loads the front knee in rotation: the physiotherapist checks the depth cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "طعنة الانحناءة",
+          "summary": "طعنة خلفية متقاطعة تعمل على الأرداف وجانب الورك أكثر من الطعنة العادية.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والكفّان على الوركين.",
+            "إرجاع قدم إلى الخلف وعبورها خلف القدم الأخرى بشكل قطري، ثم ثني الركبتين للنزول.",
+            "دفع الأرض بالقدم الأمامية للعودة إلى الوقوف؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الصدر والحوض متجهان إلى الأمام",
+            "الركبة الأمامية فوق القدم"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود.",
+          "common_mistakes": [
+            "العبور بعيداً جداً حتى يلتف الحوض.",
+            "انهيار الركبة الأمامية إلى الداخل."
+          ],
+          "search_aliases": [
+            "كيرتسي لانج",
+            "طعنة متقاطعة"
+          ]
+        },
+        "en": {
+          "name": "Curtsy lunge",
+          "summary": "A crossing back lunge that works the glutes and the side of the hip more than a regular lunge.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the hands on the hips.",
+            "Step one foot back and across behind the other on a diagonal, then bend both knees to lower.",
+            "Push through the front foot to stand back up; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the chest and hips facing forward",
+            "Keep the front knee over the foot"
+          ],
+          "breathing_cue": "Breathe in on the way down and out on the way up.",
+          "common_mistakes": [
+            "Crossing so far that the hips twist.",
+            "Letting the front knee collapse inward."
+          ],
+          "search_aliases": [
+            "curtsey lunge",
+            "crossover lunge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-hip-thrust",
+      "media_key": "ex-7022",
+      "exercise_id": "60000000-0000-4000-8000-000000007022",
+      "release_id": "61000000-0000-4000-8000-000000007022",
+      "media_asset_id": "62000000-0000-4000-8000-000000007022",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "hip-thrust"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "hip-thrust"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دفع الحوض بالدمبل",
+          "summary": "دفع الحوض من حافة الكنبة مع دمبل على الوركين لزيادة الحمل على الأرداف.",
+          "instruction_steps": [
+            "الجلوس على الأرض وأعلى الظهر مستند إلى حافة كنبة ثابتة، ووضع دمبل على الوركين مع إمساكه بالكفّين.",
+            "دفع الأرض بالكعبين ورفع الحوض حتى يوازي الجذع الأرض مع ذقن مائل قليلاً نحو الصدر.",
+            "النزول ببطء حتى يقترب الحوض من الأرض."
+          ],
+          "coaching_cues": [
+            "منشفة مطوية تحت الدمبل تريح الوركين",
+            "الساقان عموديتان في الأعلى"
+          ],
+          "breathing_cue": "زفير مع رفع الحوض، وشهيق مع النزول.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر لرفع الحوض أعلى.",
+            "استخدام كنبة تنزلق."
+          ],
+          "search_aliases": [
+            "هيب ثرست بالدمبل",
+            "دفع الورك بالوزن"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell hip thrust",
+          "summary": "A hip thrust from the edge of a sofa with a dumbbell on the hips for more glute load.",
+          "instruction_steps": [
+            "Sit on the floor with the upper back against the edge of a steady sofa and a dumbbell across the hips, held with both hands.",
+            "Push through the heels and lift the hips until the trunk is level with the floor, chin slightly tucked.",
+            "Lower slowly until the hips are near the floor."
+          ],
+          "coaching_cues": [
+            "A folded towel under the dumbbell spares the hip bones",
+            "Keep the shins vertical at the top"
+          ],
+          "breathing_cue": "Breathe out as the hips rise and in as they lower.",
+          "common_mistakes": [
+            "Arching the lower back to lift higher.",
+            "Using a sofa that slides."
+          ],
+          "search_aliases": [
+            "weighted hip thrust",
+            "loaded hip thrust"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-plank-clamshell",
+      "media_key": "ex-7023",
+      "exercise_id": "60000000-0000-4000-8000-000000007023",
+      "release_id": "61000000-0000-4000-8000-000000007023",
+      "media_asset_id": "62000000-0000-4000-8000-000000007023",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "glute_medius",
+          "role": "primary"
+        },
+        {
+          "code": "obliques",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "clamshell"
+        ],
+        "progression": [],
+        "similar": [
+          "knee-side-plank"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load on the floor arm"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك الجانبي مع المحارة",
+          "summary": "رفع الحوض في بلانك جانبي على الركبتين ثم فتح الركبة العليا، فيعمل جانب الخصر وجانب الورك معاً.",
+          "instruction_steps": [
+            "الاستلقاء على الجانب والمرفق تحت الكتف والركبتان مثنيتان إلى الخلف.",
+            "رفع الحوض إلى البلانك الجانبي ثم فتح الركبة العليا مع بقاء القدمين متلاصقتين.",
+            "ضمّ الركبة وإنزال الحوض بتحكّم؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الكتف بعيدة عن الأذن",
+            "الحوض مرتفع أثناء فتح الركبة"
+          ],
+          "breathing_cue": "زفير مع رفع الحوض وفتح الركبة، وشهيق مع النزول.",
+          "common_mistakes": [
+            "هبوط الحوض قبل ضمّ الركبة.",
+            "دوران الصدر نحو الأرض."
+          ],
+          "search_aliases": [
+            "سايد بلانك كلام",
+            "محارة البلانك"
+          ]
+        },
+        "en": {
+          "name": "Side plank clamshell",
+          "summary": "A knee side plank with a top-knee opening at the top, working the side of the waist and the hip together.",
+          "instruction_steps": [
+            "Lie on your side with the elbow under the shoulder and the knees bent behind you.",
+            "Lift the hips into a side plank, then open the top knee while the feet stay together.",
+            "Close the knee and lower the hips with control; the target is per side."
+          ],
+          "coaching_cues": [
+            "Keep the shoulder away from the ear",
+            "Keep the hips high while the knee opens"
+          ],
+          "breathing_cue": "Breathe out as the hips rise and the knee opens, and in as you lower.",
+          "common_mistakes": [
+            "Dropping the hips before the knee closes.",
+            "Rolling the chest toward the floor."
+          ],
+          "search_aliases": [
+            "side plank clam",
+            "clamshell side plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-leg-hip-thrust",
+      "media_key": "ex-7024",
+      "exercise_id": "60000000-0000-4000-8000-000000007024",
+      "release_id": "61000000-0000-4000-8000-000000007024",
+      "media_asset_id": "62000000-0000-4000-8000-000000007024",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "hip-thrust",
+          "single-leg-glute-bridge"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دفع الحوض على ساق واحدة",
+          "summary": "دفع الحوض من حافة الكنبة على ساق واحدة، وهو من أصعب تمارين الأرداف بوزن الجسم.",
+          "instruction_steps": [
+            "إسناد أعلى الظهر إلى حافة كنبة ثابتة والقدمان على الأرض، ثم رفع قدم وتقريب ركبتها من الصدر.",
+            "دفع الأرض بكعب القدم المرتكزة ورفع الحوض حتى يوازي الجذع الأرض.",
+            "النزول ببطء مع حوض مستوٍ؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الركبة المرفوعة قريبة من الصدر",
+            "ضغط الأرداف في الأعلى"
+          ],
+          "breathing_cue": "زفير مع رفع الحوض، وشهيق مع النزول.",
+          "common_mistakes": [
+            "دوران الحوض نحو جهة الساق المرفوعة.",
+            "دفع الكنبة بالظهر بدل دفع الأرض بالقدم."
+          ],
+          "search_aliases": [
+            "سينقل لق هيب ثرست",
+            "هيب ثرست ساق واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-leg hip thrust",
+          "summary": "A one-leg hip thrust from the sofa edge, one of the hardest bodyweight glute moves.",
+          "instruction_steps": [
+            "Rest the upper back on the edge of a steady sofa with the feet on the floor, then lift one foot and draw that knee toward the chest.",
+            "Push through the heel of the planted foot and lift the hips until the trunk is level with the floor.",
+            "Lower slowly with the hips level; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the lifted knee close to the chest",
+            "Squeeze the glute at the top"
+          ],
+          "breathing_cue": "Breathe out as the hips rise and in as they lower.",
+          "common_mistakes": [
+            "Letting the hips rotate toward the lifted leg.",
+            "Pushing back into the sofa instead of down through the foot."
+          ],
+          "search_aliases": [
+            "one-leg hip thrust",
+            "single leg thrust"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "elevated-single-leg-glute-bridge",
+      "media_key": "ex-7025",
+      "exercise_id": "60000000-0000-4000-8000-000000007025",
+      "release_id": "61000000-0000-4000-8000-000000007025",
+      "media_asset_id": "62000000-0000-4000-8000-000000007025",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "single-leg-glute-bridge"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "جسر الأرداف على ساق واحدة بقدم مرفوعة",
+          "summary": "جسر على ساق واحدة والقدم على حافة الكنبة، فيزيد المدى والعمل على الأرداف والفخذ الخلفي.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر أمام كنبة ووضع كعب قدم على حافتها والركبة مثنية بزاوية قائمة تقريباً.",
+            "رفع الساق الأخرى ممدودة ثم دفع الحافة بالكعب لرفع الحوض.",
+            "النزول ببطء حتى يقترب الحوض من الأرض؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الكنبة ثابتة لا تنزلق",
+            "الحوض مستوٍ طوال الحركة"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع النزول البطيء.",
+          "common_mistakes": [
+            "وضع القدم بعيداً فيتحوّل العمل إلى الفخذ الخلفي وحده.",
+            "الهبوط السريع إلى الأرض."
+          ],
+          "search_aliases": [
+            "بريدج ساق واحدة على الكنبة",
+            "جسر مرفوع"
+          ]
+        },
+        "en": {
+          "name": "Elevated single-leg glute bridge",
+          "summary": "A single-leg bridge with the foot on the edge of the sofa for a bigger range and more glute and hamstring work.",
+          "instruction_steps": [
+            "Lie on your back in front of a sofa with one heel on its edge and the knee bent at about a right angle.",
+            "Lift the other leg straight, then press the heel into the edge to raise the hips.",
+            "Lower slowly until the hips are near the floor; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Make sure the sofa does not slide",
+            "Keep the hips level throughout"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower slowly.",
+          "common_mistakes": [
+            "Placing the foot so far away that only the hamstring works.",
+            "Dropping quickly to the floor."
+          ],
+          "search_aliases": [
+            "foot-elevated single-leg bridge",
+            "sofa single-leg bridge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hip-airplane",
+      "media_key": "ex-7026",
+      "exercise_id": "60000000-0000-4000-8000-000000007026",
+      "release_id": "61000000-0000-4000-8000-000000007026",
+      "media_asset_id": "62000000-0000-4000-8000-000000007026",
+      "area": "glute",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "hip"
+      ],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "pending_relations": [
+        {
+          "kind": "similar",
+          "slug": "single-leg-rdl",
+          "row": "CNT4f"
+        }
+      ],
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded hip rotation on one leg: the physiotherapist checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "طائرة الورك",
+          "summary": "توازن على ساق واحدة مع ميل إلى الأمام ثم فتح الحوض وإغلاقه، لتحكّم متقدّم في الورك.",
+          "instruction_steps": [
+            "الوقوف على ساق واحدة بجانب حائط للمس الخفيف، وميل الجذع إلى الأمام مع مدّ الساق الأخرى إلى الخلف.",
+            "فتح الحوض والصدر ببطء نحو جهة الساق المرفوعة مع ثبات الركبة المرتكزة.",
+            "إعادة الحوض حتى يواجه الأرض من جديد؛ العدد المطلوب لكل ساق."
+          ],
+          "coaching_cues": [
+            "الدوران من ورك الساق المرتكزة",
+            "إتقان مدى صغير قبل أي زيادة"
+          ],
+          "breathing_cue": "زفير مع الفتح، وشهيق مع الإغلاق.",
+          "common_mistakes": [
+            "ثني الركبة المرتكزة كثيراً أو قفلها.",
+            "الدوران من الكتفين وحدهما."
+          ],
+          "search_aliases": [
+            "هيب إيربلين",
+            "طيارة الورك"
+          ]
+        },
+        "en": {
+          "name": "Hip airplane",
+          "summary": "A one-leg balance tipped forward that turns the pelvis open and closed for advanced hip control.",
+          "instruction_steps": [
+            "Stand on one leg beside a wall for a light touch, tip the trunk forward and reach the other leg back.",
+            "Slowly turn the pelvis and chest open toward the lifted-leg side while the standing knee stays steady.",
+            "Turn the pelvis back until it faces the floor again; the target is per leg."
+          ],
+          "coaching_cues": [
+            "Rotate from the standing hip",
+            "Own a small range before going bigger"
+          ],
+          "breathing_cue": "Breathe out as you open and in as you close.",
+          "common_mistakes": [
+            "Bending the standing knee too much or locking it.",
+            "Turning only the shoulders."
+          ],
+          "search_aliases": [
+            "hip airplanes",
+            "standing hip airplane"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "march-in-place",
+      "media_key": "ex-7027",
+      "exercise_id": "60000000-0000-4000-8000-000000007027",
+      "release_id": "61000000-0000-4000-8000-000000007027",
+      "media_asset_id": "62000000-0000-4000-8000-000000007027",
+      "area": "full_body",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "low",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "hip_flexors",
+          "role": "secondary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 40,
+        "seconds": 60
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "high-knees"
+        ],
+        "similar": [
+          "step-jack"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "المشي في المكان",
+          "summary": "رفع الركبتين بالتناوب في المكان لرفع النبض بهدوء ودون قفز.",
+          "instruction_steps": [
+            "الوقوف باستقامة والذراعان مثنيتان بجانب الجسم.",
+            "رفع ركبة إلى مستوى مريح مع أرجحة الذراع المقابلة إلى الأمام.",
+            "التبديل بين الساقين بإيقاع ثابت ورفع الركبتين أكثر مع دفء الجسم."
+          ],
+          "coaching_cues": [
+            "الهبوط على مقدّمة القدم بهدوء",
+            "الجذع طويل لا مائل إلى الخلف"
+          ],
+          "breathing_cue": "تنفّس منتظم من الأنف قدر الإمكان.",
+          "common_mistakes": [
+            "الميل إلى الخلف مع رفع الركبة.",
+            "ضرب الأرض بالقدمين."
+          ],
+          "search_aliases": [
+            "مشي ثابت",
+            "مارش"
+          ]
+        },
+        "en": {
+          "name": "March in place",
+          "summary": "Alternating knee lifts on the spot that raise the pulse quietly and without jumping.",
+          "instruction_steps": [
+            "Stand tall with the arms bent at your sides.",
+            "Lift one knee to a comfortable height while the opposite arm swings forward.",
+            "Switch legs at a steady rhythm and lift the knees higher as you warm up."
+          ],
+          "coaching_cues": [
+            "Land softly on the balls of the feet",
+            "Stay tall, without leaning back"
+          ],
+          "breathing_cue": "Breathe steadily, through the nose if you can.",
+          "common_mistakes": [
+            "Leaning back as the knee lifts.",
+            "Stamping the feet on the floor."
+          ],
+          "search_aliases": [
+            "marching on the spot",
+            "standing march"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "step-jack",
+      "media_key": "ex-7028",
+      "exercise_id": "60000000-0000-4000-8000-000000007028",
+      "release_id": "61000000-0000-4000-8000-000000007028",
+      "media_asset_id": "62000000-0000-4000-8000-000000007028",
+      "area": "full_body",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "low",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "jumping-jack"
+        ],
+        "similar": [
+          "march-in-place"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "فتح القدمين بالتناوب",
+          "summary": "نسخة دون قفز من القفز مع فتح الذراعين: خطوة جانبية مع رفع الذراعين فوق الرأس.",
+          "instruction_steps": [
+            "الوقوف والقدمان متلاصقتان والذراعان بجانب الجسم.",
+            "الخطو بقدم إلى الجانب مع رفع الذراعين فوق الرأس.",
+            "إعادة القدم وإنزال الذراعين ثم الخطو بالقدم الأخرى والتناوب."
+          ],
+          "coaching_cues": [
+            "إيقاع سريع دون قفز",
+            "الذراعان ممدودتان بالكامل"
+          ],
+          "breathing_cue": "شهيق مع رفع الذراعين، وزفير مع إنزالهما.",
+          "common_mistakes": [
+            "الخطو بخطوات صغيرة جداً.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "ستب جاك",
+            "جمبنج جاك بدون قفز"
+          ]
+        },
+        "en": {
+          "name": "Step jack",
+          "summary": "A no-jump version of the jumping jack: a side step with an overhead arm raise.",
+          "instruction_steps": [
+            "Stand with the feet together and the arms at your sides.",
+            "Step one foot out to the side as both arms rise overhead.",
+            "Bring the foot back as the arms come down, then step out with the other foot and keep alternating."
+          ],
+          "coaching_cues": [
+            "Keep a brisk rhythm without hopping",
+            "Reach the arms all the way up"
+          ],
+          "breathing_cue": "Breathe in as the arms rise and out as they lower.",
+          "common_mistakes": [
+            "Taking tiny steps.",
+            "Shrugging the shoulders up to the ears."
+          ],
+          "search_aliases": [
+            "low-impact jumping jack",
+            "side step jack"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "inchworm",
+      "media_key": "ex-7029",
+      "exercise_id": "60000000-0000-4000-8000-000000007029",
+      "release_id": "61000000-0000-4000-8000-000000007029",
+      "media_asset_id": "62000000-0000-4000-8000-000000007029",
+      "area": "full_body",
+      "library_kind": "warmup",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "hamstrings",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "bear-crawl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load in the plank"
+      },
+      "translations": {
+        "ar": {
+          "name": "مشية الدودة",
+          "summary": "إحماء يمشي باليدين من الوقوف إلى البلانك ثم يعود، فيحرّك الفخذ الخلفي والكتفين والجذع.",
+          "instruction_steps": [
+            "الوقوف ثم الانثناء من الوركين ووضع الكفّين على الأرض مع ثني الركبتين بالقدر اللازم.",
+            "المشي بالكفّين إلى الأمام حتى وضع البلانك والكتفان فوق الكفّين.",
+            "المشي بالكفّين عائداً نحو القدمين ثم الصعود ببطء إلى الوقوف."
+          ],
+          "coaching_cues": [
+            "البطن مشدود في البلانك",
+            "ثني الركبتين مقبول في البداية"
+          ],
+          "breathing_cue": "زفير مع الانثناء، وتنفّس منتظم أثناء المشي باليدين.",
+          "common_mistakes": [
+            "هبوط الحوض في وضع البلانك.",
+            "المشي باليدين أبعد كثيراً من خط الكتفين."
+          ],
+          "search_aliases": [
+            "إنش وورم",
+            "مشي اليدين"
+          ]
+        },
+        "en": {
+          "name": "Inchworm",
+          "summary": "A warm-up that walks the hands from standing out to a plank and back, moving the hamstrings, shoulders and trunk.",
+          "instruction_steps": [
+            "Stand, then hinge at the hips and place the hands on the floor, bending the knees as much as needed.",
+            "Walk the hands forward until you reach a plank with the shoulders over the hands.",
+            "Walk the hands back toward the feet and roll up slowly to standing."
+          ],
+          "coaching_cues": [
+            "Brace the belly in the plank",
+            "Bending the knees is fine at first"
+          ],
+          "breathing_cue": "Breathe out as you fold and keep breathing as the hands walk.",
+          "common_mistakes": [
+            "Letting the hips sag in the plank.",
+            "Walking the hands far past the shoulders."
+          ],
+          "search_aliases": [
+            "walkout",
+            "hand walkout"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "worlds-greatest-stretch",
+      "media_key": "ex-7030",
+      "exercise_id": "60000000-0000-4000-8000-000000007030",
+      "release_id": "61000000-0000-4000-8000-000000007030",
+      "media_asset_id": "62000000-0000-4000-8000-000000007030",
+      "area": "full_body",
+      "library_kind": "warmup",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "hip_flexors",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 5,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "kneeling-hip-flexor-stretch"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "أفضل إطالة في العالم",
+          "summary": "إحماء متحرّك من وضع الطعنة يفتح الورك ويدير الصدر ويمدّ الفخذ الخلفي في حركة واحدة.",
+          "instruction_steps": [
+            "الخطو بقدم إلى الأمام في طعنة واسعة ووضع الكفّين على الأرض داخل القدم الأمامية.",
+            "إنزال المرفق القريب نحو باطن القدم ثم فتح الذراع نفسها نحو السقف مع إدارة الصدر.",
+            "إعادة الكف إلى الأرض ونقل الوركين إلى الخلف لمدّ الساق الأمامية ثم العودة إلى الطعنة؛ العدد المطلوب لكل جهة."
+          ],
+          "coaching_cues": [
+            "الركبة الخلفية على الأرض إن صعب التوازن",
+            "ثانيتان في كل وضعية قبل الانتقال"
+          ],
+          "breathing_cue": "زفير مع فتح الذراع، وشهيق مع العودة.",
+          "common_mistakes": [
+            "الاستعجال بين الوضعيات.",
+            "انهيار الركبة الأمامية إلى الداخل."
+          ],
+          "search_aliases": [
+            "ورلدز قريتست",
+            "طعنة مع دوران"
+          ]
+        },
+        "en": {
+          "name": "World's greatest stretch",
+          "summary": "A moving warm-up from a lunge that opens the hip, turns the chest and lengthens the hamstring in one flow.",
+          "instruction_steps": [
+            "Step one foot forward into a long lunge and place both hands on the floor inside the front foot.",
+            "Drop the near elbow toward the instep, then open that arm toward the ceiling as the chest turns.",
+            "Return the hand to the floor, shift the hips back to straighten the front leg, then come back to the lunge; the target is per side."
+          ],
+          "coaching_cues": [
+            "Drop the back knee to the floor if balance is hard",
+            "Spend about two seconds in each position"
+          ],
+          "breathing_cue": "Breathe out as the arm opens and in as it returns.",
+          "common_mistakes": [
+            "Rushing between the positions.",
+            "Letting the front knee fall inward."
+          ],
+          "search_aliases": [
+            "world's greatest",
+            "lunge with rotation"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "boxer-shuffle",
+      "media_key": "ex-7031",
+      "exercise_id": "60000000-0000-4000-8000-000000007031",
+      "release_id": "61000000-0000-4000-8000-000000007031",
+      "media_asset_id": "62000000-0000-4000-8000-000000007031",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "low",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 30,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "march-in-place"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "خطوات الملاكم مع اللكمات",
+          "summary": "تنقّل خفيف من قدم إلى أخرى مع لكمات مستقيمة لرفع النبض دون قفز.",
+          "instruction_steps": [
+            "الوقوف بوضعية الملاكم: قدم أمام الأخرى قليلاً والركبتان مرتخيتان والقبضتان أمام الذقن.",
+            "نقل الوزن بسرعة من قدم إلى أخرى مع بقاء القدمين قريبتين من الأرض.",
+            "توجيه لكمات مستقيمة إلى الأمام بالتناوب مع إعادة كل قبضة إلى الذقن."
+          ],
+          "coaching_cues": [
+            "اللكمة من دوران الجذع لا من الذراع وحدها",
+            "عدم قفل المرفق في نهاية اللكمة"
+          ],
+          "breathing_cue": "زفير قصير مع كل لكمة.",
+          "common_mistakes": [
+            "الوقوف بركبتين مقفلتين.",
+            "إسقاط القبضة الأخرى بعيداً عن الوجه."
+          ],
+          "search_aliases": [
+            "بوكسر شفل",
+            "ملاكمة في المكان"
+          ]
+        },
+        "en": {
+          "name": "Boxer shuffle with punches",
+          "summary": "Light weight shifts from foot to foot with straight punches, raising the pulse without jumping.",
+          "instruction_steps": [
+            "Take a boxing stance: one foot slightly ahead, knees soft and fists in front of the chin.",
+            "Shift your weight quickly from foot to foot, keeping the feet close to the floor.",
+            "Throw straight punches forward, alternating arms and bringing each fist back to the chin."
+          ],
+          "coaching_cues": [
+            "Punch from a turn of the trunk, not the arm alone",
+            "Do not snap the elbow straight"
+          ],
+          "breathing_cue": "Breathe out sharply with each punch.",
+          "common_mistakes": [
+            "Standing with locked knees.",
+            "Dropping the resting fist away from the face."
+          ],
+          "search_aliases": [
+            "shadow boxing shuffle",
+            "boxer step"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "low-impact-skater",
+      "media_key": "ex-7032",
+      "exercise_id": "60000000-0000-4000-8000-000000007032",
+      "release_id": "61000000-0000-4000-8000-000000007032",
+      "media_asset_id": "62000000-0000-4000-8000-000000007032",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "low",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 16,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "skater-jump"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "single-leg knee bend: the physiotherapist checks the knee cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "خطوة المتزلج دون قفز",
+          "summary": "خطوة جانبية واسعة مع ميل إلى الأمام ومدّ الساق الأخرى خلف الجسم، كحركة المتزلج دون قفز.",
+          "instruction_steps": [
+            "الوقوف والركبتان مرتخيتان والجذع مائل قليلاً إلى الأمام.",
+            "الخطو بقدم إلى الجانب وثني ركبتها مع مدّ الساق الأخرى قطرياً خلف الجسم ولمس الأرض بأصابعها.",
+            "الخطو إلى الجهة الأخرى بالطريقة نفسها والتناوب بإيقاع ثابت."
+          ],
+          "coaching_cues": [
+            "الركبة العاملة فوق القدم",
+            "الذراعان تتأرجحان مع الحركة للتوازن"
+          ],
+          "breathing_cue": "تنفّس منتظم مع إيقاع الخطوات.",
+          "common_mistakes": [
+            "انهيار الركبة إلى الداخل عند النزول.",
+            "الوقوف باستقامة فتقلّ الفائدة."
+          ],
+          "search_aliases": [
+            "سكيتر بدون قفز",
+            "خطوة التزلج"
+          ]
+        },
+        "en": {
+          "name": "Low-impact skater",
+          "summary": "A wide side step with a forward lean and the other leg reaching behind, like a skater but without the hop.",
+          "instruction_steps": [
+            "Stand with soft knees and the trunk tipped slightly forward.",
+            "Step out to one side, bend that knee and reach the other leg diagonally behind you with the toes touching down.",
+            "Step across to the other side the same way and keep alternating at a steady rhythm."
+          ],
+          "coaching_cues": [
+            "Keep the working knee over the foot",
+            "Let the arms swing across for balance"
+          ],
+          "breathing_cue": "Breathe in rhythm with the steps.",
+          "common_mistakes": [
+            "Letting the knee collapse inward as you lower.",
+            "Staying too upright, which takes the work away."
+          ],
+          "search_aliases": [
+            "skater step",
+            "low impact skaters"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "farmer-carry",
+      "media_key": "ex-7033",
+      "exercise_id": "60000000-0000-4000-8000-000000007033",
+      "release_id": "61000000-0000-4000-8000-000000007033",
+      "media_asset_id": "62000000-0000-4000-8000-000000007033",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "حمل القوارير مشياً",
+          "summary": "المشي بثقلين متساويين في اليدين، كقوارير ماء أو أكياس، لتقوية القبضة والجذع والوقفة.",
+          "instruction_steps": [
+            "ملء قارورتي ماء كبيرتين أو كيسين بوزن متساوٍ ورفعهما من الأرض بثني الركبتين وظهر مستقيم.",
+            "الوقوف باستقامة والكتفان إلى الخلف والذراعان ممدودتان بجانب الجسم.",
+            "المشي بخطوات قصيرة ثابتة ذهاباً وإياباً للمدة المطلوبة ثم إنزال الثقلين بثني الركبتين."
+          ],
+          "coaching_cues": [
+            "الرأس فوق الكتفين والنظر إلى الأمام",
+            "الجذع لا يميل إلى أي جهة"
+          ],
+          "breathing_cue": "تنفّس منتظم وهادئ دون حبس النفس.",
+          "common_mistakes": [
+            "رفع الثقل من الأرض بظهر مقوّس.",
+            "انحناء الكتفين إلى الأمام أثناء المشي."
+          ],
+          "search_aliases": [
+            "فارمر ووك",
+            "مشي المزارع"
+          ]
+        },
+        "en": {
+          "name": "Farmer carry",
+          "summary": "Walking with an equal load in each hand, such as water bottles or bags, to build grip, trunk and posture.",
+          "instruction_steps": [
+            "Fill two large water bottles or bags to the same weight and lift them from the floor with bent knees and a straight back.",
+            "Stand tall with the shoulders back and the arms long at your sides.",
+            "Walk with short, steady steps back and forth for the set time, then bend the knees to set the loads down."
+          ],
+          "coaching_cues": [
+            "Keep the head over the shoulders and the eyes forward",
+            "Do not lean to either side"
+          ],
+          "breathing_cue": "Breathe steadily and calmly without holding your breath.",
+          "common_mistakes": [
+            "Lifting the load off the floor with a rounded back.",
+            "Letting the shoulders round forward as you walk."
+          ],
+          "search_aliases": [
+            "farmer's walk",
+            "loaded carry"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "squat-to-overhead-reach",
+      "media_key": "ex-7034",
+      "exercise_id": "60000000-0000-4000-8000-000000007034",
+      "release_id": "61000000-0000-4000-8000-000000007034",
+      "media_asset_id": "62000000-0000-4000-8000-000000007034",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "bodyweight-squat"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load in the squat"
+      },
+      "translations": {
+        "ar": {
+          "name": "قرفصاء مع مدّ الذراعين للأعلى",
+          "summary": "نزول إلى القرفصاء ثم صعود مع مدّ الذراعين فوق الرأس، حركة شاملة سهلة ترفع النبض.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين والذراعان أمام الصدر.",
+            "النزول إلى القرفصاء بدفع الوركين إلى الخلف حتى عمق مريح.",
+            "الصعود بقوة مع مدّ الذراعين فوق الرأس والارتفاع على أطراف الأصابع لحظة ثم العودة."
+          ],
+          "coaching_cues": [
+            "الكعبان على الأرض أثناء النزول",
+            "الأضلاع منخفضة عند مدّ الذراعين"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود والمدّ.",
+          "common_mistakes": [
+            "دخول الركبتين إلى الداخل.",
+            "تقويس الظهر عند رفع الذراعين."
+          ],
+          "search_aliases": [
+            "سكوات ريتش",
+            "سكوات مع رفع اليدين"
+          ]
+        },
+        "en": {
+          "name": "Squat to overhead reach",
+          "summary": "A squat followed by a full overhead reach on the way up, an easy whole-body move that lifts the pulse.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart and the arms in front of the chest.",
+            "Squat by sending the hips back to a comfortable depth.",
+            "Drive up, reach both arms overhead, rise briefly onto the toes, then return."
+          ],
+          "coaching_cues": [
+            "Keep the heels down as you squat",
+            "Keep the ribs down as the arms reach up"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you rise and reach.",
+          "common_mistakes": [
+            "Letting the knees cave in.",
+            "Arching the back as the arms go up."
+          ],
+          "search_aliases": [
+            "squat reach",
+            "squat and reach"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "half-burpee",
+      "media_key": "ex-7035",
+      "exercise_id": "60000000-0000-4000-8000-000000007035",
+      "release_id": "61000000-0000-4000-8000-000000007035",
+      "media_asset_id": "62000000-0000-4000-8000-000000007035",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "low",
+      "noise": "moderate",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "burpee",
+          "sprawl"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load in the plank, knee load in the squat; the no-jump swap for burpee, sprawl and push-up burpee"
+      },
+      "translations": {
+        "ar": {
+          "name": "نصف بيربي",
+          "summary": "بيربي دون قفز ودون ضغط: نزول إلى البلانك بالخطو ثم العودة إلى الوقوف.",
+          "instruction_steps": [
+            "الوقوف ثم النزول إلى القرفصاء ووضع الكفّين على الأرض أمام القدمين.",
+            "إرجاع القدمين إلى البلانك واحدة تلو الأخرى.",
+            "إعادة القدمين نحو الكفّين خطوة خطوة ثم الوقوف باستقامة."
+          ],
+          "coaching_cues": [
+            "الكتفان فوق الكفّين في البلانك",
+            "الوقوف الكامل في كل تكرار"
+          ],
+          "breathing_cue": "زفير عند النزول إلى البلانك، وشهيق عند الوقوف.",
+          "common_mistakes": [
+            "هبوط الحوض في البلانك.",
+            "الوقوف بظهر مقوّس."
+          ],
+          "search_aliases": [
+            "بيربي بدون قفز",
+            "هاف بيربي"
+          ]
+        },
+        "en": {
+          "name": "Half burpee",
+          "summary": "A burpee with no jump and no push-up: step down to a plank and back up to standing.",
+          "instruction_steps": [
+            "Stand, then squat and place the hands on the floor in front of the feet.",
+            "Step the feet back into a plank one at a time.",
+            "Step the feet back toward the hands one at a time, then stand up tall."
+          ],
+          "coaching_cues": [
+            "Shoulders over the hands in the plank",
+            "Stand all the way up on every rep"
+          ],
+          "breathing_cue": "Breathe out as you step down to the plank and in as you stand.",
+          "common_mistakes": [
+            "Letting the hips sag in the plank.",
+            "Standing up with a rounded back."
+          ],
+          "search_aliases": [
+            "no-jump burpee",
+            "step-back burpee"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bear-crawl",
+      "media_key": "ex-7036",
+      "exercise_id": "60000000-0000-4000-8000-000000007036",
+      "release_id": "61000000-0000-4000-8000-000000007036",
+      "media_asset_id": "62000000-0000-4000-8000-000000007036",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank"
+        ],
+        "progression": [],
+        "similar": [
+          "inchworm"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load"
+      },
+      "translations": {
+        "ar": {
+          "name": "زحف الدب",
+          "summary": "زحف على اليدين والقدمين والركبتان قريبتان من الأرض، يعمل على الكتفين والجذع والساقين معاً.",
+          "instruction_steps": [
+            "البدء على اليدين والركبتين ثم رفع الركبتين قليلاً عن الأرض مع ظهر مستوٍ.",
+            "تقديم يد والقدم المقابلة لها خطوة قصيرة، ثم اليد والقدم الأخريين.",
+            "الزحف أربع خطوات إلى الأمام ثم أربعاً إلى الخلف والتكرار للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "الظهر مستوٍ والحوض منخفض",
+            "الخطوات قصيرة وهادئة"
+          ],
+          "breathing_cue": "تنفّس قصير ومنتظم مع الخطوات.",
+          "common_mistakes": [
+            "رفع الحوض عالياً.",
+            "تحريك اليد والقدم في الجهة نفسها معاً."
+          ],
+          "search_aliases": [
+            "بير كرول",
+            "مشي الدب"
+          ]
+        },
+        "en": {
+          "name": "Bear crawl",
+          "summary": "Crawling on hands and feet with the knees hovering low, working the shoulders, trunk and legs together.",
+          "instruction_steps": [
+            "Start on hands and knees, then lift the knees just off the floor with a flat back.",
+            "Move one hand and the opposite foot forward a short step, then the other pair.",
+            "Crawl four steps forward and four back, and repeat for the set time."
+          ],
+          "coaching_cues": [
+            "Keep the back flat and the hips low",
+            "Use short, quiet steps"
+          ],
+          "breathing_cue": "Keep breathing in short, even breaths with the steps.",
+          "common_mistakes": [
+            "Pushing the hips up high.",
+            "Moving the hand and foot on the same side together."
+          ],
+          "search_aliases": [
+            "bear walk",
+            "crawl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-thruster",
+      "media_key": "ex-7037",
+      "exercise_id": "60000000-0000-4000-8000-000000007037",
+      "release_id": "61000000-0000-4000-8000-000000007037",
+      "media_asset_id": "62000000-0000-4000-8000-000000007037",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dumbbell-goblet-squat"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "squat-to-overhead-reach"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee load in the squat, shoulder load overhead"
+      },
+      "translations": {
+        "ar": {
+          "name": "سكوات مع ضغط بالدمبل",
+          "summary": "قرفصاء بالدمبل تنتهي بدفع الدمبلين فوق الرأس في حركة واحدة متصلة.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين ودمبل في كل يد عند الكتفين.",
+            "النزول إلى القرفصاء بظهر مستقيم والمرفقان أمام الجسم.",
+            "الصعود بقوة واستخدام هذا الدفع لضغط الدمبلين فوق الرأس، ثم إنزالهما إلى الكتفين بتحكّم."
+          ],
+          "coaching_cues": [
+            "الضغط يبدأ من الساقين",
+            "الأضلاع منخفضة في الأعلى"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود والضغط.",
+          "common_mistakes": [
+            "الضغط بالذراعين قبل أن تستقيم الساقان.",
+            "تقويس أسفل الظهر عند رفع الدمبلين."
+          ],
+          "search_aliases": [
+            "ثرستر",
+            "سكوات برس"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell thruster",
+          "summary": "A dumbbell squat that flows straight into pressing both dumbbells overhead.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart and a dumbbell in each hand at the shoulders.",
+            "Squat down with a straight back and the elbows in front of the body.",
+            "Drive up and use that drive to press the dumbbells overhead, then lower them to the shoulders with control."
+          ],
+          "coaching_cues": [
+            "Let the press start from the legs",
+            "Keep the ribs down at the top"
+          ],
+          "breathing_cue": "Breathe in on the way down and out as you rise and press.",
+          "common_mistakes": [
+            "Pressing with the arms before the legs straighten.",
+            "Arching the lower back as the weights go up."
+          ],
+          "search_aliases": [
+            "squat to press",
+            "dumbbell squat press"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "skater-jump",
+      "media_key": "ex-7038",
+      "exercise_id": "60000000-0000-4000-8000-000000007038",
+      "release_id": "61000000-0000-4000-8000-000000007038",
+      "media_asset_id": "62000000-0000-4000-8000-000000007038",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "glutes",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "glute_medius",
+          "role": "secondary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 16,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "low-impact-skater"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "low-impact-skater"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is low-impact-skater"
+      },
+      "translations": {
+        "ar": {
+          "name": "قفزة المتزلج",
+          "summary": "قفزات جانبية من ساق إلى ساق مع هبوط ثابت، لرفع النبض وتقوية الأرداف.",
+          "instruction_steps": [
+            "الوقوف على ساق واحدة والركبة مرتخية والجذع مائل قليلاً إلى الأمام.",
+            "القفز إلى الجانب والهبوط بهدوء على الساق الأخرى مع مدّ الساق الحرة خلف الجسم.",
+            "القفز عائداً إلى الجهة الأولى والتناوب بإيقاع منتظم."
+          ],
+          "coaching_cues": [
+            "الهبوط على القدم كاملة لا على الأصابع وحدها",
+            "مسافة القفزة بقدر ما يبقى الهبوط ثابتاً"
+          ],
+          "breathing_cue": "زفير مع كل هبوط.",
+          "common_mistakes": [
+            "انهيار الركبة إلى الداخل عند الهبوط.",
+            "الهبوط بصوت عالٍ وركبة مقفلة."
+          ],
+          "search_aliases": [
+            "سكيترز",
+            "قفز المتزلج"
+          ]
+        },
+        "en": {
+          "name": "Skater jump",
+          "summary": "Side-to-side bounds from one leg to the other with a steady landing, for the pulse and the glutes.",
+          "instruction_steps": [
+            "Stand on one leg with a soft knee and the trunk tipped slightly forward.",
+            "Bound sideways and land softly on the other leg while the free leg reaches behind you.",
+            "Bound back to the first side and keep alternating at an even rhythm."
+          ],
+          "coaching_cues": [
+            "Land through the whole foot, not just the toes",
+            "Jump only as far as you can land steady"
+          ],
+          "breathing_cue": "Breathe out on each landing.",
+          "common_mistakes": [
+            "Letting the knee cave in on landing.",
+            "Landing loudly on a locked knee."
+          ],
+          "search_aliases": [
+            "skaters",
+            "speed skater"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "jump-rope-alternate-foot",
+      "media_key": "ex-7039",
+      "exercise_id": "60000000-0000-4000-8000-000000007039",
+      "release_id": "61000000-0000-4000-8000-000000007039",
+      "media_asset_id": "62000000-0000-4000-8000-000000007039",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "large",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "ankle",
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "jump_rope",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 40,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "jump-rope-basic-bounce"
+        ],
+        "progression": [],
+        "similar": [
+          "high-knees"
+        ],
+        "no_equipment_swap": [
+          "boxer-shuffle"
+        ],
+        "joint_friendly_swap": [
+          "boxer-shuffle"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is boxer-shuffle"
+      },
+      "translations": {
+        "ar": {
+          "name": "نط الحبل بالتناوب",
+          "summary": "نط الحبل بالتبديل بين القدمين كأنه جري في المكان، بعد إتقان النط الأساسي.",
+          "instruction_steps": [
+            "مسك المقبضين والحبل خلف الكعبين والمرفقان قريبان من الجسم.",
+            "تدوير الحبل بالرسغين والقفز فوقه بقدم ثم بالأخرى بالتناوب.",
+            "الهبوط بخفة على مقدّمة القدم والحفاظ على إيقاع ثابت للمدة المطلوبة."
+          ],
+          "coaching_cues": [
+            "القفزة منخفضة بقدر مرور الحبل",
+            "الدوران من الرسغين لا من الكتفين"
+          ],
+          "breathing_cue": "تنفّس منتظم مع إيقاع الحبل.",
+          "common_mistakes": [
+            "رفع الركبتين عالياً بلا حاجة.",
+            "النط حافياً على أرض صلبة جداً."
+          ],
+          "search_aliases": [
+            "نط الحبل جري",
+            "حبل بالتناوب"
+          ]
+        },
+        "en": {
+          "name": "Jump rope alternate foot",
+          "summary": "Jumping rope with alternating feet, like jogging on the spot, once the basic bounce is easy.",
+          "instruction_steps": [
+            "Hold the handles with the rope behind the heels and the elbows close to the body.",
+            "Turn the rope with the wrists and skip over it with one foot, then the other, alternating.",
+            "Land lightly on the balls of the feet and keep a steady rhythm for the set time."
+          ],
+          "coaching_cues": [
+            "Jump only high enough to clear the rope",
+            "Turn from the wrists, not the shoulders"
+          ],
+          "breathing_cue": "Breathe in rhythm with the rope.",
+          "common_mistakes": [
+            "Lifting the knees higher than needed.",
+            "Jumping barefoot on a very hard floor."
+          ],
+          "search_aliases": [
+            "alternate foot skip",
+            "jogging step skipping"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sprawl",
+      "media_key": "ex-7040",
+      "exercise_id": "60000000-0000-4000-8000-000000007040",
+      "release_id": "61000000-0000-4000-8000-000000007040",
+      "media_asset_id": "62000000-0000-4000-8000-000000007040",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "half-burpee"
+        ],
+        "progression": [
+          "burpee"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "half-burpee"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is half-burpee"
+      },
+      "translations": {
+        "ar": {
+          "name": "الانبطاح السريع",
+          "summary": "نزول سريع إلى البلانك بقفز القدمين إلى الخلف ثم العودة إلى الوقوف، دون ضغط ودون قفزة للأعلى.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الكتفين ثم النزول ووضع الكفّين على الأرض.",
+            "قفز القدمين معاً إلى الخلف والهبوط في البلانك والحوض منخفض قليلاً.",
+            "قفز القدمين نحو الكفّين والوقوف بسرعة."
+          ],
+          "coaching_cues": [
+            "الكفّان على الأرض قبل القفز إلى الخلف",
+            "الهبوط بهدوء على مقدّمة القدمين"
+          ],
+          "breathing_cue": "زفير عند الهبوط في البلانك، وشهيق عند الوقوف.",
+          "common_mistakes": [
+            "ارتطام الحوض بالأرض.",
+            "القفز إلى الخلف قبل أن تثبت الكفّان."
+          ],
+          "search_aliases": [
+            "سبرول",
+            "بيربي بدون ضغط"
+          ]
+        },
+        "en": {
+          "name": "Sprawl",
+          "summary": "A quick drop to a plank by hopping the feet back, then back up to standing with no push-up and no jump at the top.",
+          "instruction_steps": [
+            "Stand with the feet shoulder-width apart, then drop and place the hands on the floor.",
+            "Hop both feet back and land in a plank with the hips a little low.",
+            "Hop the feet back toward the hands and stand up quickly."
+          ],
+          "coaching_cues": [
+            "Hands down before the feet hop back",
+            "Land softly on the balls of the feet"
+          ],
+          "breathing_cue": "Breathe out as you land in the plank and in as you stand.",
+          "common_mistakes": [
+            "Letting the hips crash to the floor.",
+            "Jumping back before the hands are set."
+          ],
+          "search_aliases": [
+            "sprawls",
+            "burpee sprawl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "burpee",
+      "media_key": "ex-7041",
+      "exercise_id": "60000000-0000-4000-8000-000000007041",
+      "release_id": "61000000-0000-4000-8000-000000007041",
+      "media_asset_id": "62000000-0000-4000-8000-000000007041",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "knee",
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "half-burpee",
+          "sprawl"
+        ],
+        "progression": [
+          "push-up-burpee"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "half-burpee"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is half-burpee"
+      },
+      "translations": {
+        "ar": {
+          "name": "بيربي",
+          "summary": "تمرين شامل ينزل إلى البلانك ويعود ثم يقفز للأعلى، من أقوى تمارين رفع النبض.",
+          "instruction_steps": [
+            "النزول إلى القرفصاء ووضع الكفّين على الأرض أمام القدمين.",
+            "قفز القدمين إلى البلانك ثم إعادتهما نحو الكفّين.",
+            "الوقوف والقفز للأعلى مع مدّ الذراعين فوق الرأس والهبوط بركبتين مرتخيتين."
+          ],
+          "coaching_cues": [
+            "الجودة قبل السرعة",
+            "هبوط هادئ في كل قفزة"
+          ],
+          "breathing_cue": "زفير عند القفز إلى الخلف وعند القفزة للأعلى.",
+          "common_mistakes": [
+            "هبوط الحوض في البلانك.",
+            "الهبوط من القفزة بركبتين مقفلتين."
+          ],
+          "search_aliases": [
+            "بيربيز",
+            "بربي"
+          ]
+        },
+        "en": {
+          "name": "Burpee",
+          "summary": "A whole-body move that drops to a plank, comes back and jumps up, one of the strongest pulse raisers.",
+          "instruction_steps": [
+            "Squat down and place the hands on the floor in front of the feet.",
+            "Hop the feet back to a plank, then hop them back toward the hands.",
+            "Stand and jump up with the arms overhead, landing on soft knees."
+          ],
+          "coaching_cues": [
+            "Quality before speed",
+            "Make every landing quiet"
+          ],
+          "breathing_cue": "Breathe out as you hop back and as you jump up.",
+          "common_mistakes": [
+            "Letting the hips sag in the plank.",
+            "Landing from the jump on locked knees."
+          ],
+          "search_aliases": [
+            "burpees",
+            "squat thrust jump"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "push-up-burpee",
+      "media_key": "ex-7042",
+      "exercise_id": "60000000-0000-4000-8000-000000007042",
+      "release_id": "61000000-0000-4000-8000-000000007042",
+      "media_asset_id": "62000000-0000-4000-8000-000000007042",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder",
+        "knee",
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "burpee"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "half-burpee"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is half-burpee"
+      },
+      "translations": {
+        "ar": {
+          "name": "بيربي مع ضغط",
+          "summary": "البيربي الكامل مع تمرين ضغط في وضع البلانك قبل الوقوف والقفز.",
+          "instruction_steps": [
+            "النزول ووضع الكفّين على الأرض ثم قفز القدمين إلى البلانك.",
+            "أداء تمرين ضغط واحد بجسم مستقيم من الكتفين إلى الكعبين.",
+            "قفز القدمين نحو الكفّين ثم الوقوف والقفز للأعلى والهبوط بهدوء."
+          ],
+          "coaching_cues": [
+            "الضغط على الركبتين مقبول عند التعب",
+            "الحفاظ على الشكل حتى آخر تكرار"
+          ],
+          "breathing_cue": "زفير مع دفع الضغط ومع القفزة.",
+          "common_mistakes": [
+            "لمس الأرض بالبطن بدل إنزال الصدر.",
+            "التسرّع حتى يضيع شكل الضغط."
+          ],
+          "search_aliases": [
+            "بيربي كامل",
+            "بيربي بوش أب"
+          ]
+        },
+        "en": {
+          "name": "Burpee with push-up",
+          "summary": "The full burpee, adding a push-up in the plank before standing and jumping.",
+          "instruction_steps": [
+            "Drop, place the hands on the floor and hop the feet back to a plank.",
+            "Do one push-up with the body straight from shoulders to heels.",
+            "Hop the feet in toward the hands, stand, jump up and land softly."
+          ],
+          "coaching_cues": [
+            "Dropping to the knees for the push-up is fine when tired",
+            "Keep good form to the last rep"
+          ],
+          "breathing_cue": "Breathe out on the push and on the jump.",
+          "common_mistakes": [
+            "Flopping the belly to the floor instead of lowering the chest.",
+            "Rushing until the push-up loses its shape."
+          ],
+          "search_aliases": [
+            "full burpee",
+            "burpee push-up"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "star-jump",
+      "media_key": "ex-7043",
+      "exercise_id": "60000000-0000-4000-8000-000000007043",
+      "release_id": "61000000-0000-4000-8000-000000007043",
+      "media_asset_id": "62000000-0000-4000-8000-000000007043",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "jumping-jack"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "step-jack"
+        ]
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is step-jack"
+      },
+      "translations": {
+        "ar": {
+          "name": "قفزة النجمة",
+          "summary": "قفزة قوية من نصف قرفصاء يفتح فيها الجسم ذراعيه وساقيه كالنجمة في الهواء.",
+          "instruction_steps": [
+            "النزول إلى نصف قرفصاء والذراعان متقاطعتان أمام الجسم.",
+            "القفز بقوة للأعلى مع فتح الذراعين والساقين على شكل نجمة.",
+            "ضمّ الساقين قبل الهبوط والهبوط بهدوء في نصف القرفصاء استعداداً للتكرار التالي."
+          ],
+          "coaching_cues": [
+            "الهبوط بقدمين متلاصقتين وركبتين مرتخيتين",
+            "استراحة قصيرة بين القفزات أفضل من هبوط سيئ"
+          ],
+          "breathing_cue": "زفير مع القفزة، وشهيق عند الهبوط.",
+          "common_mistakes": [
+            "الهبوط والساقان ما زالتا مفتوحتين.",
+            "النزول عميقاً جداً قبل كل قفزة."
+          ],
+          "search_aliases": [
+            "ستار جمب",
+            "قفزة الإكس"
+          ]
+        },
+        "en": {
+          "name": "Star jump",
+          "summary": "A powerful jump from a half squat that spreads the arms and legs into a star in the air.",
+          "instruction_steps": [
+            "Sink into a half squat with the arms crossed in front of you.",
+            "Jump up hard and spread the arms and legs into a star.",
+            "Bring the legs together before landing and land softly in the half squat, ready for the next rep."
+          ],
+          "coaching_cues": [
+            "Land with the feet together and the knees soft",
+            "A short pause between jumps beats a bad landing"
+          ],
+          "breathing_cue": "Breathe out as you jump and in as you land.",
+          "common_mistakes": [
+            "Landing with the legs still apart.",
+            "Sinking too deep before each jump."
+          ],
+          "search_aliases": [
+            "star jumps",
+            "X jump"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tuck-jump",
+      "media_key": "ex-7044",
+      "exercise_id": "60000000-0000-4000-8000-000000007044",
+      "release_id": "61000000-0000-4000-8000-000000007044",
+      "media_asset_id": "62000000-0000-4000-8000-000000007044",
+      "area": "full_body",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "high",
+      "noise": "loud",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee",
+        "ankle"
+      ],
+      "muscles": [
+        {
+          "code": "full_body",
+          "role": "primary"
+        },
+        {
+          "code": "quadriceps",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "calves",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": [
+          "standing-knee-to-elbow"
+        ]
+      },
+      "pending_relations": [
+        {
+          "kind": "regression",
+          "slug": "jump-squat",
+          "row": "CNT4f"
+        }
+      ],
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "high impact: the no-jump swap is standing-knee-to-elbow"
+      },
+      "translations": {
+        "ar": {
+          "name": "قفزة ضمّ الركبتين",
+          "summary": "قفزة عالية تُسحب فيها الركبتان نحو الصدر في الهواء، وتحتاج إلى ساقين قويتين وهبوط متقن.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والذراعان أمام الصدر.",
+            "القفز للأعلى بقوة وسحب الركبتين نحو الصدر في الهواء.",
+            "إنزال القدمين قبل الهبوط والهبوط بهدوء بركبتين مثنيتين ثم الثبات قبل القفزة التالية."
+          ],
+          "coaching_cues": [
+            "الركبتان تصعدان إلى الكفّين لا العكس",
+            "تكرارات قليلة بجودة عالية"
+          ],
+          "breathing_cue": "زفير مع القفزة، وشهيق أثناء الثبات.",
+          "common_mistakes": [
+            "ثني الجذع نحو الركبتين بدل رفعهما.",
+            "القفز المتواصل دون ثبات بين القفزات."
+          ],
+          "search_aliases": [
+            "تك جمب",
+            "قفزة الركبتين"
+          ]
+        },
+        "en": {
+          "name": "Tuck jump",
+          "summary": "A high jump that pulls the knees toward the chest in the air; it needs strong legs and a well-practised landing.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the arms in front of the chest.",
+            "Jump up hard and pull the knees toward the chest in the air.",
+            "Drop the feet before landing, land softly with bent knees and settle before the next jump."
+          ],
+          "coaching_cues": [
+            "Bring the knees up to the hands, not the hands down",
+            "Few reps, done well"
+          ],
+          "breathing_cue": "Breathe out as you jump and in while you settle.",
+          "common_mistakes": [
+            "Folding the trunk down instead of lifting the knees.",
+            "Jumping non-stop with no reset between jumps."
+          ],
+          "search_aliases": [
+            "tuck jumps",
+            "knee tuck jump"
+          ]
+        }
+      }
+    }
+  ]
+}

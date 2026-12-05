@@ -1,0 +1,19 @@
+{
+  "rule": 4,
+  "expect": "is harder",
+  "why": "a beginner entry whose regression is the advanced pull-up",
+  "patch": [
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        0,
+        "relations",
+        "regression"
+      ],
+      "value": [
+        "pull-up"
+      ]
+    }
+  ]
+}

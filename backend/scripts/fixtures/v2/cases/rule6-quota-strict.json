@@ -1,0 +1,7 @@
+{
+  "rule": 6,
+  "strict": true,
+  "expect": "the plan says",
+  "why": "the base chest shard holds 2 entries against the planned 44; a quota warning fails only under --strict",
+  "patch": []
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WID1: the home-screen widgets' colours, AZM's RP1b tokens (lib/app/theme/azm_palette.dart,
+     AzmReferencePalette). Text pairs keep WCAG AA on the white card (D-050): secondary text is
+     textSecondary #6E6E6E (5.1:1), never textTertiary #8A8A8A (3.4:1). The flame is a graphic only. -->
+<resources>
+    <color name="wid1_card">#FFFFFFFF</color>
+    <color name="wid1_primary">#FF1D49F5</color>
+    <color name="wid1_primary_tint">#FFC6D6FF</color>
+    <color name="wid1_chip_fill">#FFE9E8ED</color>
+    <color name="wid1_text_primary">#FF000000</color>
+    <color name="wid1_text_secondary">#FF6E6E6E</color>
+    <color name="wid1_flame">#FFEC5B5F</color>
+    <color name="wid1_on_primary">#FFFFFFFF</color>
+</resources>

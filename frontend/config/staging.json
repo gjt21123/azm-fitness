@@ -1,0 +1,6 @@
+{
+  "AZM_CONFIG_STATUS": "TODO(owner): placeholder until the staging Supabase project exists (docs/runbooks/ENVIRONMENTS.md). Replace both values below and delete this line.",
+  "AZM_BACKEND": "supabase",
+  "AZM_SUPABASE_URL": "https://<project-ref>.supabase.co",
+  "AZM_SUPABASE_PUBLISHABLE_KEY": "<your-publishable-key>"
+}

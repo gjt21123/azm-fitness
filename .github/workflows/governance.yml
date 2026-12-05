@@ -1,0 +1,50 @@
+name: Governance
+
+on:
+  pull_request:
+    paths:
+      - 'AGENTS.md'
+      - 'README.md'
+      - 'docs/delivery/**'
+      - 'docs/handoffs/**'
+      - 'docs/runbooks/**'
+      - '.github/workflows/governance.yml'
+  push:
+    branches:
+      - main
+    paths:
+      - 'AGENTS.md'
+      - 'README.md'
+      - 'docs/delivery/**'
+      - 'docs/handoffs/**'
+      - 'docs/runbooks/**'
+      - '.github/workflows/governance.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify-governance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The whitespace check compares against the push's previous tip or the PR base, which a
+          # depth-1 clone does not contain (first hosted run, 2026-10-21: `HEAD^` unknown).
+          fetch-depth: 0
+      - name: Check changed files for whitespace errors
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          base="${PR_BASE:-$PUSH_BEFORE}"
+          if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${base}^{commit}" 2>/dev/null; then
+            base="$(git rev-parse HEAD^)"
+          fi
+          echo "Checking ${base}..HEAD"
+          git diff --check "$base" HEAD
+      - name: Install ripgrep (verify-governance.ps1 searches with rg)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ripgrep
+      - name: Verify governance policy and local Markdown links
+        shell: pwsh
+        run: ./docs/delivery/verify-governance.ps1

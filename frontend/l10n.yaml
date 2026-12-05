@@ -1,0 +1,10 @@
+arb-dir: lib/app/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppL10n
+nullable-getter: false
+# Arabic is the primary product locale; English is the template because ARB
+# tooling expects the template to carry the metadata.
+preferred-supported-locales:
+  - ar
+  - en

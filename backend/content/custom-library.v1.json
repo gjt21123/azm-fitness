@@ -1,0 +1,224 @@
+{
+  "content_version": "1.0.0",
+  "frozen_on": "2026-10-29",
+  "decision": "D-052 (RFC-0008, accepted with the recommended answers Q-1..Q-15)",
+  "exercise_catalog": "1.1.0",
+  "status": "unapproved",
+  "change_note": "CW1a: the first custom-workout library over exercise content 1.1.0 (RFC-0008 §B.4/§B.5): 29 of the 30 exercises, kettlebell-swing excluded (Q-4); jumping-jack and high-knees as warm-ups, the rest training; default targets from the reference rows (x10 reps, 00:20 holds, 00:30 cardio); six beginner equipment-free entries recommended. AI-drafted; unapproved until the coach signs (CNT1 status).",
+  "notes": [
+    "An exercise is listed only when it has a published release (catalog.mjs check validates the slug against exercise-catalog.v1.json; the import re-checks the database).",
+    "Removing an entry unlists it on import (unlisted_at = now(), rank cleared); rows are never deleted.",
+    "Area is derived by the client from the exercise primary muscles (data-access 1.6.0); it is not stored here."
+  ],
+  "excluded": [
+    {
+      "exercise": "kettlebell-swing",
+      "reason": "RFC-0008 §B.5 / Q-4: advanced, ballistic and loaded; no AZM programme teaches it before a user could pick it alone"
+    }
+  ],
+  "entries": [
+    {
+      "exercise": "bodyweight-squat",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": 1
+    },
+    {
+      "exercise": "push-up",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "glute-bridge",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": 2
+    },
+    {
+      "exercise": "plank",
+      "library_kind": "training",
+      "default_target_kind": "duration",
+      "default_target": 20,
+      "recommended_rank": 3
+    },
+    {
+      "exercise": "forward-lunge",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "reverse-lunge",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "wall-sit",
+      "library_kind": "training",
+      "default_target_kind": "duration",
+      "default_target": 20,
+      "recommended_rank": 6
+    },
+    {
+      "exercise": "incline-push-up",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": 4
+    },
+    {
+      "exercise": "knee-push-up",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "mountain-climber",
+      "library_kind": "training",
+      "default_target_kind": "duration",
+      "default_target": 20,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "jumping-jack",
+      "library_kind": "warmup",
+      "default_target_kind": "duration",
+      "default_target": 30,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "high-knees",
+      "library_kind": "warmup",
+      "default_target_kind": "duration",
+      "default_target": 30,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "bird-dog",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "dead-bug",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": 5
+    },
+    {
+      "exercise": "side-plank",
+      "library_kind": "training",
+      "default_target_kind": "duration",
+      "default_target": 20,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "superman-hold",
+      "library_kind": "training",
+      "default_target_kind": "duration",
+      "default_target": 20,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "calf-raise",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 15,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "step-up",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "hip-thrust",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "dumbbell-romanian-deadlift",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "dumbbell-goblet-squat",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "dumbbell-shoulder-press",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "dumbbell-bent-over-row",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "dumbbell-biceps-curl",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "dumbbell-triceps-kickback",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "resistance-band-row",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "resistance-band-lateral-raise",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 10,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "pull-up",
+      "library_kind": "training",
+      "default_target_kind": "reps",
+      "default_target": 5,
+      "recommended_rank": null
+    },
+    {
+      "exercise": "jump-rope-basic-bounce",
+      "library_kind": "training",
+      "default_target_kind": "duration",
+      "default_target": 30,
+      "recommended_rank": null
+    }
+  ]
+}

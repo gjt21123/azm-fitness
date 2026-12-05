@@ -1,0 +1,39 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.jks
+*.keystore
+key.properties
+
+# Editors and operating systems
+.idea/
+.vscode/*.log
+.DS_Store
+Thumbs.db
+
+# Flutter / Dart
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/build/
+frontend/coverage/
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+.fvm/flutter_sdk
+
+# Supabase / Node
+backend/node_modules/
+backend/coverage/
+backend/supabase/.branches/
+backend/supabase/.temp/
+backend/supabase/functions/**/.env
+
+# Logs and generated reports
+*.log
+reports/generated/

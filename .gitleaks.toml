@@ -1,0 +1,33 @@
+# gitleaks configuration (CI2, S19-F08, THREAT_MODEL TM-21).
+# Run by .github/workflows/secrets.yml. The default gitleaks rules apply. The allowlists below are
+# attached to the one default rule that reports these values (`generic-api-key`), each covers one
+# value that is public by design, needs both the file path and the value pattern to match, and says
+# why. A global `[[allowlists]]` with `paths` would skip the whole file for every rule; do not use one.
+# Never add a real-looking key here without proof that it is a fixture or a public value.
+
+title = "AZM gitleaks configuration"
+
+[extend]
+useDefault = true
+
+# The development project's Supabase *publishable* key (`sb_publishable_…`). It ships inside the app
+# binary, grants only the `anon` role and is documented as non-secret in frontend/config/README.md.
+# `sb_secret_…`, `service_role` JWTs and every other value in these files are still reported.
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Supabase publishable key in frontend build-time config (public by design)"
+condition = "AND"
+paths = ['''^frontend/config/[a-z]+\.json$''']
+regexTarget = "secret"
+regexes = ['''^sb_publishable_[A-Za-z0-9_-]+$''']
+
+# The Figma file key of the design file the audit describes. It is a document identifier that already
+# appears in every Figma link in docs/design; access is governed by Figma sharing, not by the key.
+[[rules.allowlists]]
+description = "Figma file key line in the design audit (identifier, not a credential)"
+condition = "AND"
+paths = ['''^docs/design/FIGMA_AUDIT\.md$''']
+regexTarget = "match"
+regexes = ['''^key: `[A-Za-z0-9]{16,32}`$''']

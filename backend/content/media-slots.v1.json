@@ -1,0 +1,17 @@
+{
+  "content_version": "1.0.0",
+  "frozen_on": "2026-11-05",
+  "decision": "D-061 (RFC-0011 §C.1, §C.3; RFC-0009 §F, Q-12)",
+  "change_note": "MED1: the media manifest with an empty payload. No file is bound until a coach-signed ART4 batch is uploaded (RFC-0011 §D.4, §H).",
+  "rules": {
+    "binding": "Media bind outside releases: importing this file creates, updates, skips or unbinds slots and never creates an exercise, workout or programme release. A slot absent from the file is unbound; its asset row stays for audit.",
+    "rights": "Every asset is azm_proprietary with a rights_reference to AZM's own rights record (S11-D06); approved_at is the coach's sign-off time.",
+    "slots": "Exercise media, imported by private.import_media_slots(manifest, {slots}) (migration 20261029200006). Entry: {exercise (slug), model_variant (neutral|male|female), media_role (primary_image|primary_video|thumbnail|poster), approved_at (ISO timestamp), asset: {object_path 'exercises/<media_key>/<variant>/<role>-vNN.<ext>', media_kind (image|video), mime_type, rights_reference, byte_size?, width_px?, height_px?, duration_seconds?, checksum_sha256?}}. A variant with a primary_video has a poster.",
+    "content": "Workout, programme and section stills, imported by private.import_content_media_slots(manifest, {content}) (migration 20261105120001). Entry: exactly one of {workout (slug)}, {program (slug)}, {section (key)}, plus model_variant, media_role (hero|card_figure|row_image|banner), approved_at and asset: {object_path 'content/<workout|program|section>/<slug or key>/<variant>/<role>-vNN.webp' (a programme may use its listing's family_key), media_kind 'image', mime_type 'image/webp', rights_reference, byte_size?, width_px?, height_px?, checksum_sha256?}. The workout or programme has a published release; the section exists.",
+    "storage": "Files live in the exercise-media bucket at the object path, uploaded by the coordinator's script on a trusted machine with Cache-Control max-age=31536000, immutable; a new file is a new -vNN path (RFC-0011 §C.5)."
+  },
+  "payload": {
+    "slots": [],
+    "content": []
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WID1: today, white inside the light-blue ring (AzmDayChip today). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/wid1_card" />
+    <stroke android:width="2dp" android:color="@color/wid1_primary_tint" />
+</shape>

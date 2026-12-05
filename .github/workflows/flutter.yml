@@ -1,0 +1,116 @@
+name: Flutter
+
+# CI1: the Flutter gate in docs/delivery/GOVERNANCE.md ("CI gates"). Hermetic: no secrets, and the
+# app builds and tests on MockBackend because no --dart-define-from-file is passed
+# (frontend/config/README.md). Flutter is pinned to docs/runbooks/LOCAL_SETUP.md and TECH_BASELINE.md.
+#
+# Golden policy: the goldens in frontend/test/golden/ were generated on Windows and load the real
+# Tajawal/Inter/MaterialIcons fonts (test/support/golden_harness.dart). On ubuntu-latest 92 of 94
+# fail on glyph and icon edge anti-aliasing with identical layout, so test/golden/ runs on
+# windows-latest and every other test runs on ubuntu-latest. Together the two jobs run the whole
+# suite; nothing is skipped.
+on:
+  pull_request:
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/flutter.yml'
+  push:
+    branches:
+      - main
+      - 'codex/**'
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/flutter.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flutter-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: '3.47.2'
+
+jobs:
+  verify-flutter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      # The debug build plus the three-ABI release build ran out of disk on a stock runner (CI1, run 2).
+      # Remove preinstalled toolchains this job never uses; the Android SDK stays.
+      - name: Free runner disk space
+        working-directory: ${{ github.workspace }}
+        run: |
+          df -h /
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/node_modules /opt/ghc /usr/local/.ghcup \
+            /opt/hostedtoolcache/CodeQL /usr/share/swift /usr/local/share/boost /usr/local/share/powershell
+          df -h /
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+          cache-dependency-path: |
+            frontend/android/*.gradle.kts
+            frontend/android/app/*.gradle.kts
+            frontend/android/gradle/wrapper/gradle-wrapper.properties
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - name: Show toolchain versions
+        run: flutter --version
+      - name: Resolve packages
+        run: flutter pub get
+      - name: Check that generated localizations are committed and current
+        run: |
+          flutter gen-l10n
+          git diff --exit-code
+          test -z "$(git status --porcelain --untracked-files=all -- lib/app/l10n)"
+      - name: Check formatting
+        run: dart format --set-exit-if-changed lib test integration_test
+      - name: Analyze
+        run: flutter analyze
+      - name: Run unit and widget tests (goldens run in verify-goldens)
+        run: flutter test $(find test -name '*_test.dart' -not -path 'test/golden/*' | sort)
+      - name: Build the Android debug APK
+        run: flutter build apk --debug
+      - name: Build the Android release APKs
+        run: flutter build apk --release --split-per-abi
+        env:
+          # Verification APKs only, never distributed (S21P-D01; docs/runbooks/RELEASE_ANDROID.md §8).
+          # Distributable builds come from release.yml with the upload key.
+          AZM_ALLOW_DEBUG_SIGNED_RELEASE: 'true'
+
+  verify-goldens:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - name: Show toolchain versions
+        run: flutter --version
+      - name: Resolve packages
+        run: flutter pub get
+      - name: Run golden tests
+        run: flutter test test/golden
+      - name: Upload golden failures
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-failures-${{ runner.os }}
+          path: frontend/test/golden/failures/
+          if-no-files-found: ignore

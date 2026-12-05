@@ -1,0 +1,189 @@
+{
+  "format": 2,
+  "shard": "chest",
+  "row": "CNT4b",
+  "id_block": {
+    "from": 2001,
+    "to": 2999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "Validator fixture (CNT4a): a valid base that each case under ../cases patches to break exactly one §D.2 rule. Not content.",
+  "notes": [
+    "Fixture only; never imported."
+  ],
+  "entries": [
+    {
+      "slug": "fixture-wall-press",
+      "media_key": "ex-2001",
+      "exercise_id": "60000000-0000-4000-8000-000000002001",
+      "release_id": "61000000-0000-4000-8000-000000002001",
+      "media_asset_id": "62000000-0000-4000-8000-000000002001",
+      "area": "chest",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "chest",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "incline-push-up"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط تجريبي على الحائط",
+          "summary": "مدخل اختبار للأداة فقط.",
+          "instruction_steps": [
+            "الوقوف أمام الحائط.",
+            "ثني المرفقين.",
+            "الدفع للعودة."
+          ],
+          "coaching_cues": [
+            "الجسم مستقيم",
+            "الحركة بطيئة"
+          ],
+          "breathing_cue": "زفير مع الدفع.",
+          "common_mistakes": [
+            "هبوط الحوض.",
+            "فتح المرفقين."
+          ],
+          "search_aliases": []
+        },
+        "en": {
+          "name": "Fixture wall press",
+          "summary": "A validator test entry only.",
+          "instruction_steps": [
+            "Stand facing the wall.",
+            "Bend the elbows.",
+            "Press back."
+          ],
+          "coaching_cues": [
+            "Body straight",
+            "Move slowly"
+          ],
+          "breathing_cue": "Breathe out as you press.",
+          "common_mistakes": [
+            "Sagging hips.",
+            "Flared elbows."
+          ],
+          "search_aliases": []
+        }
+      }
+    },
+    {
+      "slug": "fixture-chest-opener",
+      "media_key": "ex-2002",
+      "exercise_id": "60000000-0000-4000-8000-000000002002",
+      "release_id": "61000000-0000-4000-8000-000000002002",
+      "media_asset_id": "62000000-0000-4000-8000-000000002002",
+      "area": "chest",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "chest",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 2,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "fixture-wall-press"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "فتح الصدر التجريبي",
+          "summary": "مدخل اختبار للأداة فقط.",
+          "instruction_steps": [
+            "الوقوف بجانب الباب.",
+            "وضع الساعد على الإطار.",
+            "الثبات بهدوء."
+          ],
+          "coaching_cues": [
+            "الكتف منخفضة",
+            "التنفس هادئ"
+          ],
+          "breathing_cue": "تنفّس بهدوء.",
+          "common_mistakes": [
+            "رفع الكتف.",
+            "الميل بقوة."
+          ],
+          "search_aliases": []
+        },
+        "en": {
+          "name": "Fixture chest opener",
+          "summary": "A validator test entry only.",
+          "instruction_steps": [
+            "Stand by a door.",
+            "Rest the forearm on the frame.",
+            "Hold gently."
+          ],
+          "coaching_cues": [
+            "Shoulder down",
+            "Breathe calmly"
+          ],
+          "breathing_cue": "Breathe calmly.",
+          "common_mistakes": [
+            "Shrugging.",
+            "Leaning hard."
+          ],
+          "search_aliases": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "rule": "schedule",
+  "expect": "week 2 has 5 days, expected sessions_per_week = 7",
+  "why": "a week_grid programme (pelvic-floor-14) ending on a short week (7/5): the import refuses it, only day lists may (DR13)",
+  "patch": [
+    {
+      "file": "cnt5c.v2.json",
+      "path": [
+        "programs",
+        0,
+        "days"
+      ],
+      "value": [
+        {
+          "id": "82000000-0000-4000-8000-0005c0000901",
+          "week": 1,
+          "day": 1,
+          "workout": "pelvic-floor-14-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000902",
+          "week": 1,
+          "day": 2,
+          "workout": "pelvic-floor-14-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000903",
+          "week": 1,
+          "day": 3,
+          "workout": "pelvic-floor-14-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000904",
+          "week": 1,
+          "day": 4,
+          "workout": "pelvic-floor-14-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000905",
+          "week": 1,
+          "day": 5,
+          "workout": "pelvic-floor-14-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000906",
+          "week": 1,
+          "day": 6,
+          "workout": "pelvic-floor-14-w1-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000907",
+          "week": 1,
+          "day": 7,
+          "workout": "pelvic-floor-14-w1-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000908",
+          "week": 2,
+          "day": 1,
+          "workout": "pelvic-floor-14-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000909",
+          "week": 2,
+          "day": 2,
+          "workout": "pelvic-floor-14-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000910",
+          "week": 2,
+          "day": 3,
+          "workout": "pelvic-floor-14-w2-a"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000911",
+          "week": 2,
+          "day": 4,
+          "workout": "pelvic-floor-14-w2-b"
+        },
+        {
+          "id": "82000000-0000-4000-8000-0005c0000912",
+          "week": 2,
+          "day": 5,
+          "workout": "pelvic-floor-14-w2-a"
+        }
+      ]
+    }
+  ]
+}

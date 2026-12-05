@@ -1,0 +1,36 @@
+{
+  "rule": 4,
+  "expect": "progression cycle",
+  "why": "two entries of one level that progress to each other",
+  "patch": [
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        1,
+        "relations"
+      ],
+      "value": {
+        "regression": [],
+        "progression": [
+          "fixture-wall-press"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      }
+    },
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        0,
+        "relations",
+        "progression"
+      ],
+      "value": [
+        "fixture-chest-opener"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "format": 2,
+  "shard": "leg",
+  "row": "CNT4f",
+  "id_block": {
+    "from": 6001,
+    "to": 6999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "Validator fixture (CNT4a): a valid base that each case under ../cases patches to break exactly one §D.2 rule. Not content.",
+  "notes": [
+    "Fixture only; never imported."
+  ],
+  "entries": [
+    {
+      "slug": "fixture-split-hold",
+      "media_key": "ex-6001",
+      "exercise_id": "60000000-0000-4000-8000-000000006001",
+      "release_id": "61000000-0000-4000-8000-000000006001",
+      "media_asset_id": "62000000-0000-4000-8000-000000006001",
+      "area": "leg",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "quadriceps",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-lunge"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "fixture"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثبات الطعنة التجريبي",
+          "summary": "مدخل اختبار للأداة فقط.",
+          "instruction_steps": [
+            "الوقوف بقدمين متباعدتين.",
+            "النزول إلى الطعنة.",
+            "الثبات ثم التبديل؛ المدة المطلوبة لكل ساق."
+          ],
+          "coaching_cues": [
+            "الصدر مرفوع",
+            "الركبة فوق القدم"
+          ],
+          "breathing_cue": "تنفّس بانتظام.",
+          "common_mistakes": [
+            "ميل الجذع.",
+            "انهيار الركبة."
+          ],
+          "search_aliases": []
+        },
+        "en": {
+          "name": "Fixture split hold",
+          "summary": "A validator test entry only.",
+          "instruction_steps": [
+            "Stand in a split stance.",
+            "Lower into the lunge.",
+            "Hold, then switch; the time is per leg."
+          ],
+          "coaching_cues": [
+            "Chest up",
+            "Knee over the foot"
+          ],
+          "breathing_cue": "Breathe steadily.",
+          "common_mistakes": [
+            "Leaning the trunk.",
+            "Knee caving in."
+          ],
+          "search_aliases": []
+        }
+      }
+    }
+  ]
+}

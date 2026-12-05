@@ -1,0 +1,18 @@
+{
+  "rule": "E.3-2",
+  "expect": "which is not a listed stretch, mobility or warm-up workout",
+  "why": "a light day that runs a training workout",
+  "patch": [
+    {
+      "file": "dr12a.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "days",
+        3,
+        "workout"
+      ],
+      "value": "challenge-full-body-w1-a"
+    }
+  ]
+}

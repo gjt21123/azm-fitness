@@ -1,0 +1,371 @@
+{
+  "contract_version": "1.0.0",
+  "scope": "Contract-only synthetic vectors. p057 Muscle inclusion is owner-backed; absent decisions preserve legacy behavior, never assert unverified classification. Other explicit maps are synthetic, not approved catalog data.",
+  "rows": [
+    {
+      "id": "ordinary-a",
+      "goal": "muscle_gain",
+      "focus": "core",
+      "order": 10,
+      "tab_membership_version": 1,
+      "tab_memberships": {
+        "muscle_building": "exclude",
+        "weight_loss": "include",
+        "full_body": "exclude"
+      }
+    },
+    {
+      "id": "ordinary-b",
+      "goal": "general_fitness",
+      "focus": "core",
+      "order": 20,
+      "tab_membership_version": 1,
+      "tab_memberships": {
+        "muscle_building": "include",
+        "weight_loss": "exclude",
+        "full_body": "include"
+      }
+    },
+    {
+      "id": "personal-plan-beginner-full-body",
+      "goal": "general_fitness",
+      "focus": "full_body",
+      "level": "beginner",
+      "personal": true,
+      "order": 40,
+      "tab_membership_version": 1,
+      "tab_memberships": {
+        "muscle_building": "include"
+      }
+    },
+    {
+      "id": "ineligible-synthetic",
+      "goal": "muscle_gain",
+      "focus": "full_body",
+      "level": "intermediate",
+      "personal": true,
+      "order": 1,
+      "tab_membership_version": 1,
+      "tab_memberships": {
+        "muscle_building": "exclude",
+        "weight_loss": "exclude",
+        "full_body": "exclude"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "name": "p057-ar",
+      "tab": "muscle_building",
+      "personal": "personal-plan-beginner-full-body",
+      "expected": [
+        "personal-plan-beginner-full-body",
+        "ordinary-b"
+      ],
+      "locale": "ar",
+      "user_goal": "fat_loss"
+    },
+    {
+      "name": "exclude-ar",
+      "tab": "muscle_building",
+      "personal": "ineligible-synthetic",
+      "expected": [
+        "ordinary-b"
+      ],
+      "locale": "ar"
+    },
+    {
+      "name": "p057-en",
+      "tab": "muscle_building",
+      "personal": "personal-plan-beginner-full-body",
+      "expected": [
+        "personal-plan-beginner-full-body",
+        "ordinary-b"
+      ],
+      "locale": "en",
+      "user_goal": "fat_loss"
+    },
+    {
+      "name": "exclude-en",
+      "tab": "muscle_building",
+      "personal": "ineligible-synthetic",
+      "expected": [
+        "ordinary-b"
+      ],
+      "locale": "en"
+    },
+    {
+      "name": "all-order",
+      "tab": "all",
+      "personal": "personal-plan-beginner-full-body",
+      "expected": [
+        "personal-plan-beginner-full-body",
+        "ordinary-a",
+        "ordinary-b"
+      ]
+    },
+    {
+      "name": "weight-independent",
+      "tab": "weight_loss",
+      "personal": "personal-plan-beginner-full-body",
+      "expected": [
+        "ordinary-a"
+      ]
+    },
+    {
+      "name": "full-body-independent",
+      "tab": "full_body",
+      "personal": "personal-plan-beginner-full-body",
+      "expected": [
+        "personal-plan-beginner-full-body",
+        "ordinary-b"
+      ]
+    },
+    {
+      "name": "goal-change-identity",
+      "tab": "muscle_building",
+      "personal": "personal-plan-beginner-full-body",
+      "expected": [
+        "personal-plan-beginner-full-body",
+        "ordinary-b"
+      ],
+      "user_goal": "muscle_gain"
+    },
+    {
+      "name": "legacy-muscle-payload",
+      "tab": "muscle_building",
+      "personal": null,
+      "expected": [
+        "old-muscle"
+      ],
+      "rows": [
+        {
+          "id": "old-muscle",
+          "goal": "muscle_gain",
+          "focus": "core",
+          "order": 1
+        },
+        {
+          "id": "old-full-body",
+          "goal": "general_fitness",
+          "focus": "full_body",
+          "order": 2,
+          "tab_membership_version": null
+        }
+      ],
+      "source": "payload"
+    },
+    {
+      "name": "legacy-full-body-payload",
+      "tab": "full_body",
+      "personal": null,
+      "expected": [
+        "old-full-body"
+      ],
+      "rows": [
+        {
+          "id": "old-muscle",
+          "goal": "muscle_gain",
+          "focus": "core",
+          "order": 1
+        },
+        {
+          "id": "old-full-body",
+          "goal": "general_fitness",
+          "focus": "full_body",
+          "order": 2,
+          "tab_membership_version": null
+        }
+      ],
+      "source": "payload"
+    },
+    {
+      "name": "legacy-muscle-cache",
+      "tab": "muscle_building",
+      "personal": null,
+      "expected": [
+        "old-muscle"
+      ],
+      "rows": [
+        {
+          "id": "old-muscle",
+          "goal": "muscle_gain",
+          "focus": "core",
+          "order": 1
+        },
+        {
+          "id": "old-full-body",
+          "goal": "general_fitness",
+          "focus": "full_body",
+          "order": 2,
+          "tab_membership_version": null
+        }
+      ],
+      "source": "cache"
+    },
+    {
+      "name": "legacy-full-body-cache",
+      "tab": "full_body",
+      "personal": null,
+      "expected": [
+        "old-full-body"
+      ],
+      "rows": [
+        {
+          "id": "old-muscle",
+          "goal": "muscle_gain",
+          "focus": "core",
+          "order": 1
+        },
+        {
+          "id": "old-full-body",
+          "goal": "general_fitness",
+          "focus": "full_body",
+          "order": 2,
+          "tab_membership_version": null
+        }
+      ],
+      "source": "cache"
+    },
+    {
+      "name": "missing-embed",
+      "tab": "muscle_building",
+      "personal": null,
+      "rows": [
+        {
+          "id": "broken",
+          "order": 1,
+          "tab_membership_version": 1
+        }
+      ],
+      "error": "unusable membership"
+    },
+    {
+      "name": "unknown-version",
+      "tab": "muscle_building",
+      "personal": null,
+      "rows": [
+        {
+          "id": "future",
+          "order": 1,
+          "tab_membership_version": 2,
+          "tab_memberships": {}
+        }
+      ],
+      "error": "unusable membership"
+    },
+    {
+      "name": "null-embed",
+      "tab": "muscle_building",
+      "personal": null,
+      "rows": [
+        {
+          "id": "null",
+          "order": 1,
+          "tab_membership_version": 1,
+          "tab_memberships": null
+        }
+      ],
+      "error": "unusable membership"
+    },
+    {
+      "name": "invalid-key",
+      "tab": "muscle_building",
+      "personal": null,
+      "rows": [
+        {
+          "id": "invalid",
+          "order": 1,
+          "tab_membership_version": 1,
+          "tab_memberships": {
+            "invented": "include"
+          }
+        }
+      ],
+      "error": "unusable membership"
+    },
+    {
+      "name": "orphan-null-marker",
+      "tab": "muscle_building",
+      "personal": null,
+      "rows": [
+        {
+          "id": "invalid-synthetic",
+          "order": 1,
+          "tab_membership_version": null,
+          "tab_memberships": {
+            "muscle_building": "include"
+          }
+        }
+      ],
+      "error": "unusable membership"
+    },
+    {
+      "name": "invalid-decision",
+      "tab": "muscle_building",
+      "personal": null,
+      "rows": [
+        {
+          "id": "bad",
+          "order": 1,
+          "tab_membership_version": 1,
+          "tab_memberships": {
+            "muscle_building": "guess"
+          }
+        }
+      ],
+      "error": "unusable membership"
+    },
+    {
+      "name": "empty-map-unknown-muscle_building",
+      "tab": "muscle_building",
+      "personal": null,
+      "rows": [
+        {
+          "id": "unknown-synthetic",
+          "order": 1,
+          "goal": "general_fitness",
+          "focus": "full_body",
+          "tab_membership_version": 1,
+          "tab_memberships": {}
+        }
+      ],
+      "expected": []
+    },
+    {
+      "name": "empty-map-unknown-weight_loss",
+      "tab": "weight_loss",
+      "personal": null,
+      "rows": [
+        {
+          "id": "unknown-synthetic",
+          "order": 1,
+          "goal": "general_fitness",
+          "focus": "full_body",
+          "tab_membership_version": 1,
+          "tab_memberships": {}
+        }
+      ],
+      "expected": []
+    },
+    {
+      "name": "empty-map-unknown-full_body",
+      "tab": "full_body",
+      "personal": null,
+      "rows": [
+        {
+          "id": "unknown-synthetic",
+          "order": 1,
+          "goal": "general_fitness",
+          "focus": "full_body",
+          "tab_membership_version": 1,
+          "tab_memberships": {}
+        }
+      ],
+      "expected": [
+        "unknown-synthetic"
+      ]
+    }
+  ],
+  "representation": "Normalized decision maps; wire rows contain tab and decision. locale/user_goal/source are context only; personal is already resolved."
+}

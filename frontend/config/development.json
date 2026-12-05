@@ -1,0 +1,5 @@
+{
+  "AZM_BACKEND": "supabase",
+  "AZM_SUPABASE_URL": "https://<project-ref>.supabase.co",
+  "AZM_SUPABASE_PUBLISHABLE_KEY": "<your-publishable-key>"
+}

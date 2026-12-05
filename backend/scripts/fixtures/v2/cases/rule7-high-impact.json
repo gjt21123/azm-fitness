@@ -1,0 +1,16 @@
+{
+  "rule": 7,
+  "expect": "impact high",
+  "why": "a high-impact entry with no lower-impact swap",
+  "patch": [
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        0,
+        "impact"
+      ],
+      "value": "high"
+    }
+  ]
+}

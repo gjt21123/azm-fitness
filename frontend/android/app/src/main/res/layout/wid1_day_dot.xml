@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WID1: one day of the 2×2 goal widget's week, a 10 dp dot (AzmDayChip states, no number). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:importantForAccessibility="no">
+
+    <FrameLayout
+        android:id="@+id/home_widget_day_circle"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_gravity="center"
+        android:importantForAccessibility="no" />
+</FrameLayout>

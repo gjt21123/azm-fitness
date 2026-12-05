@@ -1,0 +1,4333 @@
+{
+  "format": 2,
+  "shard": "arm",
+  "row": "CNT4d",
+  "id_block": {
+    "from": 4001,
+    "to": 4999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "CNT4d (RFC-0009 §B.1, §D.1, §I): 46 new arm, forearm and wrist exercises, ex-4001 ... ex-4046: 5 warm-ups, 8 stretches, 33 training moves; 22 beginner, 17 intermediate and 7 advanced; 37 equipment-free. AZM wrote every name, step, cue, breathing cue, mistake and alias; nothing is copied from the design reference or any other app. AI-drafted; unapproved until the coach (and the physiotherapist where flagged) sign (§E).",
+  "notes": [
+    "Closes the RFC-0008 gap (no equipment-free arm entry in the first library): 37 of 46 entries need no purchased equipment; household fixtures (wall, kitchen counter, sturdy doorframe, heavy table, stable sofa or step, towel, water bottles) are named in the steps (CONTENT_PLAN_V2 §3, RFC-0009 Q-10: no new equipment code).",
+    "Forearm and wrist work (muscle code forearms) is in this shard so the forearm body-focus workouts (PARITY-AUDIT p067, CNT5) can be built: grip holds, towel wring, water-bottle wrist curls, rotation and tilt, a dead hang, wrist warm-ups and stretches.",
+    "Dips use a stable sofa or step, never a chair (SC1); the RFC-0008 sofa triceps dip is sofa-triceps-dip. diamond-push-up stays with CNT4b and arm-circles with the shoulder row; this row authors neither.",
+    "No entry is high impact. The one-sided entries (per_side) end their last step with the side wording in both locales."
+  ],
+  "entries": [
+    {
+      "slug": "wrist-circles",
+      "media_key": "ex-4001",
+      "exercise_id": "60000000-0000-4000-8000-000000004001",
+      "release_id": "61000000-0000-4000-8000-000000004001",
+      "media_asset_id": "62000000-0000-4000-8000-000000004001",
+      "area": "arm",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "quadruped-wrist-rocks",
+          "fist-open-close"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the range for sore wrists"
+      },
+      "translations": {
+        "ar": {
+          "name": "دوائر الرسغين",
+          "summary": "إحماء خفيف يحرّك الرسغين في كل الاتجاهات قبل أي تمرين يحمل وزناً على اليدين.",
+          "instruction_steps": [
+            "الوقوف أو الجلوس والمرفقان مثنيان والكفّان أمام الصدر.",
+            "تشبيك الأصابع برفق أو إبقاء اليدين منفصلتين وإرخاء الرسغين.",
+            "رسم دوائر بطيئة بالرسغين في اتجاه، ثم عكس الاتجاه بعد نصف الوقت."
+          ],
+          "coaching_cues": [
+            "الحركة من الرسغ والساعدان ثابتان",
+            "الدوائر تكبر تدريجياً دون ألم"
+          ],
+          "breathing_cue": "تنفّس هادئ ومنتظم طوال الحركة.",
+          "common_mistakes": [
+            "تدوير الذراع كلها بدل الرسغ.",
+            "الإسراع حتى تصدر طقطقة مزعجة."
+          ],
+          "search_aliases": [
+            "دوران الرسغ",
+            "تسخين المعصم"
+          ]
+        },
+        "en": {
+          "name": "Wrist circles",
+          "summary": "A light warm-up that moves the wrists in every direction before any exercise that puts weight on the hands.",
+          "instruction_steps": [
+            "Stand or sit with the elbows bent and the hands in front of the chest.",
+            "Lace the fingers loosely or keep the hands apart, and relax the wrists.",
+            "Draw slow circles with the wrists one way, then reverse halfway through."
+          ],
+          "coaching_cues": [
+            "Move from the wrist while the forearms stay still",
+            "Let the circles grow without pain"
+          ],
+          "breathing_cue": "Breathe calmly and evenly throughout.",
+          "common_mistakes": [
+            "Circling the whole arm instead of the wrist.",
+            "Rushing until the joints click uncomfortably."
+          ],
+          "search_aliases": [
+            "wrist rolls",
+            "wrist rotations"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fist-open-close",
+      "media_key": "ex-4002",
+      "exercise_id": "60000000-0000-4000-8000-000000004002",
+      "release_id": "61000000-0000-4000-8000-000000004002",
+      "media_asset_id": "62000000-0000-4000-8000-000000004002",
+      "area": "arm",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wrist-circles"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "قبض اليد وفتحها",
+          "summary": "إحماء للأصابع والساعدين يجهّز القبضة قبل الشدّ والتعلّق والحمل.",
+          "instruction_steps": [
+            "مدّ الذراعين أمام الجسم بارتفاع الكتفين والكفّان للأسفل.",
+            "قبض اليدين بإحكام لحظة قصيرة.",
+            "فتح الأصابع على اتساعها ثم العودة إلى القبضة بإيقاع سريع ومريح."
+          ],
+          "coaching_cues": [
+            "فتح الأصابع كاملاً في كل مرة",
+            "الكتفان منخفضتان بعيداً عن الأذنين"
+          ],
+          "breathing_cue": "تنفّس طبيعي دون حبس النفس.",
+          "common_mistakes": [
+            "قبضة نصفية لا تُغلق فيها الأصابع.",
+            "رفع الكتفين مع تعب الذراعين."
+          ],
+          "search_aliases": [
+            "تمرين القبضة",
+            "فتح وغلق الكف"
+          ]
+        },
+        "en": {
+          "name": "Fist open and close",
+          "summary": "A finger and forearm warm-up that gets the grip ready for pulling, hanging and carrying.",
+          "instruction_steps": [
+            "Reach both arms forward at shoulder height with the palms down.",
+            "Squeeze both hands into tight fists for a moment.",
+            "Spread the fingers as wide as they go, then close again at a quick, easy pace."
+          ],
+          "coaching_cues": [
+            "Open the fingers fully every time",
+            "Keep the shoulders low, away from the ears"
+          ],
+          "breathing_cue": "Breathe normally without holding the breath.",
+          "common_mistakes": [
+            "Making half fists that never close.",
+            "Lifting the shoulders as the arms tire."
+          ],
+          "search_aliases": [
+            "grip pumps",
+            "hand squeezes"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "quadruped-wrist-rocks",
+      "media_key": "ex-4003",
+      "exercise_id": "60000000-0000-4000-8000-000000004003",
+      "release_id": "61000000-0000-4000-8000-000000004003",
+      "media_asset_id": "62000000-0000-4000-8000-000000004003",
+      "area": "arm",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wrist-circles"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the range for sore wrists"
+      },
+      "translations": {
+        "ar": {
+          "name": "هزّ الرسغين على أربع",
+          "summary": "إحماء يحمّل الرسغين تدريجياً بنقل الوزن فوق الكفّين قبل البلانك والضغط.",
+          "instruction_steps": [
+            "الارتكاز على اليدين والركبتين والكفّان تحت الكتفين والأصابع متباعدة.",
+            "نقل وزن الجسم ببطء إلى الأمام حتى تتقدّم الكتفان على الرسغين قليلاً.",
+            "العودة إلى الخلف نحو الكعبين، ثم تكرار الهزّ بإيقاع هادئ."
+          ],
+          "coaching_cues": [
+            "الضغط على الأرض بالأصابع وقاعدة الكف معاً",
+            "المدى صغير في البداية ويزيد تدريجياً"
+          ],
+          "breathing_cue": "زفير مع التقدّم إلى الأمام، وشهيق مع العودة.",
+          "common_mistakes": [
+            "رمي الوزن كله على الرسغين دفعة واحدة.",
+            "رفع الأصابع عن الأرض."
+          ],
+          "search_aliases": [
+            "تسخين الرسغ على الأرض",
+            "هز المعصم"
+          ]
+        },
+        "en": {
+          "name": "All-fours wrist rocks",
+          "summary": "A warm-up that loads the wrists gradually by shifting weight over the hands before planks and push-ups.",
+          "instruction_steps": [
+            "Kneel on all fours with the hands under the shoulders and the fingers spread.",
+            "Shift your weight slowly forward until the shoulders pass a little ahead of the wrists.",
+            "Rock back toward the heels, then repeat at a calm pace."
+          ],
+          "coaching_cues": [
+            "Press through the fingers and the heel of the hand together",
+            "Start with a small range and let it grow"
+          ],
+          "breathing_cue": "Breathe out as you rock forward and in as you rock back.",
+          "common_mistakes": [
+            "Dropping all the weight onto the wrists at once.",
+            "Letting the fingers lift off the floor."
+          ],
+          "search_aliases": [
+            "wrist rocks",
+            "quadruped wrist warm-up"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "elbow-flex-warmup",
+      "media_key": "ex-4004",
+      "exercise_id": "60000000-0000-4000-8000-000000004004",
+      "release_id": "61000000-0000-4000-8000-000000004004",
+      "media_asset_id": "62000000-0000-4000-8000-000000004004",
+      "area": "arm",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "fist-open-close"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني المرفقين ومدّهما",
+          "summary": "إحماء يحرّك المرفقين في مداهما الكامل ويوقظ العضلة ذات الرأسين والثلاثية.",
+          "instruction_steps": [
+            "الوقوف والذراعان بجانب الجسم والكفّان للأمام.",
+            "ثني المرفقين ورفع القبضتين نحو الكتفين مع شدّ خفيف.",
+            "مدّ الذراعين للأسفل حتى الاستقامة الكاملة مع شدّ العضلة الخلفية للذراع.",
+            "الاستمرار بإيقاع متوسط مع زيادة السرعة قليلاً في النصف الثاني."
+          ],
+          "coaching_cues": [
+            "المرفقان قريبان من الجسم",
+            "المدّ كامل في الأسفل دون قفل عنيف"
+          ],
+          "breathing_cue": "تنفّس منتظم مع إيقاع الحركة.",
+          "common_mistakes": [
+            "تأرجح الجذع للأمام والخلف.",
+            "نصف حركة لا يصل فيها المرفق إلى الاستقامة."
+          ],
+          "search_aliases": [
+            "تسخين الذراع",
+            "ثني الكوع"
+          ]
+        },
+        "en": {
+          "name": "Elbow bend and reach",
+          "summary": "A warm-up that moves the elbows through their full range and wakes up the biceps and triceps.",
+          "instruction_steps": [
+            "Stand with the arms by your sides and the palms facing forward.",
+            "Bend the elbows and bring the fists toward the shoulders with a light squeeze.",
+            "Straighten the arms fully downward, squeezing the back of the upper arm.",
+            "Keep going at a medium pace and speed up a little in the second half."
+          ],
+          "coaching_cues": [
+            "Keep the elbows close to the body",
+            "Straighten fully at the bottom without snapping"
+          ],
+          "breathing_cue": "Breathe steadily with the rhythm.",
+          "common_mistakes": [
+            "Rocking the trunk back and forth.",
+            "Half reps where the elbow never straightens."
+          ],
+          "search_aliases": [
+            "air curls",
+            "arm warm-up"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "jab-cross-punches",
+      "media_key": "ex-4005",
+      "exercise_id": "60000000-0000-4000-8000-000000004005",
+      "release_id": "61000000-0000-4000-8000-000000004005",
+      "media_asset_id": "62000000-0000-4000-8000-000000004005",
+      "area": "arm",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "shoulders",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "elbow-flex-warmup"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "لكمات مستقيمة متتالية",
+          "summary": "إحماء واقف يرفع النبض ويحرّك الكتفين والذراعين بلكمات مستقيمة خفيفة دون قفز.",
+          "instruction_steps": [
+            "الوقوف بوضعية متقدّمة: قدم أمام الأخرى بقليل والركبتان مرنتان والقبضتان أمام الذقن.",
+            "مدّ الذراع الأمامية بلكمة مستقيمة ثم إعادتها سريعاً إلى الذقن.",
+            "مدّ الذراع الخلفية مع لفّ الجذع والقدم الخلفية قليلاً، ثم إعادتها.",
+            "تبديل وقفة القدمين في منتصف الوقت ومتابعة اللكمات بالتناوب."
+          ],
+          "coaching_cues": [
+            "اللكمة تنتهي قبل القفل الكامل للمرفق",
+            "القبضة الأخرى تبقى تحمي الذقن"
+          ],
+          "breathing_cue": "زفير قصير مع كل لكمة.",
+          "common_mistakes": [
+            "مدّ المرفق بعنف حتى يُقفل.",
+            "إسقاط القبضة الأخرى إلى الصدر."
+          ],
+          "search_aliases": [
+            "ملاكمة في الهواء",
+            "بنشات",
+            "لكمات"
+          ]
+        },
+        "en": {
+          "name": "Jab-cross punches",
+          "summary": "A standing warm-up that raises the pulse and moves the shoulders and arms with light straight punches and no jumping.",
+          "instruction_steps": [
+            "Stand in a split stance, one foot a little ahead, knees soft, fists in front of the chin.",
+            "Throw the front arm out in a straight punch, then snap it back to the chin.",
+            "Throw the rear arm with a small turn of the trunk and back foot, then bring it back.",
+            "Switch the stance halfway and keep alternating the punches."
+          ],
+          "coaching_cues": [
+            "Finish each punch just short of locking the elbow",
+            "Keep the other fist guarding the chin"
+          ],
+          "breathing_cue": "Breathe out sharply with every punch.",
+          "common_mistakes": [
+            "Snapping the elbow straight until it locks.",
+            "Letting the guard hand drop to the chest."
+          ],
+          "search_aliases": [
+            "shadow boxing",
+            "punches",
+            "air punches"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "prayer-wrist-stretch",
+      "media_key": "ex-4006",
+      "exercise_id": "60000000-0000-4000-8000-000000004006",
+      "release_id": "61000000-0000-4000-8000-000000004006",
+      "media_asset_id": "62000000-0000-4000-8000-000000004006",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wrist-flexor-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the range for sore wrists"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الرسغين بضمّ الكفّين",
+          "summary": "إطالة لباطن الساعدين والرسغين بضمّ الكفّين أمام الصدر وخفضهما ببطء.",
+          "instruction_steps": [
+            "ضمّ الكفّين أمام الصدر والأصابع للأعلى والمرفقان للجانبين.",
+            "خفض اليدين ببطء نحو البطن مع إبقاء الكفّين ملتصقتين.",
+            "التوقّف عند شعور بشدّ لطيف في باطن الساعدين والثبات طوال الوقت."
+          ],
+          "coaching_cues": [
+            "الكتفان مرتخيتان",
+            "الشدّ لطيف لا يصل إلى الألم"
+          ],
+          "breathing_cue": "شهيق عميق ثم زفير طويل مع كل نزول بسيط.",
+          "common_mistakes": [
+            "انفصال قاعدة الكفّين عن بعضهما.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "إطالة المعصم",
+            "ضم الكفين"
+          ]
+        },
+        "en": {
+          "name": "Palms-together wrist stretch",
+          "summary": "A stretch for the inner forearms and wrists made by pressing the palms together in front of the chest and lowering them slowly.",
+          "instruction_steps": [
+            "Press the palms together in front of the chest, fingers up and elbows out to the sides.",
+            "Lower the hands slowly toward the belly while the palms stay together.",
+            "Stop at a gentle pull in the inner forearms and hold for the whole time."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders relaxed",
+            "Keep the pull gentle, never painful"
+          ],
+          "breathing_cue": "Breathe in deeply, then breathe out slowly with each small lowering.",
+          "common_mistakes": [
+            "Letting the heels of the hands come apart.",
+            "Shrugging the shoulders toward the ears."
+          ],
+          "search_aliases": [
+            "prayer stretch",
+            "palm press stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wrist-flexor-stretch",
+      "media_key": "ex-4007",
+      "exercise_id": "60000000-0000-4000-8000-000000004007",
+      "release_id": "61000000-0000-4000-8000-000000004007",
+      "media_asset_id": "62000000-0000-4000-8000-000000004007",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wrist-extensor-stretch",
+          "prayer-wrist-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the range for sore wrists"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة باطن الساعد",
+          "summary": "إطالة واقفة لعضلات باطن الساعد بسحب أصابع اليد الممدودة نحو الجسم.",
+          "instruction_steps": [
+            "مدّ ذراع أمام الجسم بارتفاع الكتف والكفّ للأمام والأصابع للأسفل أو للأعلى.",
+            "سحب الأصابع برفق نحو الجسم باليد الأخرى حتى الشعور بشدّ في باطن الساعد.",
+            "الثبات مع إبقاء المرفق ممدوداً دون قفل، ثم التبديل؛ الوقت لكل ذراع."
+          ],
+          "coaching_cues": [
+            "المرفق مستقيم والكتف منخفضة",
+            "السحب من الأصابع لا من طرفها فقط"
+          ],
+          "breathing_cue": "تنفّس بطيء وعميق مع إرخاء الساعد في كل زفير.",
+          "common_mistakes": [
+            "ثني المرفق فيضيع الشدّ.",
+            "السحب بقوة حتى الألم."
+          ],
+          "search_aliases": [
+            "إطالة الساعد",
+            "سحب الأصابع"
+          ]
+        },
+        "en": {
+          "name": "Inner forearm stretch",
+          "summary": "A standing stretch for the inner forearm made by drawing the fingers of the straight arm back toward you.",
+          "instruction_steps": [
+            "Reach one arm forward at shoulder height with the palm facing out.",
+            "With the other hand, draw the fingers gently back toward you until the inner forearm pulls.",
+            "Hold with the elbow straight but not locked, then switch; the time is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the elbow straight and the shoulder low",
+            "Pull from the whole fingers, not just the tips"
+          ],
+          "breathing_cue": "Breathe slowly and deeply, softening the forearm on each breath out.",
+          "common_mistakes": [
+            "Bending the elbow so the stretch disappears.",
+            "Pulling hard into pain."
+          ],
+          "search_aliases": [
+            "wrist flexor stretch",
+            "forearm stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wrist-extensor-stretch",
+      "media_key": "ex-4008",
+      "exercise_id": "60000000-0000-4000-8000-000000004008",
+      "release_id": "61000000-0000-4000-8000-000000004008",
+      "media_asset_id": "62000000-0000-4000-8000-000000004008",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wrist-flexor-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the range for sore wrists"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة ظاهر الساعد",
+          "summary": "إطالة لعضلات ظاهر الساعد التي تتعب من الكتابة والهاتف وتمارين القبضة.",
+          "instruction_steps": [
+            "مدّ ذراع أمام الجسم بارتفاع الكتف والكفّ للأسفل.",
+            "ثني الرسغ للأسفل وضغط ظاهر الكف برفق باليد الأخرى نحو الجسم.",
+            "الثبات مع شعور بشدّ على ظاهر الساعد حتى المرفق، ثم التبديل؛ الوقت لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الأصابع مرتخية أو مقبوضة بخفة",
+            "الكتف لا ترتفع مع السحب"
+          ],
+          "breathing_cue": "زفير طويل مع الضغط اللطيف، وشهيق هادئ أثناء الثبات.",
+          "common_mistakes": [
+            "ثني المرفق أثناء الإطالة.",
+            "لفّ الذراع إلى الداخل فيتحوّل الشدّ إلى الكتف."
+          ],
+          "search_aliases": [
+            "إطالة المعصم للأسفل",
+            "إطالة ظهر اليد"
+          ]
+        },
+        "en": {
+          "name": "Outer forearm stretch",
+          "summary": "A stretch for the muscles on the back of the forearm, which tire from typing, phones and grip work.",
+          "instruction_steps": [
+            "Reach one arm forward at shoulder height with the palm facing down.",
+            "Bend the wrist down and press the back of the hand gently toward you with the other hand.",
+            "Hold with a pull along the back of the forearm to the elbow, then switch; the time is per arm."
+          ],
+          "coaching_cues": [
+            "Let the fingers relax or curl lightly",
+            "Keep the shoulder from rising as you pull"
+          ],
+          "breathing_cue": "Breathe out long as you press gently and breathe in calmly while holding.",
+          "common_mistakes": [
+            "Bending the elbow during the stretch.",
+            "Rolling the arm inward so the pull moves to the shoulder."
+          ],
+          "search_aliases": [
+            "wrist extensor stretch",
+            "back of hand stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-biceps-stretch",
+      "media_key": "ex-4009",
+      "exercise_id": "60000000-0000-4000-8000-000000004009",
+      "release_id": "61000000-0000-4000-8000-000000004009",
+      "media_asset_id": "62000000-0000-4000-8000-000000004009",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "behind-back-biceps-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: physio checks the hand height"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة العضلة ذات الرأسين على الحائط",
+          "summary": "إطالة لمقدّمة الذراع والكتف بوضع الكف على الحائط ولفّ الجسم بعيداً عنه.",
+          "instruction_steps": [
+            "الوقوف بجانب الحائط ووضع الكف عليه خلف الجسم قليلاً بارتفاع الكتف والذراع ممدودة.",
+            "لفّ الصدر والقدمين ببطء بعيداً عن الحائط حتى الشعور بشدّ في مقدّمة الذراع.",
+            "الثبات دون أن يُقفل المرفق بقوة، ثم التبديل؛ الوقت لكل ذراع."
+          ],
+          "coaching_cues": [
+            "اللفّ من القدمين والصدر معاً",
+            "الكتف منخفضة ومسحوبة للخلف بخفة"
+          ],
+          "breathing_cue": "تنفّس عميق مع زيادة اللفّ قليلاً في كل زفير.",
+          "common_mistakes": [
+            "وضع اليد أعلى من الكتف بكثير.",
+            "دفع المرفق إلى ما بعد الاستقامة."
+          ],
+          "search_aliases": [
+            "إطالة البايسبس",
+            "إطالة الذراع على الجدار"
+          ]
+        },
+        "en": {
+          "name": "Wall biceps stretch",
+          "summary": "A stretch for the front of the arm and shoulder made by placing the palm on a wall and turning the body away.",
+          "instruction_steps": [
+            "Stand side-on to a wall and place the palm on it, a little behind you, at shoulder height with the arm straight.",
+            "Turn the chest and feet slowly away from the wall until the front of the arm pulls.",
+            "Hold without forcing the elbow straight, then switch; the time is per arm."
+          ],
+          "coaching_cues": [
+            "Turn from the feet and chest together",
+            "Keep the shoulder low and drawn back lightly"
+          ],
+          "breathing_cue": "Breathe deeply and turn a little further with each breath out.",
+          "common_mistakes": [
+            "Placing the hand far above the shoulder.",
+            "Pushing the elbow past straight."
+          ],
+          "search_aliases": [
+            "biceps wall stretch",
+            "arm wall stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "behind-back-biceps-stretch",
+      "media_key": "ex-4010",
+      "exercise_id": "60000000-0000-4000-8000-000000004010",
+      "release_id": "61000000-0000-4000-8000-000000004010",
+      "media_asset_id": "62000000-0000-4000-8000-000000004010",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wall-biceps-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: physio checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الذراعين بتشبيك اليدين خلف الظهر",
+          "summary": "إطالة لمقدّمة الذراعين والصدر بتشبيك اليدين خلف الظهر ورفعهما قليلاً.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين وتشبيك الأصابع خلف الظهر.",
+            "مدّ المرفقين وتوجيه الكفّين نحو الأرض أو نحو الجسم.",
+            "رفع اليدين بعيداً عن الظهر قليلاً مع فتح الصدر والثبات."
+          ],
+          "coaching_cues": [
+            "الصدر مفتوح والرأس على امتداد الظهر",
+            "الرفع صغير ومريح"
+          ],
+          "breathing_cue": "شهيق يفتح الصدر، وزفير طويل أثناء الثبات.",
+          "common_mistakes": [
+            "الانحناء للأمام لرفع اليدين أعلى.",
+            "تقويس أسفل الظهر."
+          ],
+          "search_aliases": [
+            "تشبيك اليدين خلف الظهر",
+            "فتح الصدر"
+          ]
+        },
+        "en": {
+          "name": "Hands-behind biceps stretch",
+          "summary": "A stretch for the front of the arms and the chest made by clasping the hands behind the back and lifting them a little.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and lace the fingers behind your back.",
+            "Straighten the elbows and turn the palms toward the floor or toward you.",
+            "Lift the hands a little away from the back, open the chest and hold."
+          ],
+          "coaching_cues": [
+            "Keep the chest open and the head in line with the back",
+            "Keep the lift small and comfortable"
+          ],
+          "breathing_cue": "Breathe in to open the chest and breathe out long while holding.",
+          "common_mistakes": [
+            "Bending forward to lift the hands higher.",
+            "Arching the lower back."
+          ],
+          "search_aliases": [
+            "clasped hands stretch",
+            "standing biceps stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "overhead-triceps-stretch",
+      "media_key": "ex-4011",
+      "exercise_id": "60000000-0000-4000-8000-000000004011",
+      "release_id": "61000000-0000-4000-8000-000000004011",
+      "media_asset_id": "62000000-0000-4000-8000-000000004011",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wall-biceps-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: physio checks the overhead range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة العضلة ثلاثية الرؤوس فوق الرأس",
+          "summary": "إطالة لخلف الذراع بثني المرفق فوق الرأس ودفعه برفق باليد الأخرى.",
+          "instruction_steps": [
+            "رفع ذراع فوق الرأس وثني المرفق حتى تنزل الكفّ بين لوحي الكتفين.",
+            "وضع اليد الأخرى على المرفق ودفعه برفق نحو الخلف ونحو الرأس.",
+            "الثبات مع إبقاء الجذع مستقيماً، ثم التبديل؛ الوقت لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الرأس يبقى مستقيماً لا يُدفع للأمام",
+            "البطن مشدود حتى لا يتقوّس الظهر"
+          ],
+          "breathing_cue": "تنفّس عميق مع إرخاء خلف الذراع في كل زفير.",
+          "common_mistakes": [
+            "ميل الجذع إلى الجانب.",
+            "ضغط الرأس للأمام بالذراع."
+          ],
+          "search_aliases": [
+            "إطالة الترايسبس",
+            "إطالة خلف الذراع"
+          ]
+        },
+        "en": {
+          "name": "Overhead triceps stretch",
+          "summary": "A stretch for the back of the arm made by bending the elbow overhead and easing it back with the other hand.",
+          "instruction_steps": [
+            "Raise one arm overhead and bend the elbow so the hand drops between the shoulder blades.",
+            "Place the other hand on the elbow and ease it gently back and toward the head.",
+            "Hold with the trunk upright, then switch; the time is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the head upright, not pushed forward",
+            "Brace the belly so the back does not arch"
+          ],
+          "breathing_cue": "Breathe deeply and soften the back of the arm on each breath out.",
+          "common_mistakes": [
+            "Leaning the trunk to the side.",
+            "Pushing the head forward with the arm."
+          ],
+          "search_aliases": [
+            "triceps stretch",
+            "overhead arm stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "kneeling-wrist-stretch",
+      "media_key": "ex-4012",
+      "exercise_id": "60000000-0000-4000-8000-000000004012",
+      "release_id": "61000000-0000-4000-8000-000000004012",
+      "media_asset_id": "62000000-0000-4000-8000-000000004012",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "wrist-flexor-stretch"
+        ],
+        "progression": [],
+        "similar": [
+          "prayer-wrist-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and knee load: physio checks the range and a kneeling pad"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الرسغين على الركبتين",
+          "summary": "إطالة أعمق لباطن الساعدين بالارتكاز على الكفّين والأصابع موجّهة نحو الركبتين.",
+          "instruction_steps": [
+            "الجلوس على الركبتين ووضع الكفّين على الأرض أمامهما والأصابع موجّهة نحو الركبتين.",
+            "إبقاء المرفقين ممدودين ونقل الوزن ببطء إلى الخلف نحو الكعبين.",
+            "التوقّف عند شدّ لطيف في باطن الساعدين والثبات، مع رفع الوزن فوراً إن ظهر ألم."
+          ],
+          "coaching_cues": [
+            "قاعدة الكفّين ملتصقة بالأرض",
+            "الوزن يُنقل تدريجياً لا دفعة واحدة"
+          ],
+          "breathing_cue": "زفير طويل مع كل رجوع بسيط إلى الخلف.",
+          "common_mistakes": [
+            "الجلوس على الكعبين بسرعة فيقوى الشدّ فجأة.",
+            "رفع قاعدة الكف عن الأرض."
+          ],
+          "search_aliases": [
+            "إطالة المعصم على الأرض",
+            "إطالة الرسغ المعكوسة"
+          ]
+        },
+        "en": {
+          "name": "Kneeling wrist stretch",
+          "summary": "A deeper stretch for the inner forearms, leaning on the palms with the fingers pointing back toward the knees.",
+          "instruction_steps": [
+            "Kneel and place the palms on the floor in front of the knees with the fingers pointing toward you.",
+            "Keep the elbows straight and shift your weight slowly back toward the heels.",
+            "Stop at a gentle pull in the inner forearms and hold; take the weight off at once if it hurts."
+          ],
+          "coaching_cues": [
+            "Keep the heels of the hands on the floor",
+            "Shift the weight a little at a time"
+          ],
+          "breathing_cue": "Breathe out long with each small shift back.",
+          "common_mistakes": [
+            "Sitting back fast so the pull jumps.",
+            "Letting the heel of the hand lift."
+          ],
+          "search_aliases": [
+            "reverse wrist stretch",
+            "floor wrist stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-floor-biceps-stretch",
+      "media_key": "ex-4013",
+      "exercise_id": "60000000-0000-4000-8000-000000004013",
+      "release_id": "61000000-0000-4000-8000-000000004013",
+      "media_asset_id": "62000000-0000-4000-8000-000000004013",
+      "area": "arm",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder",
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "wall-biceps-stretch"
+        ],
+        "progression": [],
+        "similar": [
+          "behind-back-biceps-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and wrist load: physio checks the range"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الذراعين جلوساً على الأرض",
+          "summary": "إطالة لمقدّمة الذراعين والكتفين بالجلوس ووضع الكفّين خلف الجسم ثم تحريك الوركين للأمام.",
+          "instruction_steps": [
+            "الجلوس والركبتان مثنيتان والقدمان على الأرض ووضع الكفّين خلف الوركين والأصابع للخلف.",
+            "مدّ المرفقين وتحريك الوركين ببطء إلى الأمام بعيداً عن اليدين.",
+            "التوقّف عند شدّ في مقدّمة الذراعين والكتفين والثبات مع صدر مفتوح."
+          ],
+          "coaching_cues": [
+            "الكتفان للخلف وللأسفل",
+            "الحركة من الوركين لا من الرسغين"
+          ],
+          "breathing_cue": "تنفّس عميق ومنتظم أثناء الثبات.",
+          "common_mistakes": [
+            "رفع الكتفين نحو الأذنين.",
+            "تحريك الوركين بعيداً بسرعة."
+          ],
+          "search_aliases": [
+            "إطالة البايسبس جلوس",
+            "إطالة الكتف الأمامي"
+          ]
+        },
+        "en": {
+          "name": "Seated floor biceps stretch",
+          "summary": "A stretch for the front of the arms and shoulders: sit with the hands behind you and slide the hips forward.",
+          "instruction_steps": [
+            "Sit with the knees bent and the feet flat, hands behind the hips and fingers pointing back.",
+            "Straighten the elbows and slide the hips slowly forward, away from the hands.",
+            "Stop at a pull in the front of the arms and shoulders and hold with the chest open."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders back and down",
+            "Move from the hips, not the wrists"
+          ],
+          "breathing_cue": "Breathe deeply and evenly while holding.",
+          "common_mistakes": [
+            "Shrugging the shoulders up to the ears.",
+            "Sliding the hips away too fast."
+          ],
+          "search_aliases": [
+            "seated biceps stretch",
+            "front shoulder stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-hammer-curl",
+      "media_key": "ex-4014",
+      "exercise_id": "60000000-0000-4000-8000-000000004014",
+      "release_id": "61000000-0000-4000-8000-000000004014",
+      "media_asset_id": "62000000-0000-4000-8000-000000004014",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "dumbbell-zottman-curl"
+        ],
+        "similar": [
+          "dumbbell-biceps-curl",
+          "dumbbell-zottman-curl"
+        ],
+        "no_equipment_swap": [
+          "towel-biceps-curl"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني المطرقة بالدمبل",
+          "summary": "ثني للذراعين بقبضة متقابلة يقوّي العضلة ذات الرأسين وعضلات الساعد معاً.",
+          "instruction_steps": [
+            "الوقوف ودمبل في كل يد والذراعان بجانب الجسم والكفّان متقابلتان.",
+            "ثني المرفقين ورفع الدمبل نحو الكتفين مع بقاء الإبهامين للأعلى.",
+            "إنزال الدمبل ببطء حتى استقامة الذراعين."
+          ],
+          "coaching_cues": [
+            "المرفقان ثابتان بجانب الجسم",
+            "الرسغ مستقيم لا ينثني"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "أرجحة الجسم لرفع الوزن.",
+            "تقدّم المرفقين إلى الأمام."
+          ],
+          "search_aliases": [
+            "هامر كيرل",
+            "تمرين المطرقة"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell hammer curl",
+          "summary": "A curl with the palms facing each other that strengthens the biceps and the forearms together.",
+          "instruction_steps": [
+            "Stand with a dumbbell in each hand, arms by your sides and palms facing in.",
+            "Bend the elbows and lift the dumbbells toward the shoulders, thumbs staying up.",
+            "Lower the dumbbells slowly until the arms are straight."
+          ],
+          "coaching_cues": [
+            "Keep the elbows pinned to your sides",
+            "Keep the wrists straight"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Swinging the body to lift the weight.",
+            "Letting the elbows drift forward."
+          ],
+          "search_aliases": [
+            "hammer curl",
+            "neutral grip curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "resistance-band-biceps-curl",
+      "media_key": "ex-4015",
+      "exercise_id": "60000000-0000-4000-8000-000000004015",
+      "release_id": "61000000-0000-4000-8000-000000004015",
+      "media_asset_id": "62000000-0000-4000-8000-000000004015",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-biceps-curl"
+        ],
+        "no_equipment_swap": [
+          "self-resisted-biceps-curl"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني الذراعين بمطاط المقاومة",
+          "summary": "ثني للذراعين بمطاط تحت القدمين، تزيد مقاومته كلما ارتفعت اليدان.",
+          "instruction_steps": [
+            "الوقوف على منتصف المطاط والقدمان بعرض الوركين وإمساك طرفيه والكفّان للأمام.",
+            "ثني المرفقين ورفع اليدين نحو الكتفين مع شدّ العضلة في الأعلى.",
+            "إنزال اليدين ببطء ومقاومة سحب المطاط حتى استقامة الذراعين."
+          ],
+          "coaching_cues": [
+            "المرفقان ثابتان",
+            "النزول أبطأ من الصعود"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "ترك المطاط يسحب اليدين للأسفل بسرعة.",
+            "ميل الجذع للخلف."
+          ],
+          "search_aliases": [
+            "بايسبس بالمطاط",
+            "كيرل باند"
+          ]
+        },
+        "en": {
+          "name": "Resistance band biceps curl",
+          "summary": "A curl with the band under the feet; the resistance grows as the hands rise.",
+          "instruction_steps": [
+            "Stand on the middle of the band, feet hip-width apart, holding the ends with the palms forward.",
+            "Bend the elbows and bring the hands toward the shoulders, squeezing at the top.",
+            "Lower slowly against the band until the arms are straight."
+          ],
+          "coaching_cues": [
+            "Keep the elbows still",
+            "Lower more slowly than you lift"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Letting the band snap the hands down.",
+            "Leaning back."
+          ],
+          "search_aliases": [
+            "band curl",
+            "band biceps curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "resistance-band-triceps-pushdown",
+      "media_key": "ex-4016",
+      "exercise_id": "60000000-0000-4000-8000-000000004016",
+      "release_id": "61000000-0000-4000-8000-000000004016",
+      "media_asset_id": "62000000-0000-4000-8000-000000004016",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-triceps-kickback"
+        ],
+        "no_equipment_swap": [
+          "wall-triceps-press"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دفع الترايسبس للأسفل بالمطاط",
+          "summary": "مدّ للمرفقين نحو الأسفل بمطاط مثبّت أعلى الباب، يقوّي خلف الذراع بلا حمل على الرسغين.",
+          "instruction_steps": [
+            "تثبيت منتصف المطاط أعلى باب مغلق بإحكام، والوقوف أمامه وإمساك الطرفين.",
+            "ضمّ المرفقين إلى جانبي الجسم وثنيهما حتى تكون اليدان أمام الصدر.",
+            "مدّ المرفقين ودفع اليدين نحو الفخذين حتى الاستقامة، ثم العودة ببطء."
+          ],
+          "coaching_cues": [
+            "المرفقان لا يتحرّكان من جانبي الجسم",
+            "شدّ خلف الذراع في الأسفل لحظة"
+          ],
+          "breathing_cue": "زفير مع الدفع للأسفل، وشهيق مع العودة.",
+          "common_mistakes": [
+            "تحريك الكتفين لدفع المطاط.",
+            "ترك المرفقين يبتعدان عن الجسم."
+          ],
+          "search_aliases": [
+            "ترايسبس باند",
+            "بوش داون بالمطاط"
+          ]
+        },
+        "en": {
+          "name": "Band triceps pushdown",
+          "summary": "A downward elbow extension with a band anchored high on a door; it works the back of the arm with no load on the wrists.",
+          "instruction_steps": [
+            "Anchor the middle of the band high on a firmly closed door, then stand facing it holding both ends.",
+            "Tuck the elbows to your sides and bend them so the hands are in front of the chest.",
+            "Straighten the elbows and push the hands toward the thighs, then return slowly."
+          ],
+          "coaching_cues": [
+            "Keep the elbows fixed at your sides",
+            "Squeeze the back of the arm for a moment at the bottom"
+          ],
+          "breathing_cue": "Breathe out as you push down and in as you return.",
+          "common_mistakes": [
+            "Using the shoulders to drive the band.",
+            "Letting the elbows flare away from the body."
+          ],
+          "search_aliases": [
+            "band pushdown",
+            "triceps pushdown"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-triceps-press",
+      "media_key": "ex-4017",
+      "exercise_id": "60000000-0000-4000-8000-000000004017",
+      "release_id": "61000000-0000-4000-8000-000000004017",
+      "media_asset_id": "62000000-0000-4000-8000-000000004017",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "counter-triceps-extension"
+        ],
+        "similar": [
+          "floor-triceps-dip"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "دفع الترايسبس على الحائط",
+          "summary": "تمرين بوزن الجسم لخلف الذراع: الساعدان على الحائط ثم الدفع حتى تستقيم الذراعان.",
+          "instruction_steps": [
+            "الوقوف أمام الحائط بخطوة كبيرة ووضع الساعدين عليه بارتفاع الجبهة والكفّان متقاربتان.",
+            "الميل نحو الحائط مع جسم مستقيم من الرأس إلى الكعبين.",
+            "دفع الحائط بالكفّين حتى تستقيم المرفقان ويبتعد الساعدان عن الحائط.",
+            "العودة ببطء حتى يلامس الساعدان الحائط من جديد."
+          ],
+          "coaching_cues": [
+            "المرفقان يشيران إلى الأرض لا إلى الجانبين",
+            "الجسم كتلة واحدة من الكعبين إلى الرأس"
+          ],
+          "breathing_cue": "زفير مع الدفع، وشهيق مع العودة.",
+          "common_mistakes": [
+            "ثني الوركين أثناء الدفع.",
+            "فتح المرفقين للخارج."
+          ],
+          "search_aliases": [
+            "ترايسبس على الجدار",
+            "تمرين خلف الذراع بدون أدوات"
+          ]
+        },
+        "en": {
+          "name": "Wall triceps press",
+          "summary": "A bodyweight move for the back of the arm: forearms on the wall, then press away until the arms are straight.",
+          "instruction_steps": [
+            "Stand a big step from a wall and put the forearms on it at forehead height, hands close together.",
+            "Lean into the wall with the body straight from head to heels.",
+            "Press the palms into the wall until the elbows straighten and the forearms leave the wall.",
+            "Return slowly until the forearms touch the wall again."
+          ],
+          "coaching_cues": [
+            "Point the elbows down, not out to the sides",
+            "Move the body as one piece from heels to head"
+          ],
+          "breathing_cue": "Breathe out as you press and in as you return.",
+          "common_mistakes": [
+            "Bending at the hips during the press.",
+            "Flaring the elbows out."
+          ],
+          "search_aliases": [
+            "wall triceps extension",
+            "no equipment triceps"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "floor-triceps-dip",
+      "media_key": "ex-4018",
+      "exercise_id": "60000000-0000-4000-8000-000000004018",
+      "release_id": "61000000-0000-4000-8000-000000004018",
+      "media_asset_id": "62000000-0000-4000-8000-000000004018",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "sofa-triceps-dip",
+          "straight-leg-floor-dip"
+        ],
+        "similar": [
+          "wall-triceps-press"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: physio checks the depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "غطس الترايسبس على الأرض",
+          "summary": "غطس قصير المدى من الجلوس على الأرض، أسهل طريقة لتعلّم الغطس دون أثاث.",
+          "instruction_steps": [
+            "الجلوس على الأرض والركبتان مثنيتان والقدمان مسطّحتان، ووضع الكفّين خلف الوركين والأصابع نحو القدمين.",
+            "رفع الوركين قليلاً عن الأرض بالضغط على الكفّين والقدمين.",
+            "ثني المرفقين نحو الخلف لخفض الجسم حتى يقترب الوركان من الأرض.",
+            "مدّ المرفقين للصعود دون قفلهما بعنف."
+          ],
+          "coaching_cues": [
+            "المرفقان يتجهان للخلف لا للجانبين",
+            "الصدر مفتوح والكتفان بعيدتان عن الأذنين"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع للأعلى.",
+          "common_mistakes": [
+            "دفع الجسم بالساقين بدل الذراعين.",
+            "هبوط الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "ديبس على الأرض",
+            "غطس أرضي"
+          ]
+        },
+        "en": {
+          "name": "Floor triceps dip",
+          "summary": "A short-range dip from sitting on the floor; the easiest way to learn dips with no furniture.",
+          "instruction_steps": [
+            "Sit on the floor with the knees bent and feet flat, hands behind the hips and fingers toward the feet.",
+            "Lift the hips a little by pressing into the hands and feet.",
+            "Bend the elbows straight back to lower the body until the hips near the floor.",
+            "Straighten the elbows to rise without snapping them locked."
+          ],
+          "coaching_cues": [
+            "Point the elbows back, not out",
+            "Keep the chest open and the shoulders away from the ears"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you press up.",
+          "common_mistakes": [
+            "Pushing with the legs instead of the arms.",
+            "Sinking the shoulders toward the ears."
+          ],
+          "search_aliases": [
+            "floor dips",
+            "crab dip"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sofa-triceps-dip",
+      "media_key": "ex-4019",
+      "exercise_id": "60000000-0000-4000-8000-000000004019",
+      "release_id": "61000000-0000-4000-8000-000000004019",
+      "media_asset_id": "62000000-0000-4000-8000-000000004019",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "floor-triceps-dip"
+        ],
+        "progression": [
+          "straight-leg-sofa-dip"
+        ],
+        "similar": [
+          "dumbbell-triceps-kickback"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: physio checks the depth; a stable sofa or step only, never a chair on wheels (SC1)"
+      },
+      "translations": {
+        "ar": {
+          "name": "غطس الترايسبس على حافة الكنبة",
+          "summary": "غطس بالركبتين مثنيتين على حافة كنبة ثابتة، يقوّي خلف الذراع دون أدوات.",
+          "instruction_steps": [
+            "الجلوس على حافة كنبة ثابتة أو درجة والكفّان على الحافة بجانب الوركين والأصابع للأمام.",
+            "تقديم الوركين عن الحافة والقدمان مسطّحتان والركبتان مثنيتان بزاوية قائمة.",
+            "ثني المرفقين نحو الخلف لخفض الوركين حتى تقترب الذراع العليا من الأفقي أو أقل.",
+            "الدفع بالكفّين لمدّ المرفقين والعودة إلى الأعلى."
+          ],
+          "coaching_cues": [
+            "الظهر قريب من الحافة",
+            "النزول بقدر ما تسمح الكتفان دون ألم"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود.",
+          "common_mistakes": [
+            "النزول عميقاً حتى تتقدّم الكتفان أمام الصدر.",
+            "استخدام كرسي متحرّك أو بعجلات."
+          ],
+          "search_aliases": [
+            "ديبس على الكنبة",
+            "غطس على الكرسي",
+            "ديبس"
+          ]
+        },
+        "en": {
+          "name": "Sofa triceps dip",
+          "summary": "A bent-knee dip on the edge of a stable sofa that strengthens the back of the arm with no equipment.",
+          "instruction_steps": [
+            "Sit on the edge of a stable sofa or a step with the hands on the edge beside the hips, fingers forward.",
+            "Walk the hips off the edge with the feet flat and the knees bent at a right angle.",
+            "Bend the elbows straight back to lower the hips until the upper arms are near level, or less.",
+            "Press through the hands to straighten the elbows and rise."
+          ],
+          "coaching_cues": [
+            "Keep the back close to the edge",
+            "Lower only as far as the shoulders allow without pain"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you rise.",
+          "common_mistakes": [
+            "Dropping so deep the shoulders roll forward.",
+            "Using a chair that slides or has wheels."
+          ],
+          "search_aliases": [
+            "bench dip",
+            "couch dip",
+            "dips"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-biceps-curl",
+      "media_key": "ex-4020",
+      "exercise_id": "60000000-0000-4000-8000-000000004020",
+      "release_id": "61000000-0000-4000-8000-000000004020",
+      "media_asset_id": "62000000-0000-4000-8000-000000004020",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "self-resisted-biceps-curl"
+        ],
+        "progression": [
+          "doorframe-biceps-curl"
+        ],
+        "similar": [
+          "dumbbell-biceps-curl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني الذراع بالمنشفة والقدم",
+          "summary": "ثني للذراع بمقاومة القدم على منشفة، تتحكّم الساق في صعوبته دون أي وزن.",
+          "instruction_steps": [
+            "الجلوس على كنبة أو الوقوف مستنداً إلى الحائط ولفّ منشفة تحت قدم واحدة.",
+            "إمساك طرفي المنشفة بيد واحدة أو باليدين والمرفقان بجانب الجسم.",
+            "ثني المرفق وسحب المنشفة نحو الكتف بينما تقاوم القدم بالضغط للأسفل.",
+            "العودة ببطء مع إبقاء المقاومة، ثم التبديل؛ العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "المقاومة ثابتة طوال الحركة",
+            "المرفق لا يتقدّم للأمام"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع العودة.",
+          "common_mistakes": [
+            "إرخاء القدم فتصبح الحركة بلا مقاومة.",
+            "ميل الجذع للخلف للسحب."
+          ],
+          "search_aliases": [
+            "كيرل بالمنشفة",
+            "بايسبس بدون دمبل"
+          ]
+        },
+        "en": {
+          "name": "Towel biceps curl",
+          "summary": "A curl against your own foot pressing on a towel; the leg sets the difficulty with no weights.",
+          "instruction_steps": [
+            "Sit on a sofa or stand against a wall and loop a towel under one foot.",
+            "Hold the towel ends in one hand or both, with the elbows at your sides.",
+            "Bend the elbow and pull the towel toward the shoulder while the foot presses down to resist.",
+            "Return slowly while keeping the resistance, then switch; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the resistance even all the way",
+            "Keep the elbow from drifting forward"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you return.",
+          "common_mistakes": [
+            "Relaxing the foot so there is no resistance.",
+            "Leaning back to pull."
+          ],
+          "search_aliases": [
+            "towel curl",
+            "no dumbbell biceps curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "self-resisted-biceps-curl",
+      "media_key": "ex-4021",
+      "exercise_id": "60000000-0000-4000-8000-000000004021",
+      "release_id": "61000000-0000-4000-8000-000000004021",
+      "media_asset_id": "62000000-0000-4000-8000-000000004021",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "triceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "towel-biceps-curl"
+        ],
+        "similar": [
+          "resistance-band-biceps-curl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني الذراع بمقاومة اليد الأخرى",
+          "summary": "ثني للذراع تقاوم فيه اليد الأخرى، فتعمل العضلة ذات الرأسين في ذراع والثلاثية في الأخرى.",
+          "instruction_steps": [
+            "الوقوف ووضع راحة يد على رسغ اليد الأخرى المقبوضة والمرفق بجانب الجسم.",
+            "ثني المرفق ورفع القبضة نحو الكتف بينما تضغط اليد العليا للأسفل.",
+            "خفض القبضة ببطء مع استمرار المقاومة من الجهتين.",
+            "إكمال العدد ثم تبديل الذراعين؛ العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "المقاومة كافية لإبطاء الحركة لا لإيقافها",
+            "الكتفان ثابتتان"
+          ],
+          "breathing_cue": "تنفّس منتظم دون حبس النفس أثناء الضغط.",
+          "common_mistakes": [
+            "حبس النفس مع الضغط القوي.",
+            "ترك المرفق يبتعد عن الجسم."
+          ],
+          "search_aliases": [
+            "كيرل ذاتي",
+            "تمرين ذراع بدون أدوات"
+          ]
+        },
+        "en": {
+          "name": "Self-resisted biceps curl",
+          "summary": "A curl where the other hand resists, so one arm works the biceps and the other the triceps.",
+          "instruction_steps": [
+            "Stand and place one palm on the wrist of the other, closed hand, elbow at your side.",
+            "Bend the elbow and lift the fist toward the shoulder while the top hand presses down.",
+            "Lower the fist slowly with both hands still resisting.",
+            "Finish the count, then switch arms; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Resist enough to slow the move, not stop it",
+            "Keep the shoulders still"
+          ],
+          "breathing_cue": "Breathe steadily; never hold the breath while pressing.",
+          "common_mistakes": [
+            "Holding the breath while pressing hard.",
+            "Letting the elbow drift away from the body."
+          ],
+          "search_aliases": [
+            "self resisted curl",
+            "no equipment arm curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-squeeze-hold",
+      "media_key": "ex-4022",
+      "exercise_id": "60000000-0000-4000-8000-000000004022",
+      "release_id": "61000000-0000-4000-8000-000000004022",
+      "media_asset_id": "62000000-0000-4000-8000-000000004022",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "towel-wring",
+          "dead-hang"
+        ],
+        "similar": [
+          "fist-open-close"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "عصر المنشفة بثبات",
+          "summary": "تمرين ثبات للقبضة بعصر منشفة ملفوفة بأقصى قوة مريحة لعدد من الثواني.",
+          "instruction_steps": [
+            "لفّ منشفة صغيرة على شكل أسطوانة وإمساكها بيد واحدة أو باليدين.",
+            "الوقوف أو الجلوس والمرفقان مثنيان قليلاً والرسغان مستقيمان.",
+            "عصر المنشفة بكل الأصابع والثبات طوال الوقت، ثم الإرخاء ببطء."
+          ],
+          "coaching_cues": [
+            "الرسغ مستقيم أثناء العصر",
+            "الكتفان مرتخيتان والقوة في اليد"
+          ],
+          "breathing_cue": "تنفّس هادئ ومستمر طوال الثبات.",
+          "common_mistakes": [
+            "حبس النفس أثناء العصر.",
+            "ثني الرسغ إلى الداخل."
+          ],
+          "search_aliases": [
+            "تمرين القبضة",
+            "تقوية الساعد بالمنشفة"
+          ]
+        },
+        "en": {
+          "name": "Towel squeeze hold",
+          "summary": "A grip hold: squeeze a rolled towel as hard as is comfortable for a set time.",
+          "instruction_steps": [
+            "Roll a small towel into a tube and hold it in one hand or both.",
+            "Stand or sit with the elbows slightly bent and the wrists straight.",
+            "Squeeze the towel with all the fingers and hold for the whole time, then let go slowly."
+          ],
+          "coaching_cues": [
+            "Keep the wrist straight while squeezing",
+            "Relax the shoulders; the work is in the hand"
+          ],
+          "breathing_cue": "Breathe calmly and keep breathing through the hold.",
+          "common_mistakes": [
+            "Holding the breath while squeezing.",
+            "Curling the wrist inward."
+          ],
+          "search_aliases": [
+            "grip squeeze",
+            "towel grip"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bottle-wrist-curl",
+      "media_key": "ex-4023",
+      "exercise_id": "60000000-0000-4000-8000-000000004023",
+      "release_id": "61000000-0000-4000-8000-000000004023",
+      "media_asset_id": "62000000-0000-4000-8000-000000004023",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "bottle-wrist-rotation"
+        ],
+        "similar": [
+          "bottle-reverse-wrist-curl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the load"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني الرسغ بقارورة ماء",
+          "summary": "تمرين لباطن الساعد بثني الرسغ وقارورة ماء أو دمبل خفيف في اليد والساعد على الفخذ.",
+          "instruction_steps": [
+            "الجلوس ووضع الساعد على الفخذ والرسغ خارج الركبة والكف للأعلى ممسكة بقارورة ماء.",
+            "إنزال القارورة ببطء بإرخاء الرسغ إلى أسفل.",
+            "ثني الرسغ لرفع القارورة إلى أعلى ما يمكن مع بقاء الساعد على الفخذ.",
+            "إكمال العدد بكل يد أو باليدين معاً."
+          ],
+          "coaching_cues": [
+            "الساعد ثابت والحركة من الرسغ فقط",
+            "وزن خفيف وتكرارات كثيرة"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "رفع الساعد عن الفخذ.",
+            "وزن ثقيل يؤلم الرسغ."
+          ],
+          "search_aliases": [
+            "ريست كيرل",
+            "تقوية الساعد"
+          ]
+        },
+        "en": {
+          "name": "Water bottle wrist curl",
+          "summary": "An inner-forearm move: curl the wrist holding a water bottle or a light dumbbell with the forearm on the thigh.",
+          "instruction_steps": [
+            "Sit with the forearm on the thigh, the wrist past the knee and the palm up, holding a water bottle.",
+            "Let the wrist relax so the bottle lowers slowly.",
+            "Curl the wrist to lift the bottle as high as it goes while the forearm stays on the thigh.",
+            "Finish the count with each hand or both together."
+          ],
+          "coaching_cues": [
+            "Keep the forearm still; only the wrist moves",
+            "Use a light load and many reps"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Lifting the forearm off the thigh.",
+            "Using a weight heavy enough to hurt the wrist."
+          ],
+          "search_aliases": [
+            "wrist curl",
+            "forearm curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bottle-reverse-wrist-curl",
+      "media_key": "ex-4024",
+      "exercise_id": "60000000-0000-4000-8000-000000004024",
+      "release_id": "61000000-0000-4000-8000-000000004024",
+      "media_asset_id": "62000000-0000-4000-8000-000000004024",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "bottle-wrist-tilt"
+        ],
+        "similar": [
+          "bottle-wrist-curl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the load"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الرسغ المعكوس بقارورة ماء",
+          "summary": "تمرين لظاهر الساعد يوازن قوة القبضة، بالكف للأسفل وقارورة ماء أو دمبل خفيف.",
+          "instruction_steps": [
+            "الجلوس ووضع الساعد على الفخذ والرسغ خارج الركبة والكف للأسفل ممسكة بقارورة ماء.",
+            "رفع ظاهر اليد نحو السقف بثني الرسغ للأعلى.",
+            "إنزال القارورة ببطء إلى ما تحت مستوى الساعد قليلاً.",
+            "إكمال العدد بكل يد أو باليدين معاً."
+          ],
+          "coaching_cues": [
+            "الحركة بطيئة في الاتجاهين",
+            "الأصابع تمسك القارورة دون شدّ زائد"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "رفع المرفق للمساعدة.",
+            "إسقاط القارورة بسرعة في النزول."
+          ],
+          "search_aliases": [
+            "ريفيرس ريست كيرل",
+            "تقوية ظهر الساعد"
+          ]
+        },
+        "en": {
+          "name": "Water bottle reverse wrist curl",
+          "summary": "A move for the back of the forearm that balances grip strength: palm down, with a water bottle or light dumbbell.",
+          "instruction_steps": [
+            "Sit with the forearm on the thigh, the wrist past the knee and the palm down, holding a water bottle.",
+            "Lift the back of the hand toward the ceiling by bending the wrist up.",
+            "Lower the bottle slowly to just below the line of the forearm.",
+            "Finish the count with each hand or both together."
+          ],
+          "coaching_cues": [
+            "Move slowly both ways",
+            "Hold the bottle without over-gripping"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Lifting the elbow to help.",
+            "Dropping the bottle fast on the way down."
+          ],
+          "search_aliases": [
+            "reverse wrist curl",
+            "wrist extension"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "table-edge-biceps-hold",
+      "media_key": "ex-4025",
+      "exercise_id": "60000000-0000-4000-8000-000000004025",
+      "release_id": "61000000-0000-4000-8000-000000004025",
+      "media_asset_id": "62000000-0000-4000-8000-000000004025",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "self-resisted-biceps-curl"
+        ],
+        "progression": [],
+        "similar": [
+          "doorframe-biceps-curl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false,
+        "note": "isometric effort: raises blood pressure; coach checks the effort cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثبات العضلة ذات الرأسين تحت الطاولة",
+          "summary": "ثبات للعضلة ذات الرأسين بالسحب لأعلى تحت حافة طاولة ثقيلة دون أن تتحرّك.",
+          "instruction_steps": [
+            "الجلوس أمام طاولة ثقيلة وثابتة ووضع الكفّين تحت حافتها والكفّان للأعلى.",
+            "ثني المرفقين بزاوية قائمة وضمّهما إلى جانبي الجسم.",
+            "السحب للأعلى بقوة متزايدة كأن الطاولة سترتفع، والثبات طوال الوقت.",
+            "الإرخاء تدريجياً في النهاية."
+          ],
+          "coaching_cues": [
+            "القوة تزيد تدريجياً لا فجأة",
+            "الظهر مستقيم والكتفان منخفضتان"
+          ],
+          "breathing_cue": "تنفّس مستمر أثناء الشدّ؛ لا حبس للنفس.",
+          "common_mistakes": [
+            "استخدام طاولة خفيفة قد ترتفع أو تنقلب.",
+            "حبس النفس مع الشدّ."
+          ],
+          "search_aliases": [
+            "ايزومتريك بايسبس",
+            "ثبات الذراع"
+          ]
+        },
+        "en": {
+          "name": "Under-table biceps hold",
+          "summary": "A biceps hold made by pulling up under the edge of a heavy table without moving it.",
+          "instruction_steps": [
+            "Sit at a heavy, stable table and place the palms up under its edge.",
+            "Bend the elbows to a right angle and tuck them to your sides.",
+            "Pull up harder and harder as if lifting the table, and hold for the whole time.",
+            "Ease off gradually at the end."
+          ],
+          "coaching_cues": [
+            "Build the effort gradually, never in a jerk",
+            "Keep the back straight and the shoulders low"
+          ],
+          "breathing_cue": "Keep breathing while you pull; never hold the breath.",
+          "common_mistakes": [
+            "Using a light table that could lift or tip.",
+            "Holding the breath while pulling."
+          ],
+          "search_aliases": [
+            "isometric biceps",
+            "table curl hold"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-wring",
+      "media_key": "ex-4026",
+      "exercise_id": "60000000-0000-4000-8000-000000004026",
+      "release_id": "61000000-0000-4000-8000-000000004026",
+      "media_asset_id": "62000000-0000-4000-8000-000000004026",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "towel-squeeze-hold"
+        ],
+        "progression": [],
+        "similar": [
+          "bottle-wrist-rotation"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the force"
+      },
+      "translations": {
+        "ar": {
+          "name": "عصر المنشفة بالتواء",
+          "summary": "تمرين للساعدين والقبضة بلفّ منشفة في اتجاهين متعاكسين كما تُعصر بعد الغسل.",
+          "instruction_steps": [
+            "إمساك منشفة ملفوفة باليدين أمام الصدر والكفّان للأسفل.",
+            "لفّ اليدين في اتجاهين متعاكسين لعصر المنشفة بأقصى قوة مريحة.",
+            "فكّ اللفّ ثم العصر في الاتجاه المعاكس، وهذا تكرار واحد."
+          ],
+          "coaching_cues": [
+            "المرفقان مثنيان قليلاً وقريبان من الجسم",
+            "العصر بطيء وقوي"
+          ],
+          "breathing_cue": "زفير مع العصر، وشهيق مع الفكّ.",
+          "common_mistakes": [
+            "رفع الكتفين مع اللفّ.",
+            "لفّ سريع بلا قوة."
+          ],
+          "search_aliases": [
+            "تمرين المنشفة للساعد",
+            "عصر المنشفة"
+          ]
+        },
+        "en": {
+          "name": "Towel wring",
+          "summary": "A forearm and grip move: twist a towel in opposite directions as if wringing it out after washing.",
+          "instruction_steps": [
+            "Hold a rolled towel in both hands in front of the chest, palms down.",
+            "Twist the hands in opposite directions to wring the towel as hard as is comfortable.",
+            "Untwist, then wring the other way; that is one rep."
+          ],
+          "coaching_cues": [
+            "Keep the elbows slightly bent and close to the body",
+            "Twist slowly and firmly"
+          ],
+          "breathing_cue": "Breathe out as you wring and in as you untwist.",
+          "common_mistakes": [
+            "Lifting the shoulders as you twist.",
+            "Fast twists with no force."
+          ],
+          "search_aliases": [
+            "towel twist",
+            "wringing towel"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bottle-wrist-rotation",
+      "media_key": "ex-4027",
+      "exercise_id": "60000000-0000-4000-8000-000000004027",
+      "release_id": "61000000-0000-4000-8000-000000004027",
+      "media_asset_id": "62000000-0000-4000-8000-000000004027",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bottle-wrist-curl"
+        ],
+        "progression": [],
+        "similar": [
+          "bottle-wrist-tilt",
+          "towel-wring"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the load"
+      },
+      "translations": {
+        "ar": {
+          "name": "تدوير الساعد بقارورة ماء",
+          "summary": "تقوية لعضلات تدوير الساعد بإمساك قارورة ماء من طرفها ولفّ الكف للأعلى والأسفل.",
+          "instruction_steps": [
+            "الجلوس والساعد على الفخذ والرسغ خارج الركبة وإمساك قارورة ماء من طرفها كالمطرقة.",
+            "لفّ الكف ببطء حتى تتجه للأعلى مع إبقاء الساعد ثابتاً.",
+            "اللفّ في الاتجاه المعاكس حتى تتجه الكف للأسفل؛ ذهاب وإياب تكرار واحد.",
+            "إكمال العدد ثم التبديل؛ العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "كلما ابتعدت اليد عن الثقل صعب التمرين",
+            "الحركة بطيئة ومتحكّم بها"
+          ],
+          "breathing_cue": "تنفّس منتظم مع كل لفّة.",
+          "common_mistakes": [
+            "تحريك المرفق والكتف مع اللفّ.",
+            "إسقاط القارورة بسرعة إلى الجانب."
+          ],
+          "search_aliases": [
+            "تدوير المعصم",
+            "برونيشن وسوبينيشن"
+          ]
+        },
+        "en": {
+          "name": "Water bottle forearm rotation",
+          "summary": "Strengthens the muscles that turn the forearm: hold a water bottle by one end like a hammer and turn the palm up and down.",
+          "instruction_steps": [
+            "Sit with the forearm on the thigh, the wrist past the knee, holding a water bottle by one end like a hammer.",
+            "Turn the palm slowly to face up while the forearm stays still.",
+            "Turn the other way until the palm faces down; there and back is one rep.",
+            "Finish the count, then switch; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Holding further from the weight makes it harder",
+            "Move slowly and under control"
+          ],
+          "breathing_cue": "Breathe steadily with each turn.",
+          "common_mistakes": [
+            "Moving the elbow and shoulder with the turn.",
+            "Letting the bottle drop fast to the side."
+          ],
+          "search_aliases": [
+            "wrist rotation",
+            "forearm pronation supination"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bottle-wrist-tilt",
+      "media_key": "ex-4028",
+      "exercise_id": "60000000-0000-4000-8000-000000004028",
+      "release_id": "61000000-0000-4000-8000-000000004028",
+      "media_asset_id": "62000000-0000-4000-8000-000000004028",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bottle-reverse-wrist-curl"
+        ],
+        "progression": [],
+        "similar": [
+          "bottle-wrist-rotation"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the load"
+      },
+      "translations": {
+        "ar": {
+          "name": "إمالة الرسغ بقارورة ماء",
+          "summary": "تقوية لجانب الساعد عند الإبهام بإمالة قارورة ماء ممسوكة من طرفها إلى الأعلى والأسفل.",
+          "instruction_steps": [
+            "الوقوف والذراع بجانب الجسم وإمساك قارورة ماء من طرفها والجزء الثقيل أمام اليد.",
+            "إمالة الرسغ لرفع طرف القارورة نحو الأعلى دون تحريك المرفق.",
+            "إنزال الطرف ببطء إلى وضع البداية.",
+            "إكمال العدد ثم التبديل؛ العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الذراع مستقيمة والحركة من الرسغ فقط",
+            "مدى صغير ومتحكّم به"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "أرجحة الذراع كلها من الكتف.",
+            "ثقل كبير يجبر على حركة سريعة."
+          ],
+          "search_aliases": [
+            "إمالة المعصم",
+            "رفع الرسغ الجانبي"
+          ]
+        },
+        "en": {
+          "name": "Water bottle wrist tilt",
+          "summary": "Strengthens the thumb side of the forearm by tilting a water bottle held by one end up and down.",
+          "instruction_steps": [
+            "Stand with the arm by your side, holding a water bottle by one end with the heavy part in front of the hand.",
+            "Tilt the wrist to lift the end of the bottle up without moving the elbow.",
+            "Lower the end slowly back to the start.",
+            "Finish the count, then switch; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the arm straight; only the wrist moves",
+            "Use a small, controlled range"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Swinging the whole arm from the shoulder.",
+            "A load so heavy the move turns fast."
+          ],
+          "search_aliases": [
+            "wrist tilt",
+            "radial deviation"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-concentration-curl",
+      "media_key": "ex-4029",
+      "exercise_id": "60000000-0000-4000-8000-000000004029",
+      "release_id": "61000000-0000-4000-8000-000000004029",
+      "media_asset_id": "62000000-0000-4000-8000-000000004029",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dumbbell-biceps-curl"
+        ],
+        "progression": [],
+        "similar": [
+          "dumbbell-hammer-curl"
+        ],
+        "no_equipment_swap": [
+          "towel-biceps-curl"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني التركيز بالدمبل",
+          "summary": "ثني لذراع واحدة جلوساً والمرفق مستند إلى الفخذ، يعزل العضلة ذات الرأسين ويمنع الأرجحة.",
+          "instruction_steps": [
+            "الجلوس على حافة الكنبة والقدمان متباعدتان وإمساك دمبل بيد واحدة.",
+            "إسناد ظهر المرفق إلى باطن الفخذ والذراع ممدودة نحو الأرض.",
+            "ثني المرفق ورفع الدمبل نحو الكتف مع شدّ العضلة في الأعلى.",
+            "الإنزال ببطء حتى الاستقامة، ثم التبديل؛ العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "المرفق لا يتحرّك من مكانه على الفخذ",
+            "الجذع ثابت لا يرتفع مع الدمبل"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "رفع الكتف للمساعدة.",
+            "إسقاط الدمبل بسرعة."
+          ],
+          "search_aliases": [
+            "كونسنتريشن كيرل",
+            "ثني مركز"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell concentration curl",
+          "summary": "A seated one-arm curl with the elbow braced on the thigh; it isolates the biceps and stops swinging.",
+          "instruction_steps": [
+            "Sit on the edge of a sofa with the feet wide and a dumbbell in one hand.",
+            "Brace the back of the elbow against the inner thigh with the arm hanging toward the floor.",
+            "Bend the elbow and lift the dumbbell toward the shoulder, squeezing at the top.",
+            "Lower slowly until straight, then switch; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the elbow fixed on the thigh",
+            "Keep the trunk still as the weight rises"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Hitching the shoulder to help.",
+            "Dropping the dumbbell fast."
+          ],
+          "search_aliases": [
+            "concentration curl",
+            "seated curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-overhead-triceps-extension",
+      "media_key": "ex-4030",
+      "exercise_id": "60000000-0000-4000-8000-000000004030",
+      "release_id": "61000000-0000-4000-8000-000000004030",
+      "media_asset_id": "62000000-0000-4000-8000-000000004030",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-triceps-kickback"
+        ],
+        "no_equipment_swap": [
+          "towel-triceps-extension"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: physio checks the overhead range"
+      },
+      "translations": {
+        "ar": {
+          "name": "مدّ الترايسبس فوق الرأس بالدمبل",
+          "summary": "مدّ للمرفقين فوق الرأس بدمبل واحد باليدين، يقوّي خلف الذراع في مداه الطويل.",
+          "instruction_steps": [
+            "الوقوف أو الجلوس مستقيماً وإمساك دمبل واحد باليدين فوق الرأس والذراعان ممدودتان.",
+            "ثني المرفقين لإنزال الدمبل خلف الرأس ببطء والمرفقان يشيران للأمام.",
+            "مدّ المرفقين لرفع الدمبل فوق الرأس من جديد."
+          ],
+          "coaching_cues": [
+            "المرفقان قريبان من الرأس",
+            "البطن مشدود والقفص الصدري منخفض"
+          ],
+          "breathing_cue": "شهيق مع الإنزال، وزفير مع الرفع.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر.",
+            "فتح المرفقين للجانبين."
+          ],
+          "search_aliases": [
+            "ترايسبس فوق الرأس",
+            "اوفرهيد اكستنشن"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell overhead triceps extension",
+          "summary": "An overhead elbow extension with one dumbbell in both hands; it trains the back of the arm in its long range.",
+          "instruction_steps": [
+            "Stand or sit tall holding one dumbbell in both hands overhead with the arms straight.",
+            "Bend the elbows to lower the dumbbell slowly behind the head, elbows pointing forward.",
+            "Straighten the elbows to lift the dumbbell overhead again."
+          ],
+          "coaching_cues": [
+            "Keep the elbows close to the head",
+            "Brace the belly and keep the ribs down"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you lift.",
+          "common_mistakes": [
+            "Arching the lower back.",
+            "Flaring the elbows out to the sides."
+          ],
+          "search_aliases": [
+            "overhead triceps extension",
+            "french press"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-zottman-curl",
+      "media_key": "ex-4031",
+      "exercise_id": "60000000-0000-4000-8000-000000004031",
+      "release_id": "61000000-0000-4000-8000-000000004031",
+      "media_asset_id": "62000000-0000-4000-8000-000000004031",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "forearms",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dumbbell-hammer-curl"
+        ],
+        "progression": [],
+        "similar": [
+          "dumbbell-biceps-curl"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني زوتمان بالدمبل",
+          "summary": "ثني يصعد بالكفّين للأعلى وينزل بهما للأسفل، فيعمل الساعد والعضلة ذات الرأسين في الاتجاهين.",
+          "instruction_steps": [
+            "الوقوف ودمبل في كل يد والكفّان للأمام.",
+            "ثني المرفقين ورفع الدمبل نحو الكتفين.",
+            "لفّ الكفّين في الأعلى حتى تتجها للأسفل.",
+            "الإنزال ببطء بالكفّين للأسفل، ثم لفّهما للأمام في الأسفل."
+          ],
+          "coaching_cues": [
+            "النزول بطيء لأن الساعد يحمل الوزن",
+            "المرفقان ثابتان بجانب الجسم"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع النزول البطيء.",
+          "common_mistakes": [
+            "اللفّ في منتصف الطريق بدل الأعلى.",
+            "أرجحة الجسم."
+          ],
+          "search_aliases": [
+            "زوتمان كيرل",
+            "ثني مقلوب"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell Zottman curl",
+          "summary": "A curl that goes up palms up and comes down palms down, so the forearms and biceps work both ways.",
+          "instruction_steps": [
+            "Stand with a dumbbell in each hand and the palms facing forward.",
+            "Bend the elbows and lift the dumbbells toward the shoulders.",
+            "At the top, turn the palms to face down.",
+            "Lower slowly with the palms down, then turn them forward at the bottom."
+          ],
+          "coaching_cues": [
+            "Lower slowly; the forearms carry the load",
+            "Keep the elbows fixed at your sides"
+          ],
+          "breathing_cue": "Breathe out as you lift and in on the slow way down.",
+          "common_mistakes": [
+            "Turning halfway instead of at the top.",
+            "Swinging the body."
+          ],
+          "search_aliases": [
+            "zottman curl",
+            "twist curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-floor-triceps-extension",
+      "media_key": "ex-4032",
+      "exercise_id": "60000000-0000-4000-8000-000000004032",
+      "release_id": "61000000-0000-4000-8000-000000004032",
+      "media_asset_id": "62000000-0000-4000-8000-000000004032",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        },
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-overhead-triceps-extension"
+        ],
+        "no_equipment_swap": [
+          "kneeling-triceps-extension"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "مدّ الترايسبس مستلقياً بالدمبل",
+          "summary": "مدّ للمرفقين مستلقياً على الأرض، والأرض تحمي الكتفين وتحدّ المدى.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان ودمبل في كل يد فوق الصدر والذراعان ممدودتان.",
+            "ثني المرفقين لإنزال الدمبل ببطء نحو جانبي الرأس والذراع العليا ثابتة.",
+            "مدّ المرفقين لإعادة الدمبل فوق الصدر."
+          ],
+          "coaching_cues": [
+            "الذراع العليا عمودية ولا تتحرّك",
+            "النزول بطيء ومتحكّم به قرب الرأس"
+          ],
+          "breathing_cue": "شهيق مع الإنزال، وزفير مع المدّ.",
+          "common_mistakes": [
+            "تحريك الكتفين مع المرفقين.",
+            "إسقاط الدمبل بسرعة نحو الرأس."
+          ],
+          "search_aliases": [
+            "سكل كراشر",
+            "ترايسبس مستلقي"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell floor triceps extension",
+          "summary": "A lying elbow extension on the floor; the floor protects the shoulders and limits the range.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and a dumbbell in each hand above the chest, arms straight.",
+            "Bend the elbows to lower the dumbbells slowly beside the head while the upper arms stay still.",
+            "Straighten the elbows to bring the dumbbells back above the chest."
+          ],
+          "coaching_cues": [
+            "Keep the upper arms vertical and still",
+            "Lower slowly and with control near the head"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you straighten.",
+          "common_mistakes": [
+            "Moving the shoulders with the elbows.",
+            "Dropping the dumbbells fast toward the head."
+          ],
+          "search_aliases": [
+            "skull crusher",
+            "lying triceps extension"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "counter-triceps-extension",
+      "media_key": "ex-4034",
+      "exercise_id": "60000000-0000-4000-8000-000000004034",
+      "release_id": "61000000-0000-4000-8000-000000004034",
+      "media_asset_id": "62000000-0000-4000-8000-000000004034",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "wall-triceps-press"
+        ],
+        "progression": [
+          "kneeling-triceps-extension"
+        ],
+        "similar": [
+          "incline-push-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist load: physio checks the angle"
+      },
+      "translations": {
+        "ar": {
+          "name": "مدّ الترايسبس على حافة الكاونتر",
+          "summary": "مدّ بوزن الجسم لخلف الذراع على حافة كاونتر المطبخ، أصعب من الحائط وأسهل من الأرض.",
+          "instruction_steps": [
+            "وضع الكفّين على حافة كاونتر ثابت بعرض الكتفين والرجوع بالقدمين حتى يميل الجسم مستقيماً.",
+            "ثني المرفقين لإنزال الجبهة نحو ما تحت الحافة والمرفقان يشيران للأسفل.",
+            "مدّ المرفقين والدفع بالكفّين للعودة إلى وضع البداية."
+          ],
+          "coaching_cues": [
+            "الجسم مستقيم من الكعبين إلى الرأس",
+            "المرفقان يبقيان ضيّقين"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "تحويل الحركة إلى ضغط صدر بفتح المرفقين.",
+            "ترك الوركين يهبطان."
+          ],
+          "search_aliases": [
+            "ترايسبس على الكاونتر",
+            "تمرين خلف الذراع بوزن الجسم"
+          ]
+        },
+        "en": {
+          "name": "Counter triceps extension",
+          "summary": "A bodyweight triceps move on the edge of a kitchen counter; harder than the wall and easier than the floor.",
+          "instruction_steps": [
+            "Place the hands shoulder-width on the edge of a stable counter and walk the feet back so the body leans in a straight line.",
+            "Bend the elbows to lower the forehead toward just below the edge, elbows pointing down.",
+            "Straighten the elbows and press through the hands back to the start."
+          ],
+          "coaching_cues": [
+            "Keep the body straight from heels to head",
+            "Keep the elbows narrow"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you press.",
+          "common_mistakes": [
+            "Turning it into a chest press by flaring the elbows.",
+            "Letting the hips sag."
+          ],
+          "search_aliases": [
+            "incline triceps extension",
+            "bodyweight skull crusher"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "straight-leg-sofa-dip",
+      "media_key": "ex-4035",
+      "exercise_id": "60000000-0000-4000-8000-000000004035",
+      "release_id": "61000000-0000-4000-8000-000000004035",
+      "media_asset_id": "62000000-0000-4000-8000-000000004035",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "sofa-triceps-dip"
+        ],
+        "progression": [
+          "single-leg-sofa-dip"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: physio checks the depth; a stable sofa or step only (SC1)"
+      },
+      "translations": {
+        "ar": {
+          "name": "غطس الكنبة بساقين ممدودتين",
+          "summary": "غطس على حافة كنبة ثابتة والساقان ممدودتان، فيحمل الذراعان وزناً أكبر.",
+          "instruction_steps": [
+            "الجلوس على حافة كنبة ثابتة أو درجة والكفّان بجانب الوركين والأصابع للأمام.",
+            "تقديم الوركين عن الحافة ومدّ الساقين والارتكاز على الكعبين.",
+            "ثني المرفقين نحو الخلف لخفض الوركين بقدر ما تسمح الكتفان دون ألم.",
+            "الدفع بالكفّين لمدّ المرفقين والعودة إلى الأعلى."
+          ],
+          "coaching_cues": [
+            "الظهر قريب من الحافة طوال الحركة",
+            "الصدر مرفوع والكتفان بعيدتان عن الأذنين"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود.",
+          "common_mistakes": [
+            "هبوط عميق يدفع الكتفين للأمام.",
+            "دفع الأرض بالكعبين بدل الذراعين."
+          ],
+          "search_aliases": [
+            "ديبس ساقين ممدودة",
+            "غطس متقدم على الكنبة"
+          ]
+        },
+        "en": {
+          "name": "Straight-leg sofa dip",
+          "summary": "A dip on the edge of a stable sofa with the legs straight, so the arms carry more of the body.",
+          "instruction_steps": [
+            "Sit on the edge of a stable sofa or a step with the hands beside the hips, fingers forward.",
+            "Walk the hips off the edge and straighten the legs, resting on the heels.",
+            "Bend the elbows straight back to lower the hips as far as the shoulders allow without pain.",
+            "Press through the hands to straighten the elbows and rise."
+          ],
+          "coaching_cues": [
+            "Keep the back close to the edge throughout",
+            "Keep the chest up and the shoulders away from the ears"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you rise.",
+          "common_mistakes": [
+            "Dipping so deep the shoulders roll forward.",
+            "Pushing with the heels instead of the arms."
+          ],
+          "search_aliases": [
+            "straight leg dip",
+            "advanced couch dip"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "straight-leg-floor-dip",
+      "media_key": "ex-4036",
+      "exercise_id": "60000000-0000-4000-8000-000000004036",
+      "release_id": "61000000-0000-4000-8000-000000004036",
+      "media_asset_id": "62000000-0000-4000-8000-000000004036",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "floor-triceps-dip"
+        ],
+        "progression": [],
+        "similar": [
+          "straight-leg-sofa-dip"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: physio checks the depth"
+      },
+      "translations": {
+        "ar": {
+          "name": "غطس الأرض بساقين ممدودتين",
+          "summary": "غطس من الجلوس على الأرض والساقان ممدودتان، يحتاج إلى رفع الجسم كله فوق الكفّين.",
+          "instruction_steps": [
+            "الجلوس على الأرض والساقان ممدودتان ووضع الكفّين خلف الوركين والأصابع نحو القدمين.",
+            "رفع الوركين عن الأرض بالضغط على الكفّين والكعبين حتى يستقيم الجسم.",
+            "ثني المرفقين نحو الخلف لخفض الوركين قرب الأرض دون لمسها.",
+            "مدّ المرفقين للعودة إلى الأعلى مع بقاء الوركين مرفوعين."
+          ],
+          "coaching_cues": [
+            "الوركان مرفوعان طوال المجموعة",
+            "المرفقان يتجهان للخلف"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "الجلوس على الأرض بين التكرارات.",
+            "تقريب الكتفين من الأذنين."
+          ],
+          "search_aliases": [
+            "ديبس أرضي متقدم",
+            "غطس أرضي بساقين ممدودة"
+          ]
+        },
+        "en": {
+          "name": "Straight-leg floor dip",
+          "summary": "A dip from sitting on the floor with straight legs; the whole body has to lift over the hands.",
+          "instruction_steps": [
+            "Sit on the floor with the legs straight and the hands behind the hips, fingers toward the feet.",
+            "Lift the hips by pressing into the hands and heels until the body is straight.",
+            "Bend the elbows straight back to lower the hips close to the floor without touching it.",
+            "Straighten the elbows to rise while the hips stay lifted."
+          ],
+          "coaching_cues": [
+            "Keep the hips up for the whole set",
+            "Point the elbows back"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you press.",
+          "common_mistakes": [
+            "Sitting down between reps.",
+            "Shrugging the shoulders toward the ears."
+          ],
+          "search_aliases": [
+            "straight leg floor dip",
+            "reverse plank dip"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "doorframe-biceps-curl",
+      "media_key": "ex-4037",
+      "exercise_id": "60000000-0000-4000-8000-000000004037",
+      "release_id": "61000000-0000-4000-8000-000000004037",
+      "media_asset_id": "62000000-0000-4000-8000-000000004037",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "back",
+          "role": "secondary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "towel-biceps-curl"
+        ],
+        "progression": [
+          "single-arm-doorframe-curl"
+        ],
+        "similar": [
+          "table-edge-biceps-hold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": false
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني الذراعين على إطار الباب",
+          "summary": "ثني بوزن الجسم: الإمساك بإطار باب متين والميل للخلف ثم سحب الجسم بثني المرفقين.",
+          "instruction_steps": [
+            "الوقوف داخل باب مفتوح ومتين وإمساك الإطار باليدين بارتفاع الصدر والكفّان للأعلى أو متقابلتان.",
+            "تقديم القدمين قليلاً والميل للخلف حتى تستقيم الذراعان والجسم مستقيم.",
+            "ثني المرفقين لسحب الجسم نحو الإطار مع بقاء المرفقين للأسفل.",
+            "العودة ببطء حتى استقامة الذراعين."
+          ],
+          "coaching_cues": [
+            "كلما تقدّمت القدمان زادت الصعوبة",
+            "الحركة من المرفقين لا من الظهر"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع العودة.",
+          "common_mistakes": [
+            "قبضة ضعيفة تنزلق عن الإطار.",
+            "ثني الوركين بدل سحب الذراعين."
+          ],
+          "search_aliases": [
+            "كيرل بالباب",
+            "بايسبس بوزن الجسم"
+          ]
+        },
+        "en": {
+          "name": "Doorframe biceps curl",
+          "summary": "A bodyweight curl: hold a sturdy doorframe, lean back, then pull the body in by bending the elbows.",
+          "instruction_steps": [
+            "Stand in an open, sturdy doorway and grip the frame with both hands at chest height, palms up or facing each other.",
+            "Step the feet in a little and lean back until the arms are straight and the body is straight.",
+            "Bend the elbows to pull the body toward the frame, keeping the elbows down.",
+            "Return slowly until the arms are straight."
+          ],
+          "coaching_cues": [
+            "Feet further in makes it harder",
+            "Move from the elbows, not the back"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you return.",
+          "common_mistakes": [
+            "A loose grip that slips on the frame.",
+            "Bending at the hips instead of pulling with the arms."
+          ],
+          "search_aliases": [
+            "door curl",
+            "bodyweight biceps curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "kneeling-triceps-extension",
+      "media_key": "ex-4038",
+      "exercise_id": "60000000-0000-4000-8000-000000004038",
+      "release_id": "61000000-0000-4000-8000-000000004038",
+      "media_asset_id": "62000000-0000-4000-8000-000000004038",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "counter-triceps-extension"
+        ],
+        "progression": [
+          "plank-triceps-extension",
+          "sphinx-push-up"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and knee load: physio checks the angle and a kneeling pad"
+      },
+      "translations": {
+        "ar": {
+          "name": "مدّ الترايسبس على الركبتين",
+          "summary": "مدّ لخلف الذراع على الأرض من وضع الركبتين: من الكفّين إلى الساعدين ثم العودة.",
+          "instruction_steps": [
+            "الارتكاز على الركبتين والكفّين أمام الكتفين قليلاً والجسم مستقيم من الركبتين إلى الرأس.",
+            "ثني المرفقين لإنزال الساعدين ببطء حتى يلامسا الأرض.",
+            "الضغط بالكفّين لمدّ المرفقين ورفع الساعدين عن الأرض."
+          ],
+          "coaching_cues": [
+            "الوركان على خط الجسم",
+            "المرفقان يشيران للخلف"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "سقوط الساعدين بقوة على الأرض.",
+            "رفع الوركين لتسهيل الحركة."
+          ],
+          "search_aliases": [
+            "سكل كراشر بوزن الجسم",
+            "ترايسبس على الأرض"
+          ]
+        },
+        "en": {
+          "name": "Kneeling triceps extension",
+          "summary": "A floor move for the back of the arm from the knees: from the hands to the forearms and back.",
+          "instruction_steps": [
+            "Kneel with the hands a little ahead of the shoulders and the body straight from knees to head.",
+            "Bend the elbows to lower the forearms slowly until they touch the floor.",
+            "Press through the hands to straighten the elbows and lift the forearms off the floor."
+          ],
+          "coaching_cues": [
+            "Keep the hips in line with the body",
+            "Point the elbows back"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you press.",
+          "common_mistakes": [
+            "Dropping the forearms hard onto the floor.",
+            "Piking the hips to make it easier."
+          ],
+          "search_aliases": [
+            "bodyweight skull crusher",
+            "floor triceps extension"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-triceps-extension",
+      "media_key": "ex-4039",
+      "exercise_id": "60000000-0000-4000-8000-000000004039",
+      "release_id": "61000000-0000-4000-8000-000000004039",
+      "media_asset_id": "62000000-0000-4000-8000-000000004039",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "wall-triceps-press"
+        ],
+        "progression": [],
+        "similar": [
+          "dumbbell-overhead-triceps-extension"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: physio checks the overhead range"
+      },
+      "translations": {
+        "ar": {
+          "name": "مدّ الترايسبس بالمنشفة خلف الظهر",
+          "summary": "مدّ لذراع فوق الرأس بمنشفة خلف الظهر، والذراع السفلى تقاوم فتضبط الصعوبة.",
+          "instruction_steps": [
+            "إمساك طرف منشفة بيد فوق الرأس والمرفق مثني، وإمساك الطرف الآخر باليد الأخرى أسفل الظهر.",
+            "مدّ المرفق العلوي ورفع اليد نحو السقف بينما تسحب اليد السفلى المنشفة للأسفل.",
+            "ثني المرفق ببطء والعودة مع بقاء المقاومة.",
+            "إكمال العدد ثم تبديل الذراعين؛ العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "المرفق العلوي يشير للأعلى قرب الرأس",
+            "المقاومة كافية لإبطاء الحركة"
+          ],
+          "breathing_cue": "زفير مع المدّ، وشهيق مع الثني.",
+          "common_mistakes": [
+            "ترك المرفق العلوي ينفتح للجانب.",
+            "تقويس الظهر لدفع اليد."
+          ],
+          "search_aliases": [
+            "ترايسبس بالمنشفة",
+            "تمرين خلف الذراع بالفوطة"
+          ]
+        },
+        "en": {
+          "name": "Towel triceps extension",
+          "summary": "An overhead extension with a towel behind the back; the lower hand resists and sets the difficulty.",
+          "instruction_steps": [
+            "Hold one end of a towel overhead with the elbow bent and the other end behind the low back with the other hand.",
+            "Straighten the top elbow and reach the hand to the ceiling while the lower hand pulls the towel down.",
+            "Bend the elbow slowly and return while keeping the resistance.",
+            "Finish the count, then switch arms; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Point the top elbow up close to the head",
+            "Resist enough to slow the move"
+          ],
+          "breathing_cue": "Breathe out as you straighten and in as you bend.",
+          "common_mistakes": [
+            "Letting the top elbow drift out to the side.",
+            "Arching the back to push the hand up."
+          ],
+          "search_aliases": [
+            "towel triceps",
+            "self resisted triceps extension"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sphinx-push-up",
+      "media_key": "ex-4041",
+      "exercise_id": "60000000-0000-4000-8000-000000004041",
+      "release_id": "61000000-0000-4000-8000-000000004041",
+      "media_asset_id": "62000000-0000-4000-8000-000000004041",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "kneeling-triceps-extension"
+        ],
+        "progression": [],
+        "similar": [
+          "plank-triceps-extension"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: physio checks; advanced triceps load on the elbows"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضغط أبو الهول",
+          "summary": "من البلانك على الساعدين إلى البلانك على الكفّين بمدّ المرفقين فقط، تمرين قوي لخلف الذراع.",
+          "instruction_steps": [
+            "البدء ببلانك على الساعدين والمرفقان تحت الكتفين والقدمان بعرض الوركين.",
+            "الضغط بالكفّين لرفع الساعدين عن الأرض ومدّ المرفقين حتى البلانك على الكفّين.",
+            "ثني المرفقين ببطء لإنزال الساعدين إلى الأرض من جديد."
+          ],
+          "coaching_cues": [
+            "الجسم مستقيم ولا يهبط الوركان",
+            "الكفّان متقدّمتان قليلاً عن الكتفين"
+          ],
+          "breathing_cue": "زفير مع الدفع للأعلى، وشهيق مع النزول.",
+          "common_mistakes": [
+            "رفع الوركين عالياً لتسهيل الدفع.",
+            "سقوط الساعدين على الأرض."
+          ],
+          "search_aliases": [
+            "سفينكس بوش أب",
+            "ضغط الساعدين"
+          ]
+        },
+        "en": {
+          "name": "Sphinx push-up",
+          "summary": "From a forearm plank to a hand plank by straightening the elbows only; a strong move for the back of the arm.",
+          "instruction_steps": [
+            "Start in a forearm plank with the elbows under the shoulders and the feet hip-width apart.",
+            "Press through the palms to lift the forearms and straighten the elbows into a hand plank.",
+            "Bend the elbows slowly to lower the forearms back to the floor."
+          ],
+          "coaching_cues": [
+            "Keep the body straight with no sagging hips",
+            "Place the hands a little ahead of the shoulders"
+          ],
+          "breathing_cue": "Breathe out as you press up and in as you lower.",
+          "common_mistakes": [
+            "Piking the hips high to make the press easier.",
+            "Dropping the forearms onto the floor."
+          ],
+          "search_aliases": [
+            "sphinx push up",
+            "forearm to hand push-up"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "plank-triceps-extension",
+      "media_key": "ex-4042",
+      "exercise_id": "60000000-0000-4000-8000-000000004042",
+      "release_id": "61000000-0000-4000-8000-000000004042",
+      "media_asset_id": "62000000-0000-4000-8000-000000004042",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "kneeling-triceps-extension"
+        ],
+        "progression": [],
+        "similar": [
+          "sphinx-push-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: physio checks; advanced triceps load on the elbows"
+      },
+      "translations": {
+        "ar": {
+          "name": "مدّ الترايسبس في البلانك",
+          "summary": "مدّ لخلف الذراع من البلانك الكامل بالكفّين متقدّمتين: إنزال الساعدين ثم الدفع بالمرفقين فقط.",
+          "instruction_steps": [
+            "البدء ببلانك على الكفّين والكفّان متقدّمتان قليلاً عن الكتفين والجسم مستقيم.",
+            "ثني المرفقين لإنزال الساعدين بتحكّم حتى يلامسا الأرض.",
+            "الضغط بالكفّين لمدّ المرفقين والعودة إلى البلانك على الكفّين."
+          ],
+          "coaching_cues": [
+            "البطن والأرداف مشدودة طوال الحركة",
+            "الوزن يتقدّم فوق اليدين قليلاً"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الدفع.",
+          "common_mistakes": [
+            "هبوط الوركين نحو الأرض.",
+            "دفع الأرض بالكتفين بدل المرفقين."
+          ],
+          "search_aliases": [
+            "سكل كراشر بلانك",
+            "ترايسبس بلانك"
+          ]
+        },
+        "en": {
+          "name": "Plank triceps extension",
+          "summary": "A back-of-the-arm move from a full plank with the hands forward: lower to the forearms, then press back with the elbows only.",
+          "instruction_steps": [
+            "Start in a hand plank with the hands a little ahead of the shoulders and the body straight.",
+            "Bend the elbows to lower the forearms under control until they touch the floor.",
+            "Press through the hands to straighten the elbows and return to the hand plank."
+          ],
+          "coaching_cues": [
+            "Keep the abs and glutes tight throughout",
+            "Shift the weight slightly forward over the hands"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you press.",
+          "common_mistakes": [
+            "Letting the hips sag toward the floor.",
+            "Pushing with the shoulders instead of the elbows."
+          ],
+          "search_aliases": [
+            "plank skull crusher",
+            "bodyweight triceps extension"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-leg-sofa-dip",
+      "media_key": "ex-4043",
+      "exercise_id": "60000000-0000-4000-8000-000000004043",
+      "release_id": "61000000-0000-4000-8000-000000004043",
+      "media_asset_id": "62000000-0000-4000-8000-000000004043",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "triceps",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "straight-leg-sofa-dip"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: physio checks the depth; a stable sofa or step only (SC1)"
+      },
+      "translations": {
+        "ar": {
+          "name": "غطس الكنبة على ساق واحدة",
+          "summary": "غطس على حافة كنبة ثابتة والساقان ممدودتان وقدم واحدة مرفوعة، فيزيد الحمل على الذراعين.",
+          "instruction_steps": [
+            "الجلوس على حافة كنبة ثابتة أو درجة والكفّان بجانب الوركين ومدّ الساقين والارتكاز على الكعبين.",
+            "رفع قدم واحدة عن الأرض وإبقاؤها ممدودة.",
+            "ثني المرفقين نحو الخلف لخفض الوركين بقدر ما تسمح الكتفان، ثم الدفع للأعلى.",
+            "إكمال العدد ثم تبديل الساق المرفوعة وتكراره؛ العدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الوركان قريبان من الحافة",
+            "الساق المرفوعة لا تتأرجح"
+          ],
+          "breathing_cue": "شهيق مع النزول، وزفير مع الصعود.",
+          "common_mistakes": [
+            "دوران الحوض إلى جهة الساق المرفوعة.",
+            "نزول عميق يؤلم مقدّمة الكتف."
+          ],
+          "search_aliases": [
+            "ديبس ساق واحدة",
+            "غطس متقدم"
+          ]
+        },
+        "en": {
+          "name": "Single-leg sofa dip",
+          "summary": "A dip on the edge of a stable sofa with straight legs and one foot raised, which loads the arms more.",
+          "instruction_steps": [
+            "Sit on the edge of a stable sofa or a step with the hands beside the hips, legs straight on the heels.",
+            "Lift one foot off the floor and keep that leg straight.",
+            "Bend the elbows straight back to lower the hips as far as the shoulders allow, then press up.",
+            "Finish the count, then switch the raised leg and repeat; the count is per leg."
+          ],
+          "coaching_cues": [
+            "Keep the hips close to the edge",
+            "Keep the raised leg from swinging"
+          ],
+          "breathing_cue": "Breathe in as you lower and out as you rise.",
+          "common_mistakes": [
+            "Twisting the pelvis toward the raised leg.",
+            "Dipping so deep the front of the shoulder hurts."
+          ],
+          "search_aliases": [
+            "single leg dip",
+            "one leg bench dip"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-arm-doorframe-curl",
+      "media_key": "ex-4044",
+      "exercise_id": "60000000-0000-4000-8000-000000004044",
+      "release_id": "61000000-0000-4000-8000-000000004044",
+      "media_asset_id": "62000000-0000-4000-8000-000000004044",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "biceps",
+          "role": "primary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "doorframe-biceps-curl"
+        ],
+        "progression": [],
+        "similar": [
+          "chin-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: physio checks; grip and frame safety"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثني ذراع واحدة على إطار الباب",
+          "summary": "ثني بوزن الجسم بذراع واحدة على إطار باب متين، مع مقاومة دوران الجذع.",
+          "instruction_steps": [
+            "الوقوف بجانب إطار باب متين وإمساكه بيد واحدة بارتفاع الصدر والكف للأعلى أو للداخل.",
+            "تقديم القدمين قليلاً والميل للخلف والجانب حتى تستقيم الذراع.",
+            "ثني المرفق لسحب الجسم نحو الإطار دون أن يدور الجذع.",
+            "العودة ببطء، ثم التبديل؛ العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الجذع مشدود ومستقيم أثناء السحب",
+            "تقليل الميل إن انهارت الحركة"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع العودة.",
+          "common_mistakes": [
+            "لفّ الجذع للمساعدة في السحب.",
+            "الإفلات قبل أن تثبت القدمان."
+          ],
+          "search_aliases": [
+            "كيرل ذراع واحدة بالباب",
+            "بايسبس ذراع واحدة بدون أدوات"
+          ]
+        },
+        "en": {
+          "name": "Single-arm doorframe curl",
+          "summary": "A one-arm bodyweight curl on a sturdy doorframe that also asks the trunk not to twist.",
+          "instruction_steps": [
+            "Stand beside a sturdy doorframe and grip it with one hand at chest height, palm up or facing in.",
+            "Step the feet in a little and lean back and away until the arm is straight.",
+            "Bend the elbow to pull the body toward the frame without letting the trunk rotate.",
+            "Return slowly, then switch; the count is per arm."
+          ],
+          "coaching_cues": [
+            "Keep the trunk braced and straight as you pull",
+            "Lean less if the movement breaks down"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you return.",
+          "common_mistakes": [
+            "Twisting the trunk to help the pull.",
+            "Letting go before the feet are set."
+          ],
+          "search_aliases": [
+            "one arm door curl",
+            "single arm bodyweight curl"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fingertip-plank-hold",
+      "media_key": "ex-4045",
+      "exercise_id": "60000000-0000-4000-8000-000000004045",
+      "release_id": "61000000-0000-4000-8000-000000004045",
+      "media_asset_id": "62000000-0000-4000-8000-000000004045",
+      "area": "arm",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 10,
+        "seconds": 15
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "plank",
+          "towel-squeeze-hold"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and finger load: physio checks; advanced, from the knees first"
+      },
+      "translations": {
+        "ar": {
+          "name": "بلانك على أطراف الأصابع",
+          "summary": "ثبات بلانك على أطراف الأصابع يقوّي الأصابع والساعدين، ويبدأ من الركبتين عند الحاجة.",
+          "instruction_steps": [
+            "الارتكاز على الركبتين ووضع أطراف الأصابع على الأرض تحت الكتفين والأصابع متباعدة ومقوّسة قليلاً.",
+            "رفع راحة اليد عن الأرض والضغط بأطراف الأصابع.",
+            "مدّ الساقين إلى بلانك كامل أو البقاء على الركبتين، والثبات طوال الوقت."
+          ],
+          "coaching_cues": [
+            "الأصابع مقوّسة لا مسطّحة",
+            "الإنهاء عند أول ألم في المفاصل"
+          ],
+          "breathing_cue": "تنفّس منتظم طوال الثبات.",
+          "common_mistakes": [
+            "انهيار الأصابع حتى تلامس الراحة الأرض.",
+            "البدء من البلانك الكامل دون تدرّج."
+          ],
+          "search_aliases": [
+            "بلانك الأصابع",
+            "تقوية الأصابع"
+          ]
+        },
+        "en": {
+          "name": "Fingertip plank hold",
+          "summary": "A plank held on the fingertips that strengthens the fingers and forearms; start from the knees if needed.",
+          "instruction_steps": [
+            "Kneel and place the fingertips on the floor under the shoulders, fingers spread and slightly arched.",
+            "Lift the palms off the floor and press through the fingertips.",
+            "Straighten the legs into a full plank or stay on the knees, and hold for the whole time."
+          ],
+          "coaching_cues": [
+            "Keep the fingers arched, not flat",
+            "Stop at the first joint pain"
+          ],
+          "breathing_cue": "Breathe steadily through the hold.",
+          "common_mistakes": [
+            "Letting the fingers collapse until the palms touch.",
+            "Starting from a full plank without building up."
+          ],
+          "search_aliases": [
+            "fingertip plank",
+            "finger strength hold"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4590 @@
+{
+  "format": 2,
+  "shard": "back",
+  "row": "CNT4c",
+  "id_block": {
+    "from": 3001,
+    "to": 3999
+  },
+  "content_version": "2.0.0",
+  "locales": [
+    "ar",
+    "en"
+  ],
+  "review": {
+    "status": "unapproved"
+  },
+  "change_note": "CNT4c (RFC-0009 §B.1, §D.1): 44 new back exercises, ex-3001 ... ex-3044: 5 warm-ups, 7 stretches and 32 training moves; 20 beginner, 16 intermediate and 8 advanced; 35 equipment-free. AZM wrote every name, step, cue, breathing cue, mistake and alias; nothing is copied from the design reference or any other app. AI-drafted; unapproved until the coach and the physiotherapist sign (§E).",
+  "notes": [
+    "Includes the CONTENT_PLAN_V2 §3.2 pull slugs (prone-y-t-w, reverse-snow-angel, towel-door-row), §3.3 band-pull-apart, and the spine mobility and cool-down slugs cat-cow and childs-pose. Other rows must not author these slugs.",
+    "Every entry is area back, so every entry is flagged physio_required (RFC-0009 §E). No entry is high impact.",
+    "Household fixtures (door, doorframe, table, sofa, towel, stable step) are named in the steps with a safety step; no new equipment code (RFC-0009 Q-10)."
+  ],
+  "entries": [
+    {
+      "slug": "cat-cow",
+      "media_key": "ex-3001",
+      "exercise_id": "60000000-0000-4000-8000-000000003001",
+      "release_id": "61000000-0000-4000-8000-000000003001",
+      "media_asset_id": "62000000-0000-4000-8000-000000003001",
+      "area": "back",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "back",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "pelvic-tilt"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "spinal flexion and extension: the physiotherapist checks the range cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "القطة والبقرة",
+          "summary": "إحماء على أربع يحرّك العمود الفقري كله بين التقويس والانحناء بإيقاع هادئ.",
+          "instruction_steps": [
+            "الارتكاز على اليدين والركبتين، الكفّان تحت الكتفين والركبتان تحت الوركين.",
+            "خفض البطن ورفع الصدر والنظر قليلاً إلى الأمام دون ضغط على الرقبة.",
+            "تقويس الظهر نحو السقف ودفع الأرض بالكفّين مع إرخاء الرأس.",
+            "التنقل بين الوضعين ببطء فقرة بعد فقرة."
+          ],
+          "coaching_cues": [
+            "الحركة تبدأ من الحوض وتصعد إلى الرأس",
+            "المرفقان ممدودان دون قفل"
+          ],
+          "breathing_cue": "شهيق مع خفض البطن، وزفير مع تقويس الظهر.",
+          "common_mistakes": [
+            "تحريك الرقبة وحدها دون باقي الظهر.",
+            "الانتقال بسرعة وأرجحة."
+          ],
+          "search_aliases": [
+            "كات كاو",
+            "القط والبقرة"
+          ]
+        },
+        "en": {
+          "name": "Cat-cow",
+          "summary": "An all-fours warm-up that moves the whole spine between arching and rounding at a calm pace.",
+          "instruction_steps": [
+            "Kneel on all fours with the hands under the shoulders and the knees under the hips.",
+            "Let the belly sink and lift the chest, looking slightly forward without straining the neck.",
+            "Round the back toward the ceiling, pushing the floor away and letting the head relax.",
+            "Move between the two shapes slowly, one segment at a time."
+          ],
+          "coaching_cues": [
+            "Start each wave from the pelvis and finish at the head",
+            "Keep the elbows long but not locked"
+          ],
+          "breathing_cue": "Breathe in as the belly sinks and out as the back rounds.",
+          "common_mistakes": [
+            "Moving only the neck instead of the whole back.",
+            "Rushing and swinging between the shapes."
+          ],
+          "search_aliases": [
+            "cat cow",
+            "cat camel"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "thread-the-needle",
+      "media_key": "ex-3002",
+      "exercise_id": "60000000-0000-4000-8000-000000003002",
+      "release_id": "61000000-0000-4000-8000-000000003002",
+      "media_asset_id": "62000000-0000-4000-8000-000000003002",
+      "area": "back",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "side-lying-open-book"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "thoracic rotation: the physiotherapist checks the range cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "إدخال الخيط في الإبرة",
+          "summary": "إحماء دوراني على أربع يفتح أعلى الظهر ويهيّئ الكتفين لتمارين السحب.",
+          "instruction_steps": [
+            "الارتكاز على اليدين والركبتين مع ظهر مستوٍ.",
+            "تمرير ذراع تحت الجسم نحو الجهة المقابلة حتى يقترب الكتف من الأرض.",
+            "العودة ورفع الذراع نفسها نحو السقف مع لفّ الصدر ومتابعة اليد بالنظر.",
+            "إكمال التكرارات ثم التبديل، والعدد لكل جهة."
+          ],
+          "coaching_cues": [
+            "الدوران من منتصف الظهر لا من الحوض",
+            "الوركان فوق الركبتين طوال الوقت"
+          ],
+          "breathing_cue": "زفير مع تمرير الذراع تحت الجسم، وشهيق مع فتحها للأعلى.",
+          "common_mistakes": [
+            "انزياح الوركين للخلف أو للجانب.",
+            "الدوران بقوة إلى مدى مؤلم."
+          ],
+          "search_aliases": [
+            "ثريد ذا نيدل",
+            "دوران الصدر على أربع"
+          ]
+        },
+        "en": {
+          "name": "Thread the needle",
+          "summary": "A rotating all-fours warm-up that opens the upper back and readies the shoulders for pulling.",
+          "instruction_steps": [
+            "Kneel on all fours with a flat back.",
+            "Slide one arm under the body toward the other side until that shoulder nears the floor.",
+            "Come back and reach the same arm up toward the ceiling, turning the chest and following the hand with the eyes.",
+            "Finish the reps, then switch; the count is per side."
+          ],
+          "coaching_cues": [
+            "Turn from the middle of the back, not the pelvis",
+            "Keep the hips over the knees throughout"
+          ],
+          "breathing_cue": "Breathe out as the arm threads under and in as it opens up.",
+          "common_mistakes": [
+            "Letting the hips drift back or sideways.",
+            "Forcing the twist into a painful range."
+          ],
+          "search_aliases": [
+            "thread needle",
+            "quadruped rotation"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "side-lying-open-book",
+      "media_key": "ex-3003",
+      "exercise_id": "60000000-0000-4000-8000-000000003003",
+      "release_id": "61000000-0000-4000-8000-000000003003",
+      "media_asset_id": "62000000-0000-4000-8000-000000003003",
+      "area": "back",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "supine-spinal-twist"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "thoracic rotation: the physiotherapist checks the range cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "فتح الكتاب على الجنب",
+          "summary": "إحماء مستلقٍ على الجنب يدوّر أعلى الظهر ويفتح الصدر دون حمل على أسفل الظهر.",
+          "instruction_steps": [
+            "الاستلقاء على جنب والركبتان مثنيتان أمام الوركين والذراعان ممدودتان معاً أمام الصدر.",
+            "رفع الذراع العليا وفتحها في قوس نحو الجهة الأخرى مع لفّ الصدر ومتابعة اليد بالنظر.",
+            "التوقف عند مدى مريح ثم إعادة الذراع إلى الذراع السفلى ببطء.",
+            "إكمال التكرارات ثم الاستلقاء على الجنب الآخر، والعدد لكل جهة."
+          ],
+          "coaching_cues": [
+            "الركبتان ملتصقتان وثابتتان على الأرض",
+            "الذراع تتبع الصدر ولا تسبقه"
+          ],
+          "breathing_cue": "زفير مع فتح الذراع، وشهيق مع إعادتها.",
+          "common_mistakes": [
+            "رفع الركبتين عن الأرض لزيادة المدى.",
+            "رمي الذراع بقوة نحو الأرض."
+          ],
+          "search_aliases": [
+            "أوبن بوك",
+            "فتح الصدر على الجنب"
+          ]
+        },
+        "en": {
+          "name": "Side-lying open book",
+          "summary": "A side-lying warm-up that rotates the upper back and opens the chest without loading the lower back.",
+          "instruction_steps": [
+            "Lie on one side with the knees bent in front of the hips and both arms straight in front of the chest.",
+            "Lift the top arm and open it in an arc to the other side, turning the chest and following the hand with the eyes.",
+            "Pause at a comfortable range, then bring the arm back to the lower arm slowly.",
+            "Finish the reps, then lie on the other side; the count is per side."
+          ],
+          "coaching_cues": [
+            "Keep the knees stacked and resting on the floor",
+            "Let the chest lead and the arm follow"
+          ],
+          "breathing_cue": "Breathe out as the arm opens and in as it returns.",
+          "common_mistakes": [
+            "Lifting the knees off the floor to gain range.",
+            "Flinging the arm toward the floor."
+          ],
+          "search_aliases": [
+            "open book",
+            "side lying rotation"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-scapular-squeeze",
+      "media_key": "ex-3004",
+      "exercise_id": "60000000-0000-4000-8000-000000003004",
+      "release_id": "61000000-0000-4000-8000-000000003004",
+      "media_asset_id": "62000000-0000-4000-8000-000000003004",
+      "area": "back",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "band-pull-apart"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "back-area entry: the physiotherapist checks the shoulder-blade cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضمّ لوحي الكتف واقفاً",
+          "summary": "إحماء بسيط يوقظ عضلات أعلى الظهر بضمّ لوحي الكتف قبل تمارين السحب.",
+          "instruction_steps": [
+            "الوقوف بظهر طويل والذراعان مثنيتان عند الجانبين والكفّان للأمام.",
+            "سحب المرفقين للخلف وضمّ لوحي الكتف نحو بعضهما ونحو الأسفل.",
+            "الثبات لحظة ثم إرخاء الكتفين ببطء."
+          ],
+          "coaching_cues": [
+            "الكتفان بعيدتان عن الأذنين",
+            "الصدر مرتفع والقفص الصدري ثابت"
+          ],
+          "breathing_cue": "زفير مع الضمّ، وشهيق مع الإرخاء.",
+          "common_mistakes": [
+            "رفع الكتفين نحو الأذنين.",
+            "تقويس أسفل الظهر بدل ضمّ اللوحين."
+          ],
+          "search_aliases": [
+            "سكابيولار سكويز",
+            "ضم الكتفين"
+          ]
+        },
+        "en": {
+          "name": "Standing shoulder-blade squeeze",
+          "summary": "A simple warm-up that wakes up the upper back by squeezing the shoulder blades before pulling work.",
+          "instruction_steps": [
+            "Stand tall with the elbows bent at your sides and the palms facing forward.",
+            "Draw the elbows back and squeeze the shoulder blades together and down.",
+            "Hold for a moment, then let the shoulders relax slowly."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders away from the ears",
+            "Chest up, ribs still"
+          ],
+          "breathing_cue": "Breathe out as you squeeze and in as you release.",
+          "common_mistakes": [
+            "Shrugging the shoulders toward the ears.",
+            "Arching the lower back instead of squeezing the blades."
+          ],
+          "search_aliases": [
+            "scapular squeeze",
+            "scap retraction"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "standing-thoracic-extension",
+      "media_key": "ex-3005",
+      "exercise_id": "60000000-0000-4000-8000-000000003005",
+      "release_id": "61000000-0000-4000-8000-000000003005",
+      "media_asset_id": "62000000-0000-4000-8000-000000003005",
+      "area": "back",
+      "library_kind": "warmup",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-backbend-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "spinal extension: the physiotherapist checks the range cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "فتح أعلى الظهر واقفاً",
+          "summary": "إحماء يعيد الحركة إلى أعلى الظهر بعد الجلوس الطويل برفع الصدر نحو السقف.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين واليدان خلف الرأس برفق والمرفقان للجانبين.",
+            "رفع الصدر نحو السقف وفتح المرفقين دون دفع الحوض للأمام.",
+            "العودة إلى الوقوف المستقيم مع ضمّ المرفقين قليلاً أمام الوجه."
+          ],
+          "coaching_cues": [
+            "الحركة من أعلى الظهر لا من أسفله",
+            "اليدان تسندان الرأس ولا تشدّانه"
+          ],
+          "breathing_cue": "شهيق مع رفع الصدر، وزفير مع العودة.",
+          "common_mistakes": [
+            "الميل للخلف من أسفل الظهر.",
+            "شدّ الرأس للأمام باليدين."
+          ],
+          "search_aliases": [
+            "فتح الصدر",
+            "تمديد الظهر العلوي"
+          ]
+        },
+        "en": {
+          "name": "Standing upper-back extension",
+          "summary": "A warm-up that brings movement back to the upper back after long sitting by lifting the chest toward the ceiling.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart, hands lightly behind the head and elbows wide.",
+            "Lift the chest toward the ceiling and open the elbows without pushing the hips forward.",
+            "Return to standing tall, bringing the elbows a little together in front of the face."
+          ],
+          "coaching_cues": [
+            "Move from the upper back, not the lower back",
+            "The hands support the head; they never pull it"
+          ],
+          "breathing_cue": "Breathe in as the chest lifts and out as you return.",
+          "common_mistakes": [
+            "Leaning back from the lower back.",
+            "Pulling the head forward with the hands."
+          ],
+          "search_aliases": [
+            "thoracic extension",
+            "chest opener"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "childs-pose",
+      "media_key": "ex-3006",
+      "exercise_id": "60000000-0000-4000-8000-000000003006",
+      "release_id": "61000000-0000-4000-8000-000000003006",
+      "media_asset_id": "62000000-0000-4000-8000-000000003006",
+      "area": "back",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "knee"
+      ],
+      "muscles": [
+        {
+          "code": "back",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "side-reach-childs-pose"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "knee flexion and back stretch: the physiotherapist checks the cushion advice for sore knees"
+      },
+      "translations": {
+        "ar": {
+          "name": "وضعية الطفل",
+          "summary": "إطالة هادئة على الركبتين ترخي الظهر كله وتناسب نهاية الجلسة.",
+          "instruction_steps": [
+            "الجلوس على الركبتين والإبهامان متلامسان والركبتان متباعدتان قليلاً.",
+            "إرجاع الوركين نحو الكعبين ومدّ الذراعين للأمام على الأرض.",
+            "إرخاء الجبهة على الأرض أو على وسادة والبقاء مع تنفّس بطيء."
+          ],
+          "coaching_cues": [
+            "الوركان يثقلان نحو الكعبين دون إجبار",
+            "وسادة تحت الركبتين أو الوركين عند الحاجة"
+          ],
+          "breathing_cue": "شهيق عميق يملأ الظهر، وزفير طويل يرخيه.",
+          "common_mistakes": [
+            "إجبار الوركين نحو الكعبين مع ألم في الركبة.",
+            "حبس النفس أثناء الثبات."
+          ],
+          "search_aliases": [
+            "تشايلد بوز",
+            "وضعية الجنين"
+          ]
+        },
+        "en": {
+          "name": "Child's pose",
+          "summary": "A calm kneeling stretch that relaxes the whole back and suits the end of a session.",
+          "instruction_steps": [
+            "Kneel with the big toes touching and the knees a little apart.",
+            "Sink the hips back toward the heels and walk the arms forward on the floor.",
+            "Rest the forehead on the floor or a cushion and stay with slow breathing."
+          ],
+          "coaching_cues": [
+            "Let the hips settle toward the heels without forcing",
+            "Use a cushion under the knees or hips if needed"
+          ],
+          "breathing_cue": "Breathe in deeply into the back and breathe out long to relax it.",
+          "common_mistakes": [
+            "Forcing the hips to the heels with knee pain.",
+            "Holding the breath during the hold."
+          ],
+          "search_aliases": [
+            "childs pose",
+            "resting pose"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "wall-lat-stretch",
+      "media_key": "ex-3007",
+      "exercise_id": "60000000-0000-4000-8000-000000003007",
+      "release_id": "61000000-0000-4000-8000-000000003007",
+      "media_asset_id": "62000000-0000-4000-8000-000000003007",
+      "area": "back",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "childs-pose"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "back-area entry: the physiotherapist checks the shoulder position"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة الظهر العريض على الحائط",
+          "summary": "إطالة واقفة للعضلة العريضة في الظهر والكتفين باستخدام الحائط.",
+          "instruction_steps": [
+            "الوقوف على بعد خطوة من الحائط ووضع الكفّين عليه بارتفاع الوركين.",
+            "المشي للخلف قليلاً وإرجاع الوركين حتى يصبح الجذع موازياً للأرض تقريباً.",
+            "إنزال الصدر بين الذراعين برفق والثبات مع تنفّس هادئ."
+          ],
+          "coaching_cues": [
+            "الذراعان ممدودتان والرأس بين العضدين",
+            "الركبتان مرنتان قليلاً"
+          ],
+          "breathing_cue": "زفير بطيء مع إنزال الصدر قليلاً في كل مرة.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر بقوة.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "إطالة اللاتس",
+            "إطالة الظهر على الجدار"
+          ]
+        },
+        "en": {
+          "name": "Wall lat stretch",
+          "summary": "A standing stretch for the broad back muscle and the shoulders using a wall.",
+          "instruction_steps": [
+            "Stand a step from a wall and place the palms on it at hip height.",
+            "Walk back a little and send the hips back until the trunk is close to level with the floor.",
+            "Let the chest sink gently between the arms and hold with calm breathing."
+          ],
+          "coaching_cues": [
+            "Arms long, head between the upper arms",
+            "Keep a soft bend in the knees"
+          ],
+          "breathing_cue": "Breathe out slowly as the chest sinks a little more each time.",
+          "common_mistakes": [
+            "Arching the lower back hard.",
+            "Shrugging the shoulders toward the ears."
+          ],
+          "search_aliases": [
+            "lat stretch",
+            "wall back stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "knees-to-chest-stretch",
+      "media_key": "ex-3008",
+      "exercise_id": "60000000-0000-4000-8000-000000003008",
+      "release_id": "61000000-0000-4000-8000-000000003008",
+      "media_asset_id": "62000000-0000-4000-8000-000000003008",
+      "area": "back",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "childs-pose"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back flexion: the physiotherapist checks who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "ضمّ الركبتين إلى الصدر",
+          "summary": "إطالة مستلقية لطيفة لأسفل الظهر تُرخي العضلات بعد التمارين.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والقدمان على الأرض.",
+            "رفع الركبتين واحدة بعد الأخرى وإمساكهما بالكفّين تحت الركبتين.",
+            "سحب الركبتين برفق نحو الصدر وترك أسفل الظهر يستقر على الأرض."
+          ],
+          "coaching_cues": [
+            "الرأس والكتفان مرتخيان على الأرض",
+            "السحب لطيف دون ألم"
+          ],
+          "breathing_cue": "زفير طويل مع ضمّ الركبتين، وشهيق هادئ مع إرخائهما قليلاً.",
+          "common_mistakes": [
+            "رفع الرأس وشدّ الرقبة.",
+            "شدّ الركبتين بقوة نحو الصدر."
+          ],
+          "search_aliases": [
+            "ني تو تشست",
+            "ضم الركب"
+          ]
+        },
+        "en": {
+          "name": "Knees-to-chest stretch",
+          "summary": "A gentle lying stretch for the lower back that relaxes the muscles after training.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the feet on the floor.",
+            "Lift one knee and then the other and hold them with the hands under the knees.",
+            "Draw the knees gently toward the chest and let the lower back settle on the floor."
+          ],
+          "coaching_cues": [
+            "Head and shoulders stay relaxed on the floor",
+            "A gentle pull, never a painful one"
+          ],
+          "breathing_cue": "Breathe out long as the knees come in and in softly as they ease away.",
+          "common_mistakes": [
+            "Lifting the head and straining the neck.",
+            "Yanking the knees hard toward the chest."
+          ],
+          "search_aliases": [
+            "knee hug",
+            "double knee to chest"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "doorframe-upper-back-stretch",
+      "media_key": "ex-3009",
+      "exercise_id": "60000000-0000-4000-8000-000000003009",
+      "release_id": "61000000-0000-4000-8000-000000003009",
+      "media_asset_id": "62000000-0000-4000-8000-000000003009",
+      "area": "back",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "wall-lat-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "back-area entry: the physiotherapist checks the grip and lean cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة أعلى الظهر على إطار الباب",
+          "summary": "إطالة واقفة تفصل لوحي الكتف وتُرخي أعلى الظهر بالإمساك بإطار باب ثابت.",
+          "instruction_steps": [
+            "الوقوف مقابل إطار باب مفتوح والإمساك بحافته بالكفّين بارتفاع الصدر.",
+            "ثني الركبتين قليلاً وإرجاع الوركين حتى تمتد الذراعان.",
+            "تقويس أعلى الظهر وإبعاد لوحي الكتف عن بعضهما والثبات."
+          ],
+          "coaching_cues": [
+            "الإطار ثابت والقبضة مريحة",
+            "الرأس يتدلى بين الذراعين دون شدّ"
+          ],
+          "breathing_cue": "شهيق يملأ أعلى الظهر، وزفير يزيد التقويس قليلاً.",
+          "common_mistakes": [
+            "الإمساك بالباب نفسه بدل الإطار.",
+            "الشدّ بقوة مع قفل المرفقين."
+          ],
+          "search_aliases": [
+            "إطالة الظهر العلوي",
+            "إطالة لوحي الكتف"
+          ]
+        },
+        "en": {
+          "name": "Doorframe upper-back stretch",
+          "summary": "A standing stretch that spreads the shoulder blades and relaxes the upper back by holding a solid doorframe.",
+          "instruction_steps": [
+            "Face an open doorway and hold its frame with both hands at chest height.",
+            "Bend the knees a little and sit the hips back until the arms are straight.",
+            "Round the upper back, letting the shoulder blades spread apart, and hold."
+          ],
+          "coaching_cues": [
+            "Use a solid frame and a relaxed grip",
+            "Let the head hang between the arms without strain"
+          ],
+          "breathing_cue": "Breathe into the upper back, and round a little more as you breathe out.",
+          "common_mistakes": [
+            "Holding the door itself instead of the frame.",
+            "Pulling hard with locked elbows."
+          ],
+          "search_aliases": [
+            "upper back stretch",
+            "shoulder blade stretch"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ragdoll-forward-hang",
+      "media_key": "ex-3010",
+      "exercise_id": "60000000-0000-4000-8000-000000003010",
+      "release_id": "61000000-0000-4000-8000-000000003010",
+      "media_asset_id": "62000000-0000-4000-8000-000000003010",
+      "area": "back",
+      "library_kind": "stretch",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "knees-to-chest-stretch"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "forward fold: the physiotherapist checks the slow roll-up and who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "التدلّي للأمام بارتخاء",
+          "summary": "إطالة واقفة يتدلّى فيها الجذع للأمام فيرتخي الظهر وخلف الفخذين.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والركبتان مثنيتان بوضوح.",
+            "ثني الجذع للأمام وترك الرأس والذراعين تتدلى نحو الأرض.",
+            "الإمساك بالمرفقين المتقابلين والتأرجح قليلاً من جهة لأخرى.",
+            "العودة إلى الوقوف ببطء فقرة بعد فقرة والرأس آخر ما يرتفع."
+          ],
+          "coaching_cues": [
+            "الركبتان مثنيتان بقدر ما يلزم",
+            "الرقبة مرتخية تماماً"
+          ],
+          "breathing_cue": "زفير طويل يترك الجذع يثقل نحو الأرض.",
+          "common_mistakes": [
+            "شدّ الركبتين مستقيمتين مع ألم خلف الفخذ.",
+            "الوقوف بسرعة مع دوار."
+          ],
+          "search_aliases": [
+            "راغ دول",
+            "التدلي للأمام"
+          ]
+        },
+        "en": {
+          "name": "Ragdoll forward hang",
+          "summary": "A standing stretch where the trunk hangs forward to relax the back and the backs of the thighs.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the knees clearly bent.",
+            "Fold the trunk forward and let the head and arms hang toward the floor.",
+            "Hold opposite elbows and sway a little from side to side.",
+            "Roll up slowly one segment at a time, with the head coming up last."
+          ],
+          "coaching_cues": [
+            "Bend the knees as much as you need",
+            "Keep the neck completely loose"
+          ],
+          "breathing_cue": "Breathe out long and let the trunk grow heavy toward the floor.",
+          "common_mistakes": [
+            "Locking the knees straight with pain behind the thigh.",
+            "Standing up fast and feeling dizzy."
+          ],
+          "search_aliases": [
+            "ragdoll",
+            "standing forward fold"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "puppy-pose",
+      "media_key": "ex-3011",
+      "exercise_id": "60000000-0000-4000-8000-000000003011",
+      "release_id": "61000000-0000-4000-8000-000000003011",
+      "media_asset_id": "62000000-0000-4000-8000-000000003011",
+      "area": "back",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "childs-pose"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder flexion with back extension: the physiotherapist checks the shoulder range"
+      },
+      "translations": {
+        "ar": {
+          "name": "وضعية الجرو",
+          "summary": "إطالة على الركبتين تفتح الكتفين وأعلى الظهر بإنزال الصدر نحو الأرض.",
+          "instruction_steps": [
+            "الارتكاز على اليدين والركبتين والوركان فوق الركبتين.",
+            "مدّ الكفّين للأمام على الأرض مع إبقاء الوركين في مكانهما.",
+            "إنزال الصدر نحو الأرض حتى يمتد الكتفان والثبات مع تنفّس هادئ."
+          ],
+          "coaching_cues": [
+            "الوركان فوق الركبتين لا فوق الكعبين",
+            "الجبهة على الأرض أو على وسادة"
+          ],
+          "breathing_cue": "زفير بطيء يترك الصدر يقترب من الأرض.",
+          "common_mistakes": [
+            "الجلوس على الكعبين فتصبح وضعية الطفل.",
+            "إجبار الكتفين مع ألم."
+          ],
+          "search_aliases": [
+            "بابي بوز",
+            "إطالة الجرو"
+          ]
+        },
+        "en": {
+          "name": "Puppy pose",
+          "summary": "A kneeling stretch that opens the shoulders and upper back by lowering the chest toward the floor.",
+          "instruction_steps": [
+            "Kneel on all fours with the hips over the knees.",
+            "Walk the hands forward on the floor while the hips stay where they are.",
+            "Lower the chest toward the floor until the shoulders lengthen, and hold with calm breathing."
+          ],
+          "coaching_cues": [
+            "Hips stay over the knees, not over the heels",
+            "Rest the forehead on the floor or a cushion"
+          ],
+          "breathing_cue": "Breathe out slowly and let the chest drift toward the floor.",
+          "common_mistakes": [
+            "Sitting back on the heels, which turns it into child's pose.",
+            "Forcing the shoulders through pain."
+          ],
+          "search_aliases": [
+            "puppy stretch",
+            "extended puppy"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sofa-thoracic-extension-stretch",
+      "media_key": "ex-3012",
+      "exercise_id": "60000000-0000-4000-8000-000000003012",
+      "release_id": "61000000-0000-4000-8000-000000003012",
+      "media_asset_id": "62000000-0000-4000-8000-000000003012",
+      "area": "back",
+      "library_kind": "stretch",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "puppy-pose"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder flexion with back extension: the physiotherapist checks the elbow height"
+      },
+      "translations": {
+        "ar": {
+          "name": "إطالة أعلى الظهر على الكنبة",
+          "summary": "إطالة على الركبتين يرتكز فيها المرفقان على الكنبة لفتح أعلى الظهر والكتفين.",
+          "instruction_steps": [
+            "الجلوس على الركبتين أمام الكنبة ووضع المرفقين على حافة المقعد.",
+            "ضمّ الكفّين خلف الرأس أو فوقه وإرجاع الوركين نحو الكعبين.",
+            "إنزال الصدر بين الذراعين برفق والثبات مع تنفّس هادئ."
+          ],
+          "coaching_cues": [
+            "المرفقان بعرض الكتفين",
+            "الحركة من أعلى الظهر والبطن مشدود قليلاً"
+          ],
+          "breathing_cue": "زفير طويل مع إنزال الصدر أكثر قليلاً.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر بدل أعلاه.",
+            "وضع المرفقين متباعدين جداً."
+          ],
+          "search_aliases": [
+            "إطالة الصدر على الكنبة",
+            "فتح الظهر العلوي"
+          ]
+        },
+        "en": {
+          "name": "Sofa upper-back stretch",
+          "summary": "A kneeling stretch with the elbows on the sofa to open the upper back and shoulders.",
+          "instruction_steps": [
+            "Kneel facing the sofa and rest the elbows on the edge of the seat.",
+            "Join the hands behind or above the head and sit the hips back toward the heels.",
+            "Lower the chest gently between the arms and hold with calm breathing."
+          ],
+          "coaching_cues": [
+            "Elbows shoulder-width apart",
+            "Move from the upper back with the belly lightly braced"
+          ],
+          "breathing_cue": "Breathe out long as the chest sinks a little further.",
+          "common_mistakes": [
+            "Arching the lower back instead of the upper back.",
+            "Placing the elbows far too wide."
+          ],
+          "search_aliases": [
+            "bench t-spine stretch",
+            "sofa chest opener"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "prone-y-t-w",
+      "media_key": "ex-3013",
+      "exercise_id": "60000000-0000-4000-8000-000000003013",
+      "release_id": "61000000-0000-4000-8000-000000003013",
+      "media_asset_id": "62000000-0000-4000-8000-000000003013",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [
+          "reverse-snow-angel",
+          "superman-pull"
+        ],
+        "similar": [
+          "superman-hold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load lying face down: the physiotherapist checks the arm height cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الذراعين بأشكال واي وتي ودبليو",
+          "summary": "تمرين سحب بلا أدوات على البطن يقوّي أعلى الظهر بثلاثة أوضاع للذراعين.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والجبهة على منشفة مطوية والذراعان ممدودتان فوق الرأس بشكل حرف واي.",
+            "رفع الذراعين قليلاً عن الأرض بضمّ لوحي الكتف ثم إنزالهما.",
+            "فتح الذراعين للجانبين بشكل حرف تي والرفع والإنزال بالطريقة نفسها.",
+            "ثني المرفقين نحو الخصر بشكل حرف دبليو وضمّ اللوحين ثم العودة إلى الشكل الأول."
+          ],
+          "coaching_cues": [
+            "الإبهامان نحو السقف",
+            "الرفع صغير ويأتي من لوحي الكتف"
+          ],
+          "breathing_cue": "زفير مع رفع الذراعين، وشهيق مع إنزالهما.",
+          "common_mistakes": [
+            "رفع الرأس والصدر بدل الذراعين.",
+            "هزّ الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "واي تي دبليو",
+            "تمرين الحروف للظهر"
+          ]
+        },
+        "en": {
+          "name": "Prone Y-T-W raise",
+          "summary": "A no-equipment pulling move lying face down that strengthens the upper back in three arm positions.",
+          "instruction_steps": [
+            "Lie face down with the forehead on a folded towel and the arms overhead in a Y.",
+            "Lift the arms slightly off the floor by squeezing the shoulder blades, then lower them.",
+            "Open the arms out to the sides in a T and lift and lower the same way.",
+            "Bend the elbows toward the waist in a W, squeeze the blades, then return to the Y."
+          ],
+          "coaching_cues": [
+            "Thumbs point to the ceiling",
+            "A small lift that comes from the shoulder blades"
+          ],
+          "breathing_cue": "Breathe out as the arms lift and in as they lower.",
+          "common_mistakes": [
+            "Lifting the head and chest instead of the arms.",
+            "Shrugging the shoulders toward the ears."
+          ],
+          "search_aliases": [
+            "ytw",
+            "prone ytw"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "reverse-snow-angel",
+      "media_key": "ex-3014",
+      "exercise_id": "60000000-0000-4000-8000-000000003014",
+      "release_id": "61000000-0000-4000-8000-000000003014",
+      "media_asset_id": "62000000-0000-4000-8000-000000003014",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 40
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "prone-y-t-w"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load lying face down: the physiotherapist checks the range cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "ملاك الثلج المعكوس",
+          "summary": "تمرين على البطن ترسم فيه الذراعان قوساً واسعاً فوق الأرض لتقوية أعلى الظهر والكتفين.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والجبهة على منشفة والذراعان عند الجانبين والكفّان نحو الأرض.",
+            "رفع الذراعين قليلاً عن الأرض وضمّ لوحي الكتف.",
+            "تحريك الذراعين في قوس واسع فوق الأرض حتى تلتقيا فوق الرأس.",
+            "إعادتهما بالقوس نفسه إلى الجانبين دون أن تلمسا الأرض."
+          ],
+          "coaching_cues": [
+            "الحركة بطيئة ومتحكَّم بها",
+            "الذراعان قريبتان من الأرض طوال القوس"
+          ],
+          "breathing_cue": "شهيق مع صعود الذراعين نحو الرأس، وزفير مع عودتهما.",
+          "common_mistakes": [
+            "لمس الأرض بالكفّين للراحة.",
+            "رفع الصدر بقوة.",
+            "تسريع الحركة."
+          ],
+          "search_aliases": [
+            "سنو أنجل",
+            "ملاك الثلج"
+          ]
+        },
+        "en": {
+          "name": "Reverse snow angel",
+          "summary": "A face-down move where the arms sweep a wide arc above the floor to strengthen the upper back and shoulders.",
+          "instruction_steps": [
+            "Lie face down with the forehead on a towel, arms at your sides and palms toward the floor.",
+            "Lift the arms slightly off the floor and draw the shoulder blades together.",
+            "Sweep the arms in a wide arc above the floor until they meet overhead.",
+            "Sweep them back along the same arc to your sides without touching the floor."
+          ],
+          "coaching_cues": [
+            "Move slowly and with control",
+            "Keep the arms close to the floor through the arc"
+          ],
+          "breathing_cue": "Breathe in as the arms travel overhead and out as they return.",
+          "common_mistakes": [
+            "Resting the hands on the floor.",
+            "Heaving the chest up.",
+            "Rushing the movement."
+          ],
+          "search_aliases": [
+            "snow angel",
+            "prone snow angel"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "alternating-superman",
+      "media_key": "ex-3015",
+      "exercise_id": "60000000-0000-4000-8000-000000003015",
+      "release_id": "61000000-0000-4000-8000-000000003015",
+      "media_asset_id": "62000000-0000-4000-8000-000000003015",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "superman-hold",
+          "bird-dog"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back extension: the physiotherapist checks the lift height and who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "سوبرمان بالتناوب",
+          "summary": "تمرين على البطن يرفع ذراعاً وساقاً متقابلتين بالتناوب لتقوية أسفل الظهر والأرداف.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والذراعان ممدودتان أمام الرأس والجبهة على منشفة.",
+            "رفع ذراع والساق المقابلة قليلاً عن الأرض مع شدّ الأرداف.",
+            "الإنزال ببطء ثم رفع الذراع والساق الأخريين."
+          ],
+          "coaching_cues": [
+            "الرفع منخفض وطويل لا عالٍ",
+            "النظر إلى الأرض والرقبة طويلة"
+          ],
+          "breathing_cue": "زفير مع الرفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "رفع الساق عالياً بتقويس أسفل الظهر.",
+            "لفّ الحوض مع الرفع."
+          ],
+          "search_aliases": [
+            "سوبرمان متبادل",
+            "تمرين الظهر على البطن"
+          ]
+        },
+        "en": {
+          "name": "Alternating superman",
+          "summary": "A face-down move that lifts opposite arm and leg in turn to strengthen the lower back and glutes.",
+          "instruction_steps": [
+            "Lie face down with the arms straight beyond the head and the forehead on a towel.",
+            "Lift one arm and the opposite leg slightly off the floor while squeezing the glutes.",
+            "Lower slowly, then lift the other arm and leg."
+          ],
+          "coaching_cues": [
+            "Lift long and low, not high",
+            "Eyes on the floor, neck long"
+          ],
+          "breathing_cue": "Breathe out as you lift and in as you lower.",
+          "common_mistakes": [
+            "Kicking the leg high by arching the lower back.",
+            "Twisting the pelvis as you lift."
+          ],
+          "search_aliases": [
+            "alternate superman",
+            "swimmer lift"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-lat-pulldown",
+      "media_key": "ex-3016",
+      "exercise_id": "60000000-0000-4000-8000-000000003016",
+      "release_id": "61000000-0000-4000-8000-000000003016",
+      "media_asset_id": "62000000-0000-4000-8000-000000003016",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "standing-scapular-squeeze"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "back-area entry: the physiotherapist checks the overhead start for stiff shoulders"
+      },
+      "translations": {
+        "ar": {
+          "name": "سحب المنشفة من فوق الرأس",
+          "summary": "تمرين سحب بلا أدوات يشغّل عضلة الظهر العريضة بمنشفة مشدودة بين اليدين.",
+          "instruction_steps": [
+            "الجلوس أو الوقوف بظهر طويل وإمساك منشفة من طرفيها والذراعان فوق الرأس.",
+            "شدّ المنشفة للخارج بقوة طوال التمرين وكأنها تُمزَّق.",
+            "سحب المرفقين نحو الأضلاع حتى تصل المنشفة إلى أعلى الصدر.",
+            "إعادة الذراعين إلى أعلى ببطء مع إبقاء الشدّ."
+          ],
+          "coaching_cues": [
+            "الشدّ للخارج هو ما يصنع المقاومة",
+            "المرفقان ينزلان نحو الخصر"
+          ],
+          "breathing_cue": "زفير مع السحب للأسفل، وشهيق مع الصعود.",
+          "common_mistakes": [
+            "إرخاء المنشفة فتضيع المقاومة.",
+            "سحب المنشفة خلف الرأس."
+          ],
+          "search_aliases": [
+            "لات بول داون بالمنشفة",
+            "سحب علوي بالمنشفة"
+          ]
+        },
+        "en": {
+          "name": "Towel lat pulldown",
+          "summary": "A no-equipment pull that works the broad back muscle with a towel held taut between the hands.",
+          "instruction_steps": [
+            "Sit or stand tall holding a towel by its ends with the arms overhead.",
+            "Pull the towel outward hard the whole time, as if trying to tear it.",
+            "Draw the elbows down toward the ribs until the towel reaches the top of the chest.",
+            "Press the arms back up slowly while keeping the tension."
+          ],
+          "coaching_cues": [
+            "The outward pull is what makes the resistance",
+            "Elbows travel down toward the waist"
+          ],
+          "breathing_cue": "Breathe out as you pull down and in as you go up.",
+          "common_mistakes": [
+            "Letting the towel go slack and losing the resistance.",
+            "Pulling the towel behind the head."
+          ],
+          "search_aliases": [
+            "towel pulldown",
+            "towel lat pull"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "prone-cobra-hold",
+      "media_key": "ex-3017",
+      "exercise_id": "60000000-0000-4000-8000-000000003017",
+      "release_id": "61000000-0000-4000-8000-000000003017",
+      "media_asset_id": "62000000-0000-4000-8000-000000003017",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 6,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "superman-hold"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back extension hold: the physiotherapist checks the lift height and who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثبات الكوبرا على البطن",
+          "summary": "ثبات على البطن يرفع الصدر قليلاً ويضمّ لوحي الكتف لتقوية وضعية الظهر.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والذراعان عند الجانبين والكفّان نحو الأرض.",
+            "لفّ الذراعين حتى يتجه الإبهامان نحو السقف وضمّ لوحي الكتف.",
+            "رفع الصدر والذراعين قليلاً عن الأرض مع النظر إلى الأرض والثبات."
+          ],
+          "coaching_cues": [
+            "الرفع صغير والرقبة طويلة",
+            "الأرداف مشدودة برفق"
+          ],
+          "breathing_cue": "تنفّس قصير وهادئ أثناء الثبات دون حبس النفس.",
+          "common_mistakes": [
+            "رفع الرأس والنظر للأمام.",
+            "رفع الصدر عالياً بتقويس أسفل الظهر."
+          ],
+          "search_aliases": [
+            "برون كوبرا",
+            "ثبات الظهر على البطن"
+          ]
+        },
+        "en": {
+          "name": "Prone cobra hold",
+          "summary": "A face-down hold that lifts the chest slightly and draws the shoulder blades back to strengthen posture.",
+          "instruction_steps": [
+            "Lie face down with the arms at your sides and the palms toward the floor.",
+            "Turn the arms so the thumbs point up and draw the shoulder blades together.",
+            "Lift the chest and arms slightly off the floor, eyes on the floor, and hold."
+          ],
+          "coaching_cues": [
+            "A small lift with a long neck",
+            "Glutes gently tight"
+          ],
+          "breathing_cue": "Take short, calm breaths during the hold; never hold the breath.",
+          "common_mistakes": [
+            "Lifting the head to look forward.",
+            "Arching the lower back to lift the chest high."
+          ],
+          "search_aliases": [
+            "prone cobra",
+            "face down back hold"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bodyweight-good-morning",
+      "media_key": "ex-3018",
+      "exercise_id": "60000000-0000-4000-8000-000000003018",
+      "release_id": "61000000-0000-4000-8000-000000003018",
+      "media_asset_id": "62000000-0000-4000-8000-000000003018",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-romanian-deadlift"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "pending_relations": [
+        {
+          "kind": "regression",
+          "slug": "hip-hinge-drill",
+          "row": "CNT4f"
+        }
+      ],
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "hip hinge with lower-back load: the physiotherapist checks the depth cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "انحناءة الصباح بوزن الجسم",
+          "summary": "تمرين ثني الورك دون أوزان يقوّي أسفل الظهر وخلف الفخذين ويعلّم حركة الانحناء الآمنة.",
+          "instruction_steps": [
+            "الوقوف والقدمان بعرض الوركين والذراعان متقاطعتان على الصدر.",
+            "ثني الركبتين قليلاً وإرجاع الوركين للخلف مع إمالة الجذع للأمام بظهر مستقيم.",
+            "التوقف عندما يشتد خلف الفخذين أو يقترب الجذع من الأفقي.",
+            "دفع الوركين للأمام والعودة إلى الوقوف مع شدّ الأرداف."
+          ],
+          "coaching_cues": [
+            "الوركان يتحركان للخلف كأنهما يغلقان باباً من الخلف",
+            "الظهر مستقيم من الرأس إلى الحوض"
+          ],
+          "breathing_cue": "شهيق مع الانحناء، وزفير مع الصعود.",
+          "common_mistakes": [
+            "تقويس الظهر عند النزول.",
+            "ثني الركبتين كثيراً فتصبح سكوات."
+          ],
+          "search_aliases": [
+            "قود مورنينق",
+            "انحناءة الصباح"
+          ]
+        },
+        "en": {
+          "name": "Bodyweight good morning",
+          "summary": "An unloaded hip hinge that strengthens the lower back and hamstrings and teaches safe bending.",
+          "instruction_steps": [
+            "Stand with the feet hip-width apart and the arms crossed on the chest.",
+            "Soften the knees and push the hips back as the trunk tips forward with a straight back.",
+            "Stop when the backs of the thighs tighten or the trunk nears level.",
+            "Drive the hips forward and stand up, squeezing the glutes."
+          ],
+          "coaching_cues": [
+            "Hips travel back as if closing a door behind you",
+            "Back straight from head to pelvis"
+          ],
+          "breathing_cue": "Breathe in as you hinge and out as you stand.",
+          "common_mistakes": [
+            "Rounding the back on the way down.",
+            "Bending the knees so much that it becomes a squat."
+          ],
+          "search_aliases": [
+            "good morning",
+            "bodyweight hinge"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "reverse-tabletop-hold",
+      "media_key": "ex-3019",
+      "exercise_id": "60000000-0000-4000-8000-000000003019",
+      "release_id": "61000000-0000-4000-8000-000000003019",
+      "media_asset_id": "62000000-0000-4000-8000-000000003019",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "back",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 6,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "glute-bridge"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: the physiotherapist checks the hand position"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثبات الطاولة المعكوسة",
+          "summary": "ثبات يرفع الحوض بوضع الطاولة ويقوّي الظهر والأرداف وخلف الكتفين.",
+          "instruction_steps": [
+            "الجلوس على الأرض والركبتان مثنيتان والقدمان على الأرض والكفّان خلف الوركين والأصابع نحو القدمين.",
+            "دفع الأرض بالكفّين والقدمين ورفع الحوض حتى يستوي الجذع مع الفخذين.",
+            "الثبات مع صدر مفتوح وكتفين بعيدتين عن الأذنين ثم الإنزال ببطء."
+          ],
+          "coaching_cues": [
+            "الركبتان فوق الكاحلين",
+            "الأرداف مشدودة والحوض مستوٍ"
+          ],
+          "breathing_cue": "تنفّس هادئ ومستمر طوال الثبات.",
+          "common_mistakes": [
+            "هبوط الحوض أثناء الثبات.",
+            "رفع الكتفين نحو الأذنين."
+          ],
+          "search_aliases": [
+            "تيبل توب",
+            "الطاولة المعكوسة"
+          ]
+        },
+        "en": {
+          "name": "Reverse tabletop hold",
+          "summary": "A hold that lifts the hips into a tabletop to strengthen the back, glutes and the backs of the shoulders.",
+          "instruction_steps": [
+            "Sit on the floor with the knees bent, feet flat and hands behind the hips, fingers toward the feet.",
+            "Press through the hands and feet and lift the hips until the trunk is level with the thighs.",
+            "Hold with an open chest and the shoulders away from the ears, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Knees over the ankles",
+            "Glutes tight and hips level"
+          ],
+          "breathing_cue": "Breathe calmly and steadily throughout the hold.",
+          "common_mistakes": [
+            "Letting the hips sag during the hold.",
+            "Shrugging the shoulders toward the ears."
+          ],
+          "search_aliases": [
+            "tabletop hold",
+            "reverse table"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-arm-doorframe-row",
+      "media_key": "ex-3020",
+      "exercise_id": "60000000-0000-4000-8000-000000003020",
+      "release_id": "61000000-0000-4000-8000-000000003020",
+      "media_asset_id": "62000000-0000-4000-8000-000000003020",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "resistance-band-row"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load with a household fixture: the physiotherapist checks the lean and frame safety cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "التجديف بذراع واحدة على إطار الباب",
+          "summary": "تجديف بلا أدوات يمسك فيه الكفّ بإطار باب ثابت ويسحب الجسم نحوه.",
+          "instruction_steps": [
+            "الوقوف بجانب إطار باب ثابت وإمساك حافته بكفّ واحدة بارتفاع الصدر.",
+            "تقريب القدمين من الإطار والميل للخلف حتى تمتد الذراع والجسم مستقيم.",
+            "سحب الصدر نحو الإطار بثني المرفق وضمّ لوح الكتف.",
+            "الرجوع ببطء حتى تمتد الذراع، وإكمال العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "كلما اقتربت القدمان من الإطار زاد الحمل",
+            "الجسم لوح مستقيم من الرأس إلى الكعبين"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الرجوع.",
+          "common_mistakes": [
+            "الإمساك بالباب أو بمقبضه بدل الإطار.",
+            "لفّ الجذع بدل سحب المرفق."
+          ],
+          "search_aliases": [
+            "دور فريم رو",
+            "تجديف الباب بيد واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-arm doorframe row",
+          "summary": "A no-equipment row where one hand holds a solid doorframe and pulls the body toward it.",
+          "instruction_steps": [
+            "Stand beside a solid doorframe and hold its edge with one hand at chest height.",
+            "Step the feet close to the frame and lean back until the arm is straight and the body is in line.",
+            "Pull the chest toward the frame by bending the elbow and squeezing the shoulder blade.",
+            "Lower back slowly until the arm is straight; complete the reps per arm."
+          ],
+          "coaching_cues": [
+            "The closer the feet to the frame, the harder it gets",
+            "Keep a straight line from head to heels"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you lower.",
+          "common_mistakes": [
+            "Holding the door or its handle instead of the frame.",
+            "Twisting the trunk instead of pulling the elbow."
+          ],
+          "search_aliases": [
+            "doorframe row",
+            "one arm door row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seated-towel-row-hold",
+      "media_key": "ex-3021",
+      "exercise_id": "60000000-0000-4000-8000-000000003021",
+      "release_id": "61000000-0000-4000-8000-000000003021",
+      "media_asset_id": "62000000-0000-4000-8000-000000003021",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 6,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "resistance-band-row"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "back-area isometric: the physiotherapist checks the effort cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "ثبات التجديف بالمنشفة جلوساً",
+          "summary": "ثبات تجديف بلا أدوات تُشدّ فيه منشفة ملفوفة حول القدمين لتقوية أعلى الظهر.",
+          "instruction_steps": [
+            "الجلوس على الأرض والساقان ممدودتان أو مثنيتان قليلاً ولفّ منشفة حول باطن القدمين.",
+            "إمساك طرفي المنشفة والجلوس بظهر طويل.",
+            "سحب المرفقين للخلف وضمّ لوحي الكتف بقوة دون أن تتحرك القدمان والثبات."
+          ],
+          "coaching_cues": [
+            "الصدر مرتفع والكتفان للأسفل",
+            "الجهد قوي لكن ثابت دون ارتجاف"
+          ],
+          "breathing_cue": "تنفّس هادئ ومستمر، دون حبس النفس أثناء الشدّ.",
+          "common_mistakes": [
+            "الميل للخلف بالجذع بدل السحب بالظهر.",
+            "حبس النفس أثناء الثبات."
+          ],
+          "search_aliases": [
+            "تجديف المنشفة",
+            "آيزومتريك رو"
+          ]
+        },
+        "en": {
+          "name": "Seated towel row hold",
+          "summary": "A no-equipment rowing hold that pulls on a towel looped around the feet to strengthen the upper back.",
+          "instruction_steps": [
+            "Sit on the floor with the legs straight or slightly bent and loop a towel around the soles.",
+            "Hold both ends of the towel and sit up tall.",
+            "Draw the elbows back and squeeze the shoulder blades hard without moving the feet, and hold."
+          ],
+          "coaching_cues": [
+            "Chest up, shoulders down",
+            "Strong but steady effort, no shaking"
+          ],
+          "breathing_cue": "Breathe calmly and steadily; never hold the breath while pulling.",
+          "common_mistakes": [
+            "Leaning back with the trunk instead of pulling with the back.",
+            "Holding the breath during the hold."
+          ],
+          "search_aliases": [
+            "towel row hold",
+            "isometric row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "band-pull-apart",
+      "media_key": "ex-3022",
+      "exercise_id": "60000000-0000-4000-8000-000000003022",
+      "release_id": "61000000-0000-4000-8000-000000003022",
+      "media_asset_id": "62000000-0000-4000-8000-000000003022",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "beginner",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 15,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "standing-scapular-squeeze"
+        ],
+        "progression": [],
+        "similar": [
+          "reverse-snow-angel"
+        ],
+        "no_equipment_swap": [
+          "prone-y-t-w"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load: the physiotherapist checks the arm height cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "فتح المطاط للخلف",
+          "summary": "أبسط تمرين سحب أفقي بالمطاط يقوّي أعلى الظهر ويوازن أيام تمارين الضغط.",
+          "instruction_steps": [
+            "الوقوف وإمساك المطاط بالكفّين بعرض الكتفين والذراعان ممدودتان أمام الصدر.",
+            "فتح الذراعين للجانبين بضمّ لوحي الكتف حتى يلامس المطاط الصدر تقريباً.",
+            "إعادة الذراعين ببطء إلى الأمام مع إبقاء المطاط مشدوداً قليلاً."
+          ],
+          "coaching_cues": [
+            "المرفقان ممدودان مع ليونة بسيطة",
+            "الكتفان للأسفل بعيداً عن الأذنين"
+          ],
+          "breathing_cue": "زفير مع الفتح، وشهيق مع العودة.",
+          "common_mistakes": [
+            "تقويس أسفل الظهر لإكمال الفتح.",
+            "ترك المطاط يرجع بسرعة."
+          ],
+          "search_aliases": [
+            "باند بول أبارت",
+            "فتح الباند"
+          ]
+        },
+        "en": {
+          "name": "Band pull-apart",
+          "summary": "The simplest horizontal pull with a band, strengthening the upper back and balancing push-up days.",
+          "instruction_steps": [
+            "Stand holding the band with both hands shoulder-width apart and the arms straight in front of the chest.",
+            "Open the arms out to the sides by squeezing the shoulder blades until the band nearly touches the chest.",
+            "Bring the arms back slowly while keeping a little tension in the band."
+          ],
+          "coaching_cues": [
+            "Arms long with a slight bend",
+            "Shoulders down, away from the ears"
+          ],
+          "breathing_cue": "Breathe out as you pull apart and in as you return.",
+          "common_mistakes": [
+            "Arching the lower back to finish the pull.",
+            "Letting the band snap back."
+          ],
+          "search_aliases": [
+            "pull apart",
+            "band pull apart"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "prone-swimmer",
+      "media_key": "ex-3023",
+      "exercise_id": "60000000-0000-4000-8000-000000003023",
+      "release_id": "61000000-0000-4000-8000-000000003023",
+      "media_asset_id": "62000000-0000-4000-8000-000000003023",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 20,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "alternating-superman"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back extension: the physiotherapist checks the lift height and who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "السباحة على البطن",
+          "summary": "تمرين على البطن تتناوب فيه الذراعان والساقان بحركات صغيرة سريعة لتقوية الظهر كله.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والذراعان ممدودتان أمام الرأس.",
+            "رفع الذراعين والساقين قليلاً عن الأرض مع شدّ الأرداف.",
+            "تحريك ذراع والساق المقابلة للأعلى ثم الأخريين بالتناوب بحركات صغيرة.",
+            "الاستمرار حتى نهاية الوقت ثم الإنزال والراحة."
+          ],
+          "coaching_cues": [
+            "الحركة صغيرة والجذع ثابت",
+            "النظر إلى الأرض والرقبة طويلة"
+          ],
+          "breathing_cue": "تنفّس قصير ومنتظم مع الإيقاع.",
+          "common_mistakes": [
+            "رفع الرأس والنظر للأمام.",
+            "تقويس أسفل الظهر برفع الساقين عالياً."
+          ],
+          "search_aliases": [
+            "سويمرز",
+            "السباحة الأرضية"
+          ]
+        },
+        "en": {
+          "name": "Prone swimmer",
+          "summary": "A face-down move where arms and legs flutter in small alternating lifts to strengthen the whole back.",
+          "instruction_steps": [
+            "Lie face down with the arms straight beyond the head.",
+            "Lift the arms and legs slightly off the floor while squeezing the glutes.",
+            "Flutter one arm and the opposite leg up, then the other pair, in small movements.",
+            "Keep going until the time ends, then lower and rest."
+          ],
+          "coaching_cues": [
+            "Small movements with a still trunk",
+            "Eyes on the floor, neck long"
+          ],
+          "breathing_cue": "Take short, regular breaths with the rhythm.",
+          "common_mistakes": [
+            "Lifting the head to look forward.",
+            "Arching the lower back by lifting the legs high."
+          ],
+          "search_aliases": [
+            "swimmers",
+            "floor swimmer"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "superman-pull",
+      "media_key": "ex-3024",
+      "exercise_id": "60000000-0000-4000-8000-000000003024",
+      "release_id": "61000000-0000-4000-8000-000000003024",
+      "media_asset_id": "62000000-0000-4000-8000-000000003024",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        },
+        {
+          "code": "lower_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "prone-y-t-w"
+        ],
+        "progression": [],
+        "similar": [
+          "towel-lat-pulldown"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back extension with shoulder load: the physiotherapist checks who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "سوبرمان مع السحب",
+          "summary": "تمرين على البطن يجمع ثبات الظهر مع سحب المرفقين نحو الأضلاع كأنه سحب علوي بلا أدوات.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والذراعان ممدودتان أمام الرأس.",
+            "رفع الصدر والذراعين قليلاً عن الأرض.",
+            "سحب المرفقين نحو الأضلاع وضمّ لوحي الكتف مع إبقاء الصدر مرفوعاً.",
+            "مدّ الذراعين للأمام مرة أخرى دون إنزالهما إلى الأرض."
+          ],
+          "coaching_cues": [
+            "المرفقان ينزلان نحو الخصر",
+            "الرفع منخفض والرقبة طويلة"
+          ],
+          "breathing_cue": "زفير مع سحب المرفقين، وشهيق مع مدّ الذراعين.",
+          "common_mistakes": [
+            "الارتفاع بالصدر عالياً بتقويس أسفل الظهر.",
+            "إنزال الذراعين للأرض بين التكرارات."
+          ],
+          "search_aliases": [
+            "سوبرمان بول",
+            "سحب على البطن"
+          ]
+        },
+        "en": {
+          "name": "Superman pull",
+          "summary": "A face-down move that combines a back hold with drawing the elbows to the ribs, like a pulldown with no equipment.",
+          "instruction_steps": [
+            "Lie face down with the arms straight beyond the head.",
+            "Lift the chest and arms slightly off the floor.",
+            "Draw the elbows down toward the ribs and squeeze the shoulder blades while the chest stays up.",
+            "Reach the arms forward again without lowering them to the floor."
+          ],
+          "coaching_cues": [
+            "Elbows travel down toward the waist",
+            "Keep the lift low and the neck long"
+          ],
+          "breathing_cue": "Breathe out as the elbows pull in and in as the arms reach.",
+          "common_mistakes": [
+            "Lifting the chest high by arching the lower back.",
+            "Resting the arms on the floor between reps."
+          ],
+          "search_aliases": [
+            "superman pulldown",
+            "prone pulldown"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "prone-back-extension",
+      "media_key": "ex-3025",
+      "exercise_id": "60000000-0000-4000-8000-000000003025",
+      "release_id": "61000000-0000-4000-8000-000000003025",
+      "media_asset_id": "62000000-0000-4000-8000-000000003025",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "prone-cobra-hold"
+        ],
+        "progression": [],
+        "similar": [
+          "alternating-superman"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "lower-back extension: the physiotherapist checks the lift height and who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "رفع الجذع على البطن",
+          "summary": "تمرين لأسفل الظهر يرفع الصدر عن الأرض واليدان عند الصدغين لذراع أطول وحمل أكبر.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والساقان ممدودتان والقدمان على الأرض.",
+            "وضع أطراف الأصابع عند الصدغين والمرفقان للجانبين.",
+            "رفع الصدر عن الأرض ببطء مع شدّ الأرداف وضمّ لوحي الكتف.",
+            "الإنزال ببطء حتى يلامس الصدر الأرض."
+          ],
+          "coaching_cues": [
+            "الرفع إلى مدى مريح فقط",
+            "القدمان والحوض ثابتة على الأرض"
+          ],
+          "breathing_cue": "زفير مع رفع الصدر، وشهيق مع إنزاله.",
+          "common_mistakes": [
+            "الارتداد بسرعة من الأرض.",
+            "شدّ الرأس باليدين."
+          ],
+          "search_aliases": [
+            "باك إكستنشن",
+            "تمديد الظهر"
+          ]
+        },
+        "en": {
+          "name": "Prone back extension",
+          "summary": "A lower-back move that lifts the chest off the floor with the hands at the temples for a longer lever and more load.",
+          "instruction_steps": [
+            "Lie face down with the legs straight and the feet on the floor.",
+            "Place the fingertips at the temples with the elbows wide.",
+            "Lift the chest off the floor slowly while squeezing the glutes and the shoulder blades.",
+            "Lower slowly until the chest touches the floor."
+          ],
+          "coaching_cues": [
+            "Lift only to a comfortable range",
+            "Feet and hips stay on the floor"
+          ],
+          "breathing_cue": "Breathe out as the chest lifts and in as it lowers.",
+          "common_mistakes": [
+            "Bouncing up fast off the floor.",
+            "Pulling on the head with the hands."
+          ],
+          "search_aliases": [
+            "back extension",
+            "floor back raise"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "towel-door-row",
+      "media_key": "ex-3026",
+      "exercise_id": "60000000-0000-4000-8000-000000003026",
+      "release_id": "61000000-0000-4000-8000-000000003026",
+      "media_asset_id": "62000000-0000-4000-8000-000000003026",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-snow-angel",
+          "single-arm-doorframe-row"
+        ],
+        "progression": [],
+        "similar": [
+          "resistance-band-row",
+          "dumbbell-bent-over-row"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load with a household fixture: the physiotherapist checks the door safety and lean cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "تجديف بالمنشفة على الباب",
+          "summary": "تجديف بلا أدوات بمنشفة ملفوفة حول مقبضي باب مغلق ومقفل يسحب فيه الجسم نحو الباب.",
+          "instruction_steps": [
+            "لفّ منشفة متينة حول مقبضي باب مغلق ومقفل، والوقوف في الجهة التي يدفع فيها السحبُ البابَ نحو إطاره.",
+            "إمساك طرفي المنشفة وتقريب القدمين من الباب والميل للخلف حتى تمتد الذراعان.",
+            "سحب الصدر نحو الباب بثني المرفقين وضمّ لوحي الكتف.",
+            "الرجوع ببطء حتى تمتد الذراعان والجسم مستقيم."
+          ],
+          "coaching_cues": [
+            "اختبار الباب والمنشفة بشدّ خفيف قبل الميل",
+            "الجسم مستقيم من الرأس إلى الكعبين"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الرجوع.",
+          "common_mistakes": [
+            "استخدام باب غير مقفل أو منشفة تنزلق.",
+            "السحب بالذراعين وحدهما دون ضمّ لوحي الكتف.",
+            "الميل أكثر مما يمكن التحكم به."
+          ],
+          "search_aliases": [
+            "تجديف المنشفة",
+            "تاول رو"
+          ]
+        },
+        "en": {
+          "name": "Towel door row",
+          "summary": "A no-equipment row with a towel looped around the handles of a closed, latched door, pulling the body toward the door.",
+          "instruction_steps": [
+            "Loop a strong towel around both handles of a closed, latched door and stand on the side where pulling presses the door into its frame.",
+            "Hold both ends, step the feet close to the door and lean back until the arms are straight.",
+            "Pull the chest toward the door by bending the elbows and squeezing the shoulder blades.",
+            "Lower back slowly until the arms are straight and the body is in line."
+          ],
+          "coaching_cues": [
+            "Test the door and towel with a light pull before leaning",
+            "Straight line from head to heels"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you lower.",
+          "common_mistakes": [
+            "Using a door that is not latched or a towel that slips.",
+            "Pulling with the arms alone without squeezing the shoulder blades.",
+            "Leaning further than you can control."
+          ],
+          "search_aliases": [
+            "towel row",
+            "door row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "table-inverted-row",
+      "media_key": "ex-3027",
+      "exercise_id": "60000000-0000-4000-8000-000000003027",
+      "release_id": "61000000-0000-4000-8000-000000003027",
+      "media_asset_id": "62000000-0000-4000-8000-000000003027",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "towel-door-row"
+        ],
+        "progression": [],
+        "similar": [
+          "pull-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load under a household fixture: the physiotherapist checks the table safety cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "التجديف المقلوب تحت الطاولة",
+          "summary": "تجديف بوزن الجسم تحت طاولة ثقيلة ومتينة يسحب فيه الصدر نحو حافتها.",
+          "instruction_steps": [
+            "التأكد أن الطاولة ثقيلة ومتينة ولا تميل، ثم الاستلقاء تحتها والصدر تحت حافتها.",
+            "إمساك الحافة بالكفّين بعرض الكتفين والركبتان مثنيتان والقدمان على الأرض.",
+            "رفع الحوض حتى يستقيم الجسم من الكتفين إلى الركبتين وسحب الصدر نحو الحافة.",
+            "الإنزال ببطء حتى تمتد الذراعان."
+          ],
+          "coaching_cues": [
+            "الجسم لوح مستقيم طوال الحركة",
+            "ضمّ لوحي الكتف قبل ثني المرفقين"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "استخدام طاولة خفيفة أو قابلة للانقلاب.",
+            "هبوط الحوض أثناء السحب."
+          ],
+          "search_aliases": [
+            "إنفرتد رو",
+            "تجديف تحت الطاولة"
+          ]
+        },
+        "en": {
+          "name": "Table inverted row",
+          "summary": "A bodyweight row under a heavy, sturdy table, pulling the chest toward its edge.",
+          "instruction_steps": [
+            "Make sure the table is heavy, sturdy and cannot tip, then lie under it with the chest below its edge.",
+            "Hold the edge with the hands shoulder-width apart, knees bent and feet on the floor.",
+            "Lift the hips so the body is straight from shoulders to knees and pull the chest toward the edge.",
+            "Lower slowly until the arms are straight."
+          ],
+          "coaching_cues": [
+            "Keep the body rigid throughout",
+            "Set the shoulder blades before bending the elbows"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you lower.",
+          "common_mistakes": [
+            "Using a light table or one that can tip.",
+            "Letting the hips sag during the pull."
+          ],
+          "search_aliases": [
+            "inverted row",
+            "table row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-arm-dumbbell-row",
+      "media_key": "ex-3028",
+      "exercise_id": "60000000-0000-4000-8000-000000003028",
+      "release_id": "61000000-0000-4000-8000-000000003028",
+      "media_asset_id": "62000000-0000-4000-8000-000000003028",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "dumbbell-bent-over-row"
+        ],
+        "no_equipment_swap": [
+          "single-arm-doorframe-row"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "supported row with lower-back load: the physiotherapist checks the support position"
+      },
+      "translations": {
+        "ar": {
+          "name": "التجديف بالدمبل بذراع واحدة",
+          "summary": "تجديف بدمبل واحد مع إسناد اليد الأخرى على الكنبة لظهر ثابت وحمل أكبر على العضلة العريضة.",
+          "instruction_steps": [
+            "وضع كفّ وركبة على حافة الكنبة والقدم الأخرى على الأرض والظهر مستوٍ.",
+            "إمساك الدمبل باليد الحرة والذراع ممدودة تحت الكتف.",
+            "سحب الدمبل نحو الورك بثني المرفق وضمّ لوح الكتف.",
+            "الإنزال ببطء حتى تمتد الذراع، وإكمال العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "المرفق يتحرك نحو الورك لا نحو الأذن",
+            "الصدر والوركان مواجهان للأرض"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "لفّ الجذع لرفع الدمبل.",
+            "تقويس الظهر أو تدلّيه."
+          ],
+          "search_aliases": [
+            "ون آرم رو",
+            "تجديف دمبل بيد واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-arm dumbbell row",
+          "summary": "A one-dumbbell row with the other hand braced on the sofa, for a steady back and more load on the lats.",
+          "instruction_steps": [
+            "Place one hand and one knee on the edge of the sofa with the other foot on the floor and a flat back.",
+            "Hold the dumbbell in the free hand with the arm straight below the shoulder.",
+            "Row the dumbbell toward the hip by bending the elbow and squeezing the shoulder blade.",
+            "Lower slowly until the arm is straight; complete the reps per arm."
+          ],
+          "coaching_cues": [
+            "The elbow travels toward the hip, not the ear",
+            "Chest and hips face the floor"
+          ],
+          "breathing_cue": "Breathe out as you row and in as you lower.",
+          "common_mistakes": [
+            "Twisting the trunk to lift the dumbbell.",
+            "Rounding or sagging the back."
+          ],
+          "search_aliases": [
+            "one arm row",
+            "dumbbell row single arm"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "split-stance-good-morning",
+      "media_key": "ex-3029",
+      "exercise_id": "60000000-0000-4000-8000-000000003029",
+      "release_id": "61000000-0000-4000-8000-000000003029",
+      "media_asset_id": "62000000-0000-4000-8000-000000003029",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "bodyweight-good-morning"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "pending_relations": [
+        {
+          "kind": "similar",
+          "slug": "single-leg-rdl",
+          "row": "CNT4f"
+        }
+      ],
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "hip hinge with lower-back load: the physiotherapist checks the depth cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "انحناءة الصباح بوقفة مقسومة",
+          "summary": "انحناءة صباح بقدم متقدمة تنقل الحمل إلى جهة واحدة من الظهر وخلف الفخذ.",
+          "instruction_steps": [
+            "الوقوف بقدم متقدمة نصف خطوة والقدم الخلفية على أطراف الأصابع للتوازن.",
+            "وضع الذراعين على الصدر وثني الركبة الأمامية قليلاً.",
+            "إرجاع الوركين وإمالة الجذع للأمام بظهر مستقيم حتى يشتد خلف الفخذ الأمامي.",
+            "العودة إلى الوقوف بشدّ الأرداف، وإكمال العدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "معظم الوزن على القدم الأمامية",
+            "الحوض مستوٍ ومواجه للأمام"
+          ],
+          "breathing_cue": "شهيق مع الانحناء، وزفير مع الصعود.",
+          "common_mistakes": [
+            "تقويس الظهر عند النزول.",
+            "لفّ الحوض نحو الساق الخلفية."
+          ],
+          "search_aliases": [
+            "قود مورنينق مقسوم",
+            "انحناءة بساق متقدمة"
+          ]
+        },
+        "en": {
+          "name": "Split-stance good morning",
+          "summary": "A good morning with one foot forward that shifts the load to one side of the back and one hamstring.",
+          "instruction_steps": [
+            "Stand with one foot half a step forward and the back foot on its toes for balance.",
+            "Cross the arms on the chest and soften the front knee.",
+            "Push the hips back and tip the trunk forward with a straight back until the front hamstring tightens.",
+            "Stand up by squeezing the glutes; complete the reps per leg."
+          ],
+          "coaching_cues": [
+            "Most of the weight on the front foot",
+            "Hips level and facing forward"
+          ],
+          "breathing_cue": "Breathe in as you hinge and out as you stand.",
+          "common_mistakes": [
+            "Rounding the back on the way down.",
+            "Turning the hips toward the back leg."
+          ],
+          "search_aliases": [
+            "staggered good morning",
+            "split good morning"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "reverse-plank",
+      "media_key": "ex-3030",
+      "exercise_id": "60000000-0000-4000-8000-000000003030",
+      "release_id": "61000000-0000-4000-8000-000000003030",
+      "media_asset_id": "62000000-0000-4000-8000-000000003030",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "back",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 6,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-tabletop-hold"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: the physiotherapist checks the hand position"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك المعكوس",
+          "summary": "ثبات بساقين ممدودتين يرفع الجسم كله لوحاً مستقيماً ويقوّي الجهة الخلفية من الجسم.",
+          "instruction_steps": [
+            "الجلوس والساقان ممدودتان والكفّان خلف الوركين والأصابع نحو القدمين.",
+            "دفع الأرض بالكفّين والكعبين ورفع الحوض حتى يستقيم الجسم من الكتفين إلى الكعبين.",
+            "الثبات مع صدر مفتوح ثم الإنزال ببطء."
+          ],
+          "coaching_cues": [
+            "الأرداف مشدودة لمنع هبوط الحوض",
+            "الكتفان بعيدتان عن الأذنين"
+          ],
+          "breathing_cue": "تنفّس هادئ ومستمر طوال الثبات.",
+          "common_mistakes": [
+            "هبوط الحوض نحو الأرض.",
+            "إرجاع الرأس بقوة للخلف."
+          ],
+          "search_aliases": [
+            "ريفيرس بلانك",
+            "بلانك خلفي"
+          ]
+        },
+        "en": {
+          "name": "Reverse plank",
+          "summary": "A straight-leg hold that lifts the whole body into a straight line and strengthens the back of the body.",
+          "instruction_steps": [
+            "Sit with the legs straight and the hands behind the hips, fingers toward the feet.",
+            "Press through the hands and heels and lift the hips until the body is straight from shoulders to heels.",
+            "Hold with an open chest, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Squeeze the glutes so the hips do not sag",
+            "Shoulders away from the ears"
+          ],
+          "breathing_cue": "Breathe calmly and steadily throughout the hold.",
+          "common_mistakes": [
+            "Letting the hips sink toward the floor.",
+            "Throwing the head back hard."
+          ],
+          "search_aliases": [
+            "back plank",
+            "rear plank"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dead-hang",
+      "media_key": "ex-3031",
+      "exercise_id": "60000000-0000-4000-8000-000000003031",
+      "release_id": "61000000-0000-4000-8000-000000003031",
+      "media_asset_id": "62000000-0000-4000-8000-000000003031",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "forearms",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "pull_up_bar",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "pull-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder hang: the physiotherapist checks who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "التعلّق بالعقلة",
+          "summary": "تعلّق ثابت بالعقلة يقوّي القبضة ويهيّئ الكتفين والظهر لتمارين العقلة.",
+          "instruction_steps": [
+            "الوقوف على درجة ثابتة تحت العقلة وإمساكها بالكفّين بعرض الكتفين.",
+            "إنزال القدمين برفق حتى يتعلّق الجسم والذراعان ممدودتان.",
+            "الثبات مع إبعاد الكتفين قليلاً عن الأذنين ثم النزول على الدرجة بهدوء."
+          ],
+          "coaching_cues": [
+            "الجسم ساكن دون أرجحة",
+            "القبضة كاملة حول العقلة"
+          ],
+          "breathing_cue": "تنفّس هادئ ومستمر طوال التعلّق.",
+          "common_mistakes": [
+            "القفز إلى العقلة أو منها.",
+            "الأرجحة أثناء التعلّق."
+          ],
+          "search_aliases": [
+            "ديد هانق",
+            "تعليق العقلة"
+          ]
+        },
+        "en": {
+          "name": "Dead hang",
+          "summary": "A still hang from the bar that builds grip and prepares the shoulders and back for pull-ups.",
+          "instruction_steps": [
+            "Stand on a stable step under the bar and grip it with the hands shoulder-width apart.",
+            "Lower the feet gently until the body hangs with the arms straight.",
+            "Hold with the shoulders slightly away from the ears, then step back down calmly."
+          ],
+          "coaching_cues": [
+            "Keep the body still, no swinging",
+            "Wrap the whole hand around the bar"
+          ],
+          "breathing_cue": "Breathe calmly and steadily throughout the hang.",
+          "common_mistakes": [
+            "Jumping onto or off the bar.",
+            "Swinging during the hang."
+          ],
+          "search_aliases": [
+            "bar hang",
+            "passive hang"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "scapular-pull-up",
+      "media_key": "ex-3032",
+      "exercise_id": "60000000-0000-4000-8000-000000003032",
+      "release_id": "61000000-0000-4000-8000-000000003032",
+      "media_asset_id": "62000000-0000-4000-8000-000000003032",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        },
+        {
+          "code": "forearms",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "pull_up_bar",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "dead-hang"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder hang with movement: the physiotherapist checks the shoulder-blade cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "سحب لوحي الكتف على العقلة",
+          "summary": "تمرين على العقلة يرفع الجسم قليلاً بسحب لوحي الكتف للأسفل دون ثني المرفقين.",
+          "instruction_steps": [
+            "التعلّق بالعقلة والذراعان ممدودتان والكفّان بعرض الكتفين.",
+            "سحب لوحي الكتف للأسفل وللخلف حتى يرتفع الجسم قليلاً.",
+            "الثبات لحظة ثم الإنزال ببطء إلى التعلّق الكامل."
+          ],
+          "coaching_cues": [
+            "المرفقان ممدودان طوال الحركة",
+            "الحركة صغيرة ومن الكتفين"
+          ],
+          "breathing_cue": "زفير مع سحب الكتفين، وشهيق مع النزول.",
+          "common_mistakes": [
+            "ثني المرفقين فتصبح عقلة جزئية.",
+            "الأرجحة لرفع الجسم."
+          ],
+          "search_aliases": [
+            "سكابيولار بول أب",
+            "سحب الكتفين على العقلة"
+          ]
+        },
+        "en": {
+          "name": "Scapular pull-up",
+          "summary": "A bar move that lifts the body slightly by drawing the shoulder blades down without bending the elbows.",
+          "instruction_steps": [
+            "Hang from the bar with the arms straight and the hands shoulder-width apart.",
+            "Draw the shoulder blades down and back until the body rises a little.",
+            "Hold for a moment, then lower slowly to a full hang."
+          ],
+          "coaching_cues": [
+            "Elbows stay straight throughout",
+            "A small movement from the shoulders"
+          ],
+          "breathing_cue": "Breathe out as the shoulders pull down and in as you lower.",
+          "common_mistakes": [
+            "Bending the elbows into a partial pull-up.",
+            "Swinging to lift the body."
+          ],
+          "search_aliases": [
+            "scap pull up",
+            "scapula pull"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "negative-pull-up",
+      "media_key": "ex-3033",
+      "exercise_id": "60000000-0000-4000-8000-000000003033",
+      "release_id": "61000000-0000-4000-8000-000000003033",
+      "media_asset_id": "62000000-0000-4000-8000-000000003033",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "pull_up_bar",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 4,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "scapular-pull-up"
+        ],
+        "progression": [
+          "pull-up"
+        ],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "eccentric shoulder load: the physiotherapist checks the step-up and the lowering cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "النزول البطيء من العقلة",
+          "summary": "خطوة نحو العقلة الكاملة: البدء من الأعلى والنزول ببطء شديد لبناء القوة.",
+          "instruction_steps": [
+            "الوقوف على درجة ثابتة تسمح بأن يكون الذقن فوق العقلة مع إمساكها بالكفّين.",
+            "رفع القدمين عن الدرجة والثبات في الأعلى والصدر قريب من العقلة.",
+            "النزول ببطء خلال ثلاث إلى خمس ثوانٍ حتى تمتد الذراعان.",
+            "الوقوف على الدرجة مرة أخرى للتكرار التالي دون القفز."
+          ],
+          "coaching_cues": [
+            "النزول متساوٍ من البداية إلى النهاية",
+            "الكتفان مشدودتان للأسفل"
+          ],
+          "breathing_cue": "زفير بطيء ومستمر أثناء النزول.",
+          "common_mistakes": [
+            "السقوط في النصف الأخير من النزول.",
+            "القفز إلى العقلة بدل الصعود على الدرجة."
+          ],
+          "search_aliases": [
+            "نيقاتيف بول أب",
+            "عقلة سلبية"
+          ]
+        },
+        "en": {
+          "name": "Negative pull-up",
+          "summary": "A step toward the full pull-up: start at the top and lower very slowly to build strength.",
+          "instruction_steps": [
+            "Stand on a stable step that puts the chin above the bar and grip it with both hands.",
+            "Take the feet off the step and hold the top with the chest close to the bar.",
+            "Lower slowly over three to five seconds until the arms are straight.",
+            "Step back onto the step for the next rep without jumping."
+          ],
+          "coaching_cues": [
+            "Lower at an even speed from start to finish",
+            "Keep the shoulders drawn down"
+          ],
+          "breathing_cue": "Breathe out slowly and steadily as you lower.",
+          "common_mistakes": [
+            "Dropping through the last half of the descent.",
+            "Jumping to the bar instead of stepping up."
+          ],
+          "search_aliases": [
+            "eccentric pull up",
+            "slow lowering pull up"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-pullover",
+      "media_key": "ex-3034",
+      "exercise_id": "60000000-0000-4000-8000-000000003034",
+      "release_id": "61000000-0000-4000-8000-000000003034",
+      "media_asset_id": "62000000-0000-4000-8000-000000003034",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "chest",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        },
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "towel-lat-pulldown"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "overhead shoulder load: the physiotherapist checks the range for stiff shoulders"
+      },
+      "translations": {
+        "ar": {
+          "name": "السحب فوق الرأس بالدمبل",
+          "summary": "تمرين مستلقٍ على الأرض يحرّك دمبلاً واحداً في قوس فوق الرأس لتقوية العضلة العريضة.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان وإمساك دمبل واحد بالكفّين فوق الصدر.",
+            "إنزال الدمبل في قوس خلف الرأس مع ثني بسيط في المرفقين حتى مدى مريح.",
+            "سحب الدمبل بالقوس نفسه إلى فوق الصدر بشدّ الظهر والبطن."
+          ],
+          "coaching_cues": [
+            "أسفل الظهر ثابت على الأرض",
+            "زاوية المرفقين لا تتغير"
+          ],
+          "breathing_cue": "شهيق مع إنزال الدمبل، وزفير مع سحبه.",
+          "common_mistakes": [
+            "تقويس الظهر عن الأرض عند إنزال الدمبل.",
+            "إنزال الدمبل أبعد من مدى الكتفين."
+          ],
+          "search_aliases": [
+            "بول أوفر",
+            "بلوفر دمبل"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell pullover",
+          "summary": "A floor move that carries one dumbbell in an arc over the head to strengthen the lats.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent, holding one dumbbell with both hands above the chest.",
+            "Lower the dumbbell in an arc behind the head with a slight bend in the elbows to a comfortable range.",
+            "Pull it back along the same arc to above the chest by tightening the back and belly."
+          ],
+          "coaching_cues": [
+            "The lower back stays on the floor",
+            "The elbow angle does not change"
+          ],
+          "breathing_cue": "Breathe in as the dumbbell lowers and out as you pull it back.",
+          "common_mistakes": [
+            "Arching the back off the floor as the dumbbell lowers.",
+            "Lowering past the range of the shoulders."
+          ],
+          "search_aliases": [
+            "pullover",
+            "floor pullover"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "band-straight-arm-pulldown",
+      "media_key": "ex-3035",
+      "exercise_id": "60000000-0000-4000-8000-000000003035",
+      "release_id": "61000000-0000-4000-8000-000000003035",
+      "media_asset_id": "62000000-0000-4000-8000-000000003035",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "resistance_band",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 12,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "towel-lat-pulldown"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load with a door anchor: the physiotherapist checks the anchor safety cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "السحب بذراعين ممدودتين بالمطاط",
+          "summary": "تمرين بالمطاط المثبّت عالياً يعزل العضلة العريضة بسحب الذراعين الممدودتين نحو الوركين.",
+          "instruction_steps": [
+            "تثبيت منتصف المطاط أعلى باب مغلق ومقفل، والوقوف مقابله على بعد خطوة.",
+            "إمساك الطرفين والذراعان ممدودتان أمام الجسم بارتفاع الكتفين مع ميل بسيط للأمام.",
+            "سحب الذراعين الممدودتين للأسفل نحو الوركين بضمّ الظهر.",
+            "إعادة الذراعين ببطء إلى ارتفاع الكتفين."
+          ],
+          "coaching_cues": [
+            "المرفقان ممدودان مع ليونة بسيطة",
+            "الأضلاع ثابتة والبطن مشدود"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع العودة.",
+          "common_mistakes": [
+            "ثني المرفقين فيتحول إلى تجديف.",
+            "تقويس أسفل الظهر في نهاية السحب."
+          ],
+          "search_aliases": [
+            "ستريت آرم بول داون",
+            "سحب الباند للأسفل"
+          ]
+        },
+        "en": {
+          "name": "Band straight-arm pulldown",
+          "summary": "A band move anchored high that isolates the lats by pulling straight arms down toward the hips.",
+          "instruction_steps": [
+            "Anchor the middle of the band at the top of a closed, latched door and stand a step away facing it.",
+            "Hold both ends with the arms straight in front at shoulder height, leaning forward slightly.",
+            "Pull the straight arms down toward the hips by tightening the back.",
+            "Let the arms return slowly to shoulder height."
+          ],
+          "coaching_cues": [
+            "Arms long with a slight bend",
+            "Ribs still and belly braced"
+          ],
+          "breathing_cue": "Breathe out as you pull down and in as you return.",
+          "common_mistakes": [
+            "Bending the elbows and turning it into a row.",
+            "Arching the lower back at the end of the pull."
+          ],
+          "search_aliases": [
+            "straight arm pulldown",
+            "band lat pulldown"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "supine-elbow-press",
+      "media_key": "ex-3036",
+      "exercise_id": "60000000-0000-4000-8000-000000003036",
+      "release_id": "61000000-0000-4000-8000-000000003036",
+      "media_asset_id": "62000000-0000-4000-8000-000000003036",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "intermediate",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 10,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [],
+        "progression": [],
+        "similar": [
+          "superman-pull"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "back-area entry: the physiotherapist checks the elbow pressure cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "دفع المرفقين مستلقياً",
+          "summary": "تمرين بلا أدوات على الظهر يرفع أعلى الجسم بدفع المرفقين في الأرض فيقوّي أعلى الظهر.",
+          "instruction_steps": [
+            "الاستلقاء على الظهر والركبتان مثنيتان والمرفقان مثنيان عند الجانبين والكفّان للأعلى.",
+            "دفع المرفقين في الأرض وضمّ لوحي الكتف حتى يرتفع أعلى الظهر قليلاً.",
+            "الثبات لحظة ثم الإنزال ببطء."
+          ],
+          "coaching_cues": [
+            "الدفع من المرفقين لا من الرأس",
+            "الرقبة مرتخية والذقن قريب من الصدر قليلاً"
+          ],
+          "breathing_cue": "زفير مع الدفع، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "دفع الأرض بالرأس.",
+            "رفع الحوض بدل أعلى الظهر."
+          ],
+          "search_aliases": [
+            "باك ويدو",
+            "دفع المرفق"
+          ]
+        },
+        "en": {
+          "name": "Supine elbow press",
+          "summary": "A no-equipment move on the back that lifts the upper body by pressing the elbows into the floor, strengthening the upper back.",
+          "instruction_steps": [
+            "Lie on your back with the knees bent and the elbows bent at your sides, palms up.",
+            "Press the elbows into the floor and squeeze the shoulder blades until the upper back lifts a little.",
+            "Hold for a moment, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Press from the elbows, not the head",
+            "Neck relaxed, chin slightly tucked"
+          ],
+          "breathing_cue": "Breathe out as you press and in as you lower.",
+          "common_mistakes": [
+            "Pushing into the floor with the head.",
+            "Lifting the hips instead of the upper back."
+          ],
+          "search_aliases": [
+            "back widow",
+            "elbow press"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chin-up",
+      "media_key": "ex-3037",
+      "exercise_id": "60000000-0000-4000-8000-000000003037",
+      "release_id": "61000000-0000-4000-8000-000000003037",
+      "media_asset_id": "62000000-0000-4000-8000-000000003037",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "pull_up_bar",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 5,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "negative-pull-up"
+        ],
+        "progression": [],
+        "similar": [
+          "pull-up"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder and elbow load: the physiotherapist checks the full-hang start"
+      },
+      "translations": {
+        "ar": {
+          "name": "العقلة بقبضة معكوسة",
+          "summary": "عقلة والكفّان نحو الوجه تجمع عضلة الظهر العريضة مع عضلة الذراع الأمامية.",
+          "instruction_steps": [
+            "التعلّق بالعقلة والكفّان نحو الوجه بعرض الكتفين.",
+            "سحب لوحي الكتف للأسفل ثم سحب الجسم حتى يتجاوز الذقن العقلة.",
+            "النزول ببطء حتى تمتد الذراعان بالكامل."
+          ],
+          "coaching_cues": [
+            "الصدر يتجه نحو العقلة",
+            "الساقان ساكنتان دون ركل"
+          ],
+          "breathing_cue": "زفير مع الصعود، وشهيق مع النزول.",
+          "common_mistakes": [
+            "الأرجحة أو ركل الساقين للصعود.",
+            "مدّ الرقبة لإيصال الذقن."
+          ],
+          "search_aliases": [
+            "تشن أب",
+            "عقلة عكسية"
+          ]
+        },
+        "en": {
+          "name": "Chin-up",
+          "summary": "A pull-up with the palms facing you that works the lats together with the front of the arms.",
+          "instruction_steps": [
+            "Hang from the bar with the palms facing you, shoulder-width apart.",
+            "Draw the shoulder blades down, then pull until the chin clears the bar.",
+            "Lower slowly until the arms are fully straight."
+          ],
+          "coaching_cues": [
+            "Lead with the chest toward the bar",
+            "Legs still, no kicking"
+          ],
+          "breathing_cue": "Breathe out on the way up and in on the way down.",
+          "common_mistakes": [
+            "Swinging or kicking the legs to get up.",
+            "Craning the neck to reach the bar."
+          ],
+          "search_aliases": [
+            "chinup",
+            "underhand pull up"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "feet-elevated-table-row",
+      "media_key": "ex-3038",
+      "exercise_id": "60000000-0000-4000-8000-000000003038",
+      "release_id": "61000000-0000-4000-8000-000000003038",
+      "media_asset_id": "62000000-0000-4000-8000-000000003038",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "table-inverted-row"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "shoulder load under a household fixture: the physiotherapist checks the table safety cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "التجديف المقلوب تحت الطاولة بقدمين مرفوعتين",
+          "summary": "أصعب درجة من التجديف تحت الطاولة: الساقان ممدودتان والقدمان مرفوعتان لحمل أكبر.",
+          "instruction_steps": [
+            "التأكد أن الطاولة ثقيلة ومتينة ولا تميل، ثم الاستلقاء تحتها والصدر تحت حافتها.",
+            "وضع الكعبين على وسادة متينة أو حافة كنبة منخفضة والساقان ممدودتان.",
+            "رفع الجسم كله لوحاً مستقيماً وسحب الصدر نحو حافة الطاولة.",
+            "الإنزال ببطء حتى تمتد الذراعان."
+          ],
+          "coaching_cues": [
+            "الجسم مستقيم من الكتفين إلى الكعبين",
+            "الأرداف والبطن مشدودة"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "استخدام طاولة خفيفة أو قابلة للانقلاب.",
+            "هبوط الحوض في منتصف السحب."
+          ],
+          "search_aliases": [
+            "إنفرتد رو متقدم",
+            "تجديف بقدمين مرفوعتين"
+          ]
+        },
+        "en": {
+          "name": "Feet-elevated table row",
+          "summary": "The hardest table row: legs straight and feet raised for more load.",
+          "instruction_steps": [
+            "Make sure the table is heavy, sturdy and cannot tip, then lie under it with the chest below its edge.",
+            "Rest the heels on a firm cushion or a low sofa edge with the legs straight.",
+            "Lift the whole body into a straight line and pull the chest toward the table edge.",
+            "Lower slowly until the arms are straight."
+          ],
+          "coaching_cues": [
+            "Straight line from shoulders to heels",
+            "Glutes and belly tight"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you lower.",
+          "common_mistakes": [
+            "Using a light table or one that can tip.",
+            "Letting the hips sag halfway through the pull."
+          ],
+          "search_aliases": [
+            "elevated inverted row",
+            "feet up row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-arm-table-row",
+      "media_key": "ex-3039",
+      "exercise_id": "60000000-0000-4000-8000-000000003039",
+      "release_id": "61000000-0000-4000-8000-000000003039",
+      "media_asset_id": "62000000-0000-4000-8000-000000003039",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "table-inverted-row"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "one-arm shoulder load under a household fixture: the physiotherapist checks the table safety cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "التجديف تحت الطاولة بذراع واحدة",
+          "summary": "تجديف بذراع واحدة تحت طاولة متينة يتطلب قوة في الظهر وثباتاً في الجذع ضد الدوران.",
+          "instruction_steps": [
+            "التأكد أن الطاولة ثقيلة ومتينة ولا تميل، ثم الاستلقاء تحتها والركبتان مثنيتان.",
+            "إمساك الحافة بكفّ واحدة فوق منتصف الصدر ووضع الذراع الأخرى على الصدر.",
+            "رفع الحوض وسحب الصدر نحو الحافة دون أن يدور الجذع.",
+            "الإنزال ببطء، وإكمال العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الصدر والوركان مواجهان للأعلى",
+            "السحب بالمرفق نحو الضلوع"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "دوران الجذع نحو الذراع الساحبة.",
+            "هبوط الحوض أثناء السحب."
+          ],
+          "search_aliases": [
+            "ون آرم إنفرتد رو",
+            "تجديف مقلوب بيد واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-arm table row",
+          "summary": "A one-arm row under a sturdy table that needs back strength and a trunk that resists rotation.",
+          "instruction_steps": [
+            "Make sure the table is heavy, sturdy and cannot tip, then lie under it with the knees bent.",
+            "Grip the edge with one hand above the middle of the chest and rest the other arm on the chest.",
+            "Lift the hips and pull the chest toward the edge without letting the trunk rotate.",
+            "Lower slowly; complete the reps per arm."
+          ],
+          "coaching_cues": [
+            "Chest and hips face the ceiling",
+            "Drive the elbow toward the ribs"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you lower.",
+          "common_mistakes": [
+            "Turning the trunk toward the pulling arm.",
+            "Letting the hips sag during the pull."
+          ],
+          "search_aliases": [
+            "one arm inverted row",
+            "single arm table row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "single-arm-towel-door-row",
+      "media_key": "ex-3040",
+      "exercise_id": "60000000-0000-4000-8000-000000003040",
+      "release_id": "61000000-0000-4000-8000-000000003040",
+      "media_asset_id": "62000000-0000-4000-8000-000000003040",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "towel-door-row"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "one-arm shoulder load with a household fixture: the physiotherapist checks the door safety and lean cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "التجديف بالمنشفة على الباب بذراع واحدة",
+          "summary": "تجديف بمنشفة على باب مغلق ومقفل بذراع واحدة لحمل أكبر وتحكّم أصعب.",
+          "instruction_steps": [
+            "لفّ منشفة متينة حول مقبضي باب مغلق ومقفل والوقوف في الجهة التي يدفع فيها السحبُ البابَ نحو إطاره.",
+            "إمساك طرفي المنشفة معاً بكفّ واحدة والميل للخلف حتى تمتد الذراع.",
+            "سحب الصدر نحو الباب بثني المرفق دون أن يدور الجذع.",
+            "الرجوع ببطء، وإكمال العدد لكل ذراع."
+          ],
+          "coaching_cues": [
+            "الكتفان متوازيتان مع الباب",
+            "الميل أقل في البداية ثم يزيد تدريجياً"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الرجوع.",
+          "common_mistakes": [
+            "استخدام باب غير مقفل أو منشفة تنزلق.",
+            "دوران الجذع بعيداً عن الباب."
+          ],
+          "search_aliases": [
+            "تجديف منشفة بيد واحدة",
+            "تاول رو بيد واحدة"
+          ]
+        },
+        "en": {
+          "name": "Single-arm towel door row",
+          "summary": "A towel row on a closed, latched door with one arm, for more load and harder control.",
+          "instruction_steps": [
+            "Loop a strong towel around both handles of a closed, latched door and stand on the side where pulling presses the door into its frame.",
+            "Hold both towel ends in one hand and lean back until the arm is straight.",
+            "Pull the chest toward the door by bending the elbow without letting the trunk rotate.",
+            "Lower back slowly; complete the reps per arm."
+          ],
+          "coaching_cues": [
+            "Keep the shoulders square to the door",
+            "Start with less lean and add more gradually"
+          ],
+          "breathing_cue": "Breathe out as you pull and in as you lower.",
+          "common_mistakes": [
+            "Using a door that is not latched or a towel that slips.",
+            "Rotating the trunk away from the door."
+          ],
+          "search_aliases": [
+            "one arm towel row",
+            "single arm door row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dumbbell-renegade-row",
+      "media_key": "ex-3041",
+      "exercise_id": "60000000-0000-4000-8000-000000003041",
+      "release_id": "61000000-0000-4000-8000-000000003041",
+      "media_asset_id": "62000000-0000-4000-8000-000000003041",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder",
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lats",
+          "role": "primary"
+        },
+        {
+          "code": "core",
+          "role": "secondary"
+        },
+        {
+          "code": "shoulders",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "dumbbells",
+          "requirement": "required"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 8,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "single-arm-dumbbell-row"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [
+          "single-arm-table-row"
+        ],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "plank with rowing load on wrists, shoulders and lower back: the physiotherapist checks the setup"
+      },
+      "translations": {
+        "ar": {
+          "name": "التجديف في وضع البلانك بالدمبل",
+          "summary": "تجديف بالدمبل من وضع البلانك يجمع قوة الظهر مع ثبات الجذع ضد الدوران.",
+          "instruction_steps": [
+            "الارتكاز في وضع البلانك على دمبلين ثابتين لا يتدحرجان والقدمان متباعدتان.",
+            "سحب دمبل نحو الورك بثني المرفق مع إبقاء الحوض مستوياً.",
+            "إنزال الدمبل بهدوء ثم السحب بالذراع الأخرى."
+          ],
+          "coaching_cues": [
+            "تباعد القدمين يزيد الثبات",
+            "الحوض لا يدور ولا يرتفع"
+          ],
+          "breathing_cue": "زفير مع السحب، وشهيق مع الإنزال.",
+          "common_mistakes": [
+            "لفّ الحوض لرفع الدمبل.",
+            "استخدام دمبل دائري يتدحرج تحت الكفّ."
+          ],
+          "search_aliases": [
+            "رينيقيد رو",
+            "تجديف البلانك"
+          ]
+        },
+        "en": {
+          "name": "Dumbbell renegade row",
+          "summary": "A dumbbell row from a plank that combines back strength with a trunk that resists rotation.",
+          "instruction_steps": [
+            "Set up in a plank on two dumbbells that cannot roll, with the feet apart.",
+            "Row one dumbbell toward the hip by bending the elbow while the hips stay level.",
+            "Lower it calmly, then row with the other arm."
+          ],
+          "coaching_cues": [
+            "Wider feet give more stability",
+            "Hips neither turn nor rise"
+          ],
+          "breathing_cue": "Breathe out as you row and in as you lower.",
+          "common_mistakes": [
+            "Twisting the hips to lift the dumbbell.",
+            "Using round dumbbells that roll under the hand."
+          ],
+          "search_aliases": [
+            "renegade row",
+            "plank row"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "reverse-plank-leg-lift",
+      "media_key": "ex-3042",
+      "exercise_id": "60000000-0000-4000-8000-000000003042",
+      "release_id": "61000000-0000-4000-8000-000000003042",
+      "media_asset_id": "62000000-0000-4000-8000-000000003042",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": true,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "wrist",
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "back",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "hamstrings",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "reps",
+        "reps": 6,
+        "seconds": 30
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "reverse-plank"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "wrist and shoulder load: the physiotherapist checks the hand position"
+      },
+      "translations": {
+        "ar": {
+          "name": "البلانك المعكوس مع رفع الساق",
+          "summary": "بلانك معكوس ترتفع فيه ساق واحدة فيزيد الحمل على الظهر والأرداف والتوازن.",
+          "instruction_steps": [
+            "الجلوس والساقان ممدودتان والكفّان خلف الوركين والأصابع نحو القدمين.",
+            "رفع الحوض حتى يستقيم الجسم من الكتفين إلى الكعبين.",
+            "رفع ساق ممدودة ببطء دون أن يهبط الحوض ثم إنزالها.",
+            "التبديل بين الساقين، وإكمال العدد لكل ساق."
+          ],
+          "coaching_cues": [
+            "الحوض مستوٍ طوال الحركة",
+            "الرفع بطيء ومتحكَّم به"
+          ],
+          "breathing_cue": "زفير مع رفع الساق، وشهيق مع إنزالها.",
+          "common_mistakes": [
+            "هبوط الحوض عند رفع الساق.",
+            "ركل الساق للأعلى بسرعة."
+          ],
+          "search_aliases": [
+            "ريفيرس بلانك ليق ليفت",
+            "بلانك خلفي مع رفع الساق"
+          ]
+        },
+        "en": {
+          "name": "Reverse plank leg lift",
+          "summary": "A reverse plank that lifts one leg, adding load to the back and glutes and testing balance.",
+          "instruction_steps": [
+            "Sit with the legs straight and the hands behind the hips, fingers toward the feet.",
+            "Lift the hips until the body is straight from shoulders to heels.",
+            "Raise one straight leg slowly without letting the hips drop, then lower it.",
+            "Alternate legs; complete the reps per leg."
+          ],
+          "coaching_cues": [
+            "Hips stay level throughout",
+            "Lift slowly and with control"
+          ],
+          "breathing_cue": "Breathe out as the leg lifts and in as it lowers.",
+          "common_mistakes": [
+            "Letting the hips drop when the leg lifts.",
+            "Kicking the leg up fast."
+          ],
+          "search_aliases": [
+            "reverse plank leg raise",
+            "back plank leg lift"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "superman-rock",
+      "media_key": "ex-3043",
+      "exercise_id": "60000000-0000-4000-8000-000000003043",
+      "release_id": "61000000-0000-4000-8000-000000003043",
+      "media_asset_id": "62000000-0000-4000-8000-000000003043",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": false,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "mat",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "lower_back"
+      ],
+      "muscles": [
+        {
+          "code": "lower_back",
+          "role": "primary"
+        },
+        {
+          "code": "glutes",
+          "role": "secondary"
+        },
+        {
+          "code": "upper_back",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [
+        {
+          "code": "mat",
+          "requirement": "optional"
+        }
+      ],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 6,
+        "seconds": 20
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "prone-swimmer"
+        ],
+        "progression": [],
+        "similar": [
+          "hollow-body-rock"
+        ],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "loaded lower-back extension: the physiotherapist checks who should skip it"
+      },
+      "translations": {
+        "ar": {
+          "name": "التأرجح في وضع سوبرمان",
+          "summary": "تمرين متقدم يثبت فيه الجسم مقوّساً على البطن ويتأرجح للأمام والخلف دون أن ينكسر الشكل.",
+          "instruction_steps": [
+            "الاستلقاء على البطن والذراعان ممدودتان أمام الرأس.",
+            "رفع الذراعين والصدر والساقين معاً وشدّ الأرداف حتى يصبح الجسم قوساً.",
+            "التأرجح برفق للأمام والخلف مع إبقاء القوس ثابتاً.",
+            "التوقف والإنزال عند فقدان الشكل."
+          ],
+          "coaching_cues": [
+            "الشكل ثابت والتأرجح صغير",
+            "النظر إلى الأرض والرقبة طويلة"
+          ],
+          "breathing_cue": "تنفّس قصير ومنتظم مع التأرجح.",
+          "common_mistakes": [
+            "ثني الركبتين لدفع التأرجح.",
+            "رفع الرأس والنظر للأمام."
+          ],
+          "search_aliases": [
+            "سوبرمان روك",
+            "هزاز الظهر"
+          ]
+        },
+        "en": {
+          "name": "Superman rock",
+          "summary": "An advanced move where the body holds an arch face down and rocks forward and back without losing the shape.",
+          "instruction_steps": [
+            "Lie face down with the arms straight beyond the head.",
+            "Lift the arms, chest and legs together and squeeze the glutes until the body forms an arch.",
+            "Rock gently forward and back while the arch stays fixed.",
+            "Stop and lower as soon as the shape breaks."
+          ],
+          "coaching_cues": [
+            "Fixed shape, small rock",
+            "Eyes on the floor, neck long"
+          ],
+          "breathing_cue": "Take short, regular breaths with the rocking.",
+          "common_mistakes": [
+            "Bending the knees to push the rock.",
+            "Lifting the head to look forward."
+          ],
+          "search_aliases": [
+            "superman rocks",
+            "arch rock"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "table-row-top-hold",
+      "media_key": "ex-3044",
+      "exercise_id": "60000000-0000-4000-8000-000000003044",
+      "release_id": "61000000-0000-4000-8000-000000003044",
+      "media_asset_id": "62000000-0000-4000-8000-000000003044",
+      "area": "back",
+      "library_kind": "training",
+      "difficulty": "advanced",
+      "hold": true,
+      "impact": "none",
+      "noise": "quiet",
+      "space": "two_metres",
+      "per_side": false,
+      "pregnancy_safe": null,
+      "joint_loads": [
+        "shoulder"
+      ],
+      "muscles": [
+        {
+          "code": "upper_back",
+          "role": "primary"
+        },
+        {
+          "code": "lats",
+          "role": "secondary"
+        },
+        {
+          "code": "biceps",
+          "role": "secondary"
+        }
+      ],
+      "equipment": [],
+      "defaults": {
+        "mode": "seconds",
+        "reps": 5,
+        "seconds": 15
+      },
+      "recommended_rank": null,
+      "relations": {
+        "regression": [
+          "table-inverted-row"
+        ],
+        "progression": [],
+        "similar": [],
+        "no_equipment_swap": [],
+        "joint_friendly_swap": []
+      },
+      "review": {
+        "status": "unapproved",
+        "physio_required": true,
+        "note": "isometric shoulder load under a household fixture: the physiotherapist checks the table safety cue"
+      },
+      "translations": {
+        "ar": {
+          "name": "الثبات في أعلى التجديف تحت الطاولة",
+          "summary": "ثبات في أعلى التجديف المقلوب تحت طاولة متينة يبني قوة أعلى الظهر عند أقصى انقباض.",
+          "instruction_steps": [
+            "التأكد أن الطاولة ثقيلة ومتينة ولا تميل، ثم الاستلقاء تحتها والصدر تحت حافتها.",
+            "إمساك الحافة بالكفّين ورفع الجسم وسحب الصدر حتى يقترب من الحافة.",
+            "الثبات في الأعلى مع ضمّ لوحي الكتف والجسم مستقيم ثم الإنزال ببطء."
+          ],
+          "coaching_cues": [
+            "الصدر نحو الحافة والكتفان للأسفل",
+            "الأرداف مشدودة طوال الثبات"
+          ],
+          "breathing_cue": "تنفّس قصير وهادئ أثناء الثبات دون حبس النفس.",
+          "common_mistakes": [
+            "استخدام طاولة خفيفة أو قابلة للانقلاب.",
+            "هبوط الحوض أثناء الثبات."
+          ],
+          "search_aliases": [
+            "ثبات التجديف",
+            "إنفرتد رو هولد"
+          ]
+        },
+        "en": {
+          "name": "Table row top hold",
+          "summary": "A hold at the top of a row under a sturdy table that builds upper-back strength at full squeeze.",
+          "instruction_steps": [
+            "Make sure the table is heavy, sturdy and cannot tip, then lie under it with the chest below its edge.",
+            "Grip the edge, lift the body and pull the chest close to the edge.",
+            "Hold at the top with the shoulder blades squeezed and the body straight, then lower slowly."
+          ],
+          "coaching_cues": [
+            "Chest to the edge, shoulders down",
+            "Glutes tight throughout the hold"
+          ],
+          "breathing_cue": "Take short, calm breaths during the hold; never hold the breath.",
+          "common_mistakes": [
+            "Using a light table or one that can tip.",
+            "Letting the hips sag during the hold."
+          ],
+          "search_aliases": [
+            "row hold",
+            "inverted row hold"
+          ]
+        }
+      }
+    }
+  ]
+}

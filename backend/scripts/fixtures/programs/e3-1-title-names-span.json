@@ -1,0 +1,18 @@
+{
+  "rule": "E.3-1",
+  "expect": "the en title names 31 but the last day is 30",
+  "why": "a day list whose English title names a different span than its last numbered day",
+  "patch": [
+    {
+      "file": "dr12b.v2.json",
+      "path": [
+        "program_rereleases",
+        0,
+        "translations",
+        "en",
+        "title"
+      ],
+      "value": "Core challenge: 31 days"
+    }
+  ]
+}

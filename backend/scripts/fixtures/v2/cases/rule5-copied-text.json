@@ -1,0 +1,18 @@
+{
+  "rule": 5,
+  "expect": "matches the reference UI string",
+  "why": "a summary that embeds an exercise name from the 1.8.0 capture dumps",
+  "patch": [
+    {
+      "file": "chest.v2.json",
+      "path": [
+        "entries",
+        0,
+        "translations",
+        "en",
+        "summary"
+      ],
+      "value": "Begin with a modified push-up low hold for ten seconds."
+    }
+  ]
+}
